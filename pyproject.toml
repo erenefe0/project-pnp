@@ -1,0 +1,18 @@
+[build-system]
+requires=["setuptools>=77"]
+build-backend="setuptools.build_meta"
+[project]
+name="project-pnp"
+version="0.1.0"
+description="Local evidence-driven research experiments in computational complexity"
+license="MIT"
+requires-python=">=3.11"
+dependencies=["psutil","sympy","networkx","z3-solver","python-sat","fastapi","uvicorn"]
+[project.optional-dependencies]
+test=["pytest"]
+[project.scripts]
+pnp="pnp.cli:main"
+[tool.setuptools.packages.find]
+include=["pnp*"]
+[tool.pytest.ini_options]
+pythonpath=["."]

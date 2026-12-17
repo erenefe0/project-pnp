@@ -1,0 +1,902 @@
+{
+  "seed": 1729,
+  "attempts": {
+    "synth/aaNFbXFFA/abcAFA": {
+      "track": "C",
+      "statement": "(f : Bool \u2192 Bool) (a b c : Bool) : (a && (f (f ((f (!a)) ^^ b)))) = (a && (f (b && c)))",
+      "solver_result": "sat",
+      "scope": "Boolean terms with optional arbitrary unary Boolean function",
+      "assignments_checked": 32,
+      "failing_points": [
+        25,
+        26
+      ],
+      "status": "COUNTEREXAMPLE_FOUND",
+      "counterexample": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "f(false)": false,
+        "f(true)": true,
+        "lhs": true,
+        "rhs": false
+      },
+      "discovery": {
+        "method": "observational synthesis",
+        "seed": 1729,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          23,
+          24,
+          27,
+          29
+        ],
+        "learned_indices": [],
+        "observed_terms": [
+          "abcAFA",
+          "baNFXFFaA"
+        ],
+        "operator_count_difference": 3,
+        "previous_terms": []
+      }
+    },
+    "synth/aNbNXF/abXFcXcX": {
+      "track": "C",
+      "statement": "(f : Bool \u2192 Bool) (a b c : Bool) : (f ((!a) ^^ (!b))) = (((f (a ^^ b)) ^^ c) ^^ c)",
+      "solver_result": "unsat",
+      "scope": "Boolean terms with optional arbitrary unary Boolean function",
+      "assignments_checked": 32,
+      "failing_points": [],
+      "status": "FORMALLY_VERIFIED",
+      "proof": {
+        "statement": "(f : Bool \u2192 Bool) (a b c : Bool) : (f ((!a) ^^ (!b))) = (((f (a ^^ b)) ^^ c) ^^ c)",
+        "sha256": "3f395ab7ac591ae0f1cc33747d9635edb3dac1eacf58e4b852d1dfbcb06418ea",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example02.lean"
+      },
+      "discovery": {
+        "method": "observational synthesis",
+        "seed": 1729,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          23,
+          24,
+          27,
+          29
+        ],
+        "learned_indices": [],
+        "observed_terms": [
+          "acbXFXaX",
+          "bNcNXF"
+        ],
+        "operator_count_difference": 0,
+        "previous_terms": []
+      }
+    },
+    "synth/aNbAabXbXX/abO": {
+      "track": "C",
+      "statement": "(a b : Bool) : (((!a) && b) ^^ ((a ^^ b) ^^ b)) = (a || b)",
+      "solver_result": "unsat",
+      "scope": "Boolean terms with optional arbitrary unary Boolean function",
+      "assignments_checked": 32,
+      "failing_points": [],
+      "status": "FORMALLY_VERIFIED",
+      "proof": {
+        "statement": "(a b : Bool) : (((!a) && b) ^^ ((a ^^ b) ^^ b)) = (a || b)",
+        "sha256": "a1707bf28a3961d3efedea377d7c1d3ebf9611c01e7e01019f7c7e2614533618",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example03.lean"
+      },
+      "discovery": {
+        "method": "observational synthesis",
+        "seed": 1729,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          23,
+          24,
+          27,
+          29
+        ],
+        "learned_indices": [],
+        "observed_terms": [
+          "cbO",
+          "bcbXXcNbAX"
+        ],
+        "operator_count_difference": 4,
+        "previous_terms": []
+      }
+    },
+    "synth/aabXbcOAO/abO": {
+      "track": "C",
+      "statement": "(a b c : Bool) : (a || ((a ^^ b) && (b || c))) = (a || b)",
+      "solver_result": "unsat",
+      "scope": "Boolean terms with optional arbitrary unary Boolean function",
+      "assignments_checked": 32,
+      "failing_points": [],
+      "status": "FORMALLY_VERIFIED",
+      "proof": {
+        "statement": "(a b c : Bool) : (a || ((a ^^ b) && (b || c))) = (a || b)",
+        "sha256": "abb2965e4665ff2b1d3a715f2ea9f8528676b34f25be9718935edaf9a331482d",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example04.lean"
+      },
+      "discovery": {
+        "method": "observational synthesis",
+        "seed": 1729,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          23,
+          24,
+          27,
+          29
+        ],
+        "learned_indices": [],
+        "observed_terms": [
+          "cbO",
+          "cbaOcbXAO"
+        ],
+        "operator_count_difference": 3,
+        "previous_terms": []
+      }
+    },
+    "synth/aNbAabXbXX/abXbO": {
+      "track": "C",
+      "statement": "(a b : Bool) : (((!a) && b) ^^ ((a ^^ b) ^^ b)) = ((a ^^ b) || b)",
+      "solver_result": "unsat",
+      "scope": "Boolean terms with optional arbitrary unary Boolean function",
+      "assignments_checked": 32,
+      "failing_points": [],
+      "status": "FORMALLY_VERIFIED",
+      "proof": {
+        "statement": "(a b : Bool) : (((!a) && b) ^^ ((a ^^ b) ^^ b)) = ((a ^^ b) || b)",
+        "sha256": "84c613264f058d5c059beaaeddf0f72d1b950878bbf377e0accb639c99c7721e",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example05.lean"
+      },
+      "discovery": {
+        "method": "observational synthesis",
+        "seed": 1729,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          23,
+          24,
+          27,
+          29
+        ],
+        "learned_indices": [],
+        "observed_terms": [
+          "cbXbO",
+          "bcbXXcNbAX"
+        ],
+        "operator_count_difference": 3,
+        "previous_terms": []
+      }
+    },
+    "synth/aNbAabXbXX/abObO": {
+      "track": "C",
+      "statement": "(a b : Bool) : (((!a) && b) ^^ ((a ^^ b) ^^ b)) = ((a || b) || b)",
+      "solver_result": "unsat",
+      "scope": "Boolean terms with optional arbitrary unary Boolean function",
+      "assignments_checked": 32,
+      "failing_points": [],
+      "status": "FORMALLY_VERIFIED",
+      "proof": {
+        "statement": "(a b : Bool) : (((!a) && b) ^^ ((a ^^ b) ^^ b)) = ((a || b) || b)",
+        "sha256": "fd7e468c88fecd3b77d766e1d8172b13200a3bf9a5cc5cbc6c06a0a9b6ef52a6",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example06.lean"
+      },
+      "discovery": {
+        "method": "observational synthesis",
+        "seed": 1729,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21,
+          23,
+          24,
+          27,
+          29
+        ],
+        "learned_indices": [],
+        "observed_terms": [
+          "cbObO",
+          "bcbXXcNbAX"
+        ],
+        "operator_count_difference": 3,
+        "previous_terms": []
+      }
+    },
+    "stream/01201321-1000/012022-100": {
+      "track": "C",
+      "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 2) else (if q == 2 then (if b then 3 else 1) else (if q == 3 then (if b then 1 else 2) else (0))))) s; (q == 0)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 2) else (if q == 2 then (if b then 2 else 2) else (0)))) s; (q == 0)) w 0",
+      "description": "Do these 4- and 3-state machines agree on every finite binary word?",
+      "scope": "Deterministic binary automata starting at state zero, including the empty word",
+      "machines": {
+        "left": {
+          "transitions": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "accepting": [
+            0
+          ]
+        },
+        "right": {
+          "transitions": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "accepting": [
+            0
+          ]
+        }
+      },
+      "status": "COUNTEREXAMPLE_FOUND",
+      "counterexample": {
+        "word": "1001",
+        "lhs": true,
+        "rhs": false
+      },
+      "discovery": {
+        "method": "stream equivalence",
+        "seed": 1729,
+        "sample_words": [
+          "",
+          "0",
+          "1",
+          "00",
+          "01",
+          "10",
+          "11",
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "observations": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ]
+      }
+    },
+    "stream/1010-01/121210-010": {
+      "track": "C",
+      "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 0 else 1) else (if q == 1 then (if b then 0 else 1) else (0))) s; (q == 1)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 2 else 1) else (if q == 1 then (if b then 2 else 1) else (if q == 2 then (if b then 0 else 1) else (0)))) s; (q == 1)) w 0",
+      "description": "Do these 2- and 3-state machines agree on every finite binary word?",
+      "scope": "Deterministic binary automata starting at state zero, including the empty word",
+      "machines": {
+        "left": {
+          "transitions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "accepting": [
+            1
+          ]
+        },
+        "right": {
+          "transitions": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "accepting": [
+            1
+          ]
+        }
+      },
+      "status": "FORMALLY_VERIFIED",
+      "invariant": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "proof": {
+        "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 0 else 1) else (if q == 1 then (if b then 0 else 1) else (0))) s; (q == 1)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 2 else 1) else (if q == 1 then (if b then 2 else 1) else (if q == 2 then (if b then 0 else 1) else (0)))) s; (q == 1)) w 0",
+        "sha256": "2e5a911c0ac1d0a2ff6736c8a7954cb35e675c3c5601fb50692317394b4eaa56",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example08.lean"
+      },
+      "discovery": {
+        "method": "stream equivalence",
+        "seed": 1729,
+        "sample_words": [
+          "",
+          "0",
+          "1",
+          "00",
+          "01",
+          "10",
+          "11",
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "observations": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      }
+    },
+    "stream/0110-10/012010-100": {
+      "track": "C",
+      "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 1) else (0))) s; (q == 0)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 2) else (if q == 2 then (if b then 0 else 1) else (0)))) s; (q == 0)) w 0",
+      "description": "Do these 2- and 3-state machines agree on every finite binary word?",
+      "scope": "Deterministic binary automata starting at state zero, including the empty word",
+      "machines": {
+        "left": {
+          "transitions": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "accepting": [
+            0
+          ]
+        },
+        "right": {
+          "transitions": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "accepting": [
+            0
+          ]
+        }
+      },
+      "status": "FORMALLY_VERIFIED",
+      "invariant": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "proof": {
+        "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 1) else (0))) s; (q == 0)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 2) else (if q == 2 then (if b then 0 else 1) else (0)))) s; (q == 0)) w 0",
+        "sha256": "8370cba15732ef6a6020bca58ce8c3ccac5b5980b5ed673460e975dafae67d66",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example09.lean"
+      },
+      "discovery": {
+        "method": "stream equivalence",
+        "seed": 1729,
+        "sample_words": [
+          "",
+          "0",
+          "1",
+          "00",
+          "01",
+          "10",
+          "11",
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "observations": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    "stream/11223220-1000/121112-100": {
+      "track": "C",
+      "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 1) else (if q == 1 then (if b then 2 else 2) else (if q == 2 then (if b then 2 else 3) else (if q == 3 then (if b then 0 else 2) else (0))))) s; (q == 0)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 2 else 1) else (if q == 1 then (if b then 1 else 1) else (if q == 2 then (if b then 2 else 1) else (0)))) s; (q == 0)) w 0",
+      "description": "Do these 4- and 3-state machines agree on every finite binary word?",
+      "scope": "Deterministic binary automata starting at state zero, including the empty word",
+      "machines": {
+        "left": {
+          "transitions": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "accepting": [
+            0
+          ]
+        },
+        "right": {
+          "transitions": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "accepting": [
+            0
+          ]
+        }
+      },
+      "status": "COUNTEREXAMPLE_FOUND",
+      "counterexample": {
+        "word": "0001",
+        "lhs": true,
+        "rhs": false
+      },
+      "discovery": {
+        "method": "stream equivalence",
+        "seed": 1729,
+        "sample_words": [
+          "",
+          "0",
+          "1",
+          "00",
+          "01",
+          "10",
+          "11",
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "observations": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "stream/111201-011/11123221-0110": {
+      "track": "C",
+      "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 1) else (if q == 1 then (if b then 2 else 1) else (if q == 2 then (if b then 1 else 0) else (0)))) s; (q == 1) || (q == 2)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 1) else (if q == 1 then (if b then 2 else 1) else (if q == 2 then (if b then 2 else 3) else (if q == 3 then (if b then 1 else 2) else (0))))) s; (q == 1) || (q == 2)) w 0",
+      "description": "Do these 3- and 4-state machines agree on every finite binary word?",
+      "scope": "Deterministic binary automata starting at state zero, including the empty word",
+      "machines": {
+        "left": {
+          "transitions": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "accepting": [
+            1,
+            2
+          ]
+        },
+        "right": {
+          "transitions": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "accepting": [
+            1,
+            2
+          ]
+        }
+      },
+      "status": "COUNTEREXAMPLE_FOUND",
+      "counterexample": {
+        "word": "0110",
+        "lhs": true,
+        "rhs": false
+      },
+      "discovery": {
+        "method": "stream equivalence",
+        "seed": 1729,
+        "sample_words": [
+          "",
+          "0",
+          "1",
+          "00",
+          "01",
+          "10",
+          "11",
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "observations": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    "stream/0100-01/121210-001": {
+      "track": "C",
+      "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 0) else (0))) s; (q == 1)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 2 else 1) else (if q == 1 then (if b then 2 else 1) else (if q == 2 then (if b then 0 else 1) else (0)))) s; (q == 2)) w 0",
+      "description": "Do these 2- and 3-state machines agree on every finite binary word?",
+      "scope": "Deterministic binary automata starting at state zero, including the empty word",
+      "machines": {
+        "left": {
+          "transitions": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "accepting": [
+            1
+          ]
+        },
+        "right": {
+          "transitions": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "accepting": [
+            2
+          ]
+        }
+      },
+      "status": "FORMALLY_VERIFIED",
+      "invariant": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "proof": {
+        "statement": "(w : List Bool) : (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 1 else 0) else (if q == 1 then (if b then 0 else 0) else (0))) s; (q == 1)) w 0 = (fun (xs : List Bool) (s : Nat) => let q := xs.foldl (fun q b => if q == 0 then (if b then 2 else 1) else (if q == 1 then (if b then 2 else 1) else (if q == 2 then (if b then 0 else 1) else (0)))) s; (q == 2)) w 0",
+        "sha256": "b394c3c00baee327e5b1142b2228fc69ee21ad55e1879b17e0ba7c6fde617948",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms",
+        "file": "Example12.lean"
+      },
+      "discovery": {
+        "method": "stream equivalence",
+        "seed": 1729,
+        "sample_words": [
+          "",
+          "0",
+          "1",
+          "00",
+          "01",
+          "10",
+          "11",
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "observations": [
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "seed": 1729,
+  "attempts": {
+    "truncate/3": {
+      "statement": "Dropping the third literal of every ternary clause preserves satisfiability.",
+      "track": "A",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "counterexample": {
+        "original": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            -1
+          ],
+          [
+            -2
+          ]
+        ],
+        "reduced": [
+          [
+            1,
+            2
+          ],
+          [
+            -1
+          ],
+          [
+            -2
+          ]
+        ],
+        "model": [
+          false,
+          false,
+          true
+        ]
+      },
+      "algorithm": {
+        "problem": "Decide 3-CNF satisfiability",
+        "method": "Truncate then run SCC 2-SAT",
+        "correctness": "Reduced SAT implies original SAT. Converse refuted.",
+        "termination": "One truncation pass followed by finite SCC traversal.",
+        "time": "O(n+m) for width at most three",
+        "space": "O(n+m)",
+        "baseline": "Exhaustive search on both formulas"
+      }
+    },
+    "eliminate/2": {
+      "status": "EXPERIMENTALLY_SUPPORTED",
+      "track": "A",
+      "statement": "Bound-2 single-pass elimination with complete fallback decides CNF satisfiability.",
+      "cases": [
+        {
+          "n": 6,
+          "clauses": 9,
+          "eliminated": [
+            1,
+            3,
+            5
+          ],
+          "fallback": "two_sat",
+          "sat": false
+        },
+        {
+          "n": 5,
+          "clauses": 10,
+          "eliminated": [],
+          "fallback": "two_sat",
+          "sat": false
+        },
+        {
+          "n": 0,
+          "clauses": 0,
+          "eliminated": [],
+          "fallback": "two_sat",
+          "sat": true
+        },
+        {
+          "n": 0,
+          "clauses": 1,
+          "eliminated": [],
+          "fallback": "two_sat",
+          "sat": false
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": false
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [
+            1
+          ],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": false
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": false
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": false
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        },
+        {
+          "n": 5,
+          "clauses": 24,
+          "eliminated": [],
+          "fallback": "dpll",
+          "sat": true
+        }
+      ],
+      "algorithm": {
+        "problem": "Boolean CNF decision, n variables and m clauses.",
+        "method": "Eliminate a variable when its positive and negative occurrence counts have product at most 2. Use SCC on a binary remainder and DPLL otherwise.",
+        "correctness": "Each original model satisfies every resolvent. Given a model of all resolvents, competing pivot requirements would falsify one resolvent. Choose a consistent pivot value and extend in reverse elimination order.",
+        "termination": "The preprocessing loop visits n pivots. Every DPLL branch assigns a fresh variable.",
+        "time": "With bound B, active clauses S \u2264 m+nB. Expected hash-table preprocessing time O(n*S*n + n*B*n). A conservative DPLL bound is O(2^n * (n+1)^2 * (S+1)) on canonical clauses. Exponential worst-case upper bound.",
+        "space": "O((n+1)^2*(S+1)) literal slots across retained DPLL frames, plus input representation.",
+        "baseline": "Glucose 3 on the identical CNFs",
+        "adversarial": "Pigeonhole, odd-charge cycle, empty clause, empty formula, random and planted ternary instances.",
+        "provenance": "Bounded Davis\u2013Putnam elimination variant. No novelty claim."
+      }
+    },
+    "nand/6/3": {
+      "statement": "No circuit of at most 3 two-input NAND gates computes table 6 from a,b without free constants.",
+      "track": "B",
+      "status": "EXPERIMENTALLY_SUPPORTED",
+      "frontier_sizes": [
+        3,
+        10,
+        27
+      ],
+      "scope": "Two-input single-output NAND DAGs; fan-out and repeated gate inputs allowed.",
+      "reasoning": "Topologically order gates. Enumerate each new signal from each unordered pair already available. A repeated signal can reuse its earlier wire. Equal signal sets have identical one-gate extensions."
+    },
+    "nand/6/4": {
+      "statement": "No circuit of at most 4 two-input NAND gates computes table 6 from a,b without free constants.",
+      "track": "B",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "frontier_sizes": [
+        3,
+        10,
+        27,
+        56
+      ],
+      "scope": "Two-input single-output NAND DAGs; fan-out and repeated gate inputs allowed.",
+      "reasoning": "Topologically order gates. Enumerate each new signal from each unordered pair already available. A repeated signal can reuse its earlier wire. Equal signal sets have identical one-gate extensions.",
+      "counterexample": {
+        "gates": [
+          [
+            10,
+            12,
+            7
+          ],
+          [
+            7,
+            10,
+            13
+          ],
+          [
+            7,
+            12,
+            11
+          ],
+          [
+            11,
+            13,
+            6
+          ]
+        ],
+        "output": 6
+      }
+    },
+    "assoc/2": {
+      "statement": "(a b c : Bool) : (let g := fun (a b : Bool) => if a then (if b then false else false) else (if b then true else false); g (g a b) c = g a (g b c))",
+      "track": "C",
+      "solver_result": "sat",
+      "counterexample": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "lhs": true,
+        "rhs": false
+      },
+      "algebraic_normal_form": "y ^ (x & y)",
+      "status": "COUNTEREXAMPLE_FOUND"
+    },
+    "comm/6": {
+      "statement": "(a b : Bool) : (let g := fun (a b : Bool) => if a then (if b then false else true) else (if b then true else false); g a b = g b a)",
+      "track": "C",
+      "solver_result": "unsat",
+      "counterexample": null,
+      "algebraic_normal_form": "x ^ y",
+      "status": "FORMALLY_VERIFIED",
+      "proof": {
+        "statement": "(a b : Bool) : (let g := fun (a b : Bool) => if a then (if b then false else true) else (if b then true else false); g a b = g b a)",
+        "source": "theorem pnpChecked (a b : Bool) : (let g := fun (a b : Bool) => if a then (if b then false else true) else (if b then true else false); g a b = g b a) := by\n  cases a <;> cases b <;> rfl\n#print axioms pnpChecked\n",
+        "sha256": "9305e01a498d41c361c564fcb697cf56d8ba48d44927b9c21f95c1286d864d8f",
+        "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+        "status": "FORMALLY_VERIFIED",
+        "diagnostic": "'pnpChecked' does not depend on any axioms"
+      }
+    },
+    "distribute/6/6": {
+      "statement": "(a b c : Bool) : (let g := fun (a b : Bool) => if a then (if b then false else true) else (if b then true else false); let h := fun (a b : Bool) => if a then (if b then false else true) else (if b then true else false); g a (h b c) = h (g a b) (g a c))",
+      "track": "C",
+      "domain": "Boolean values",
+      "g": 6,
+      "h": 6,
+      "status": "COUNTEREXAMPLE_FOUND",
+      "counterexample": {
+        "a": true,
+        "b": false,
+        "c": false,
+        "lhs": true,
+        "rhs": false
+      }
+    }
+  },
+  "proofs": {
+    "double_neg": {
+      "statement": "(a : Bool) : (!(!a)) = a",
+      "source": "theorem pnpChecked (a : Bool) : (!(!a)) = a := by\n  cases a <;> rfl\n#print axioms pnpChecked\n",
+      "sha256": "87c0c26c9e4ca4b70447b33c615c642b90b89fab1730af804fa67f3d6921e8cf",
+      "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+      "status": "FORMALLY_VERIFIED",
+      "diagnostic": "'pnpChecked' does not depend on any axioms"
+    },
+    "resolution": {
+      "statement": "(p a b : Prop) (h : p \u2228 a) (k : \u00acp \u2228 b) : a \u2228 b",
+      "source": "theorem pnpChecked (p a b : Prop) (h : p \u2228 a) (k : \u00acp \u2228 b) : a \u2228 b := by\n  exact h.elim (fun hp => k.elim (fun hn => False.elim (hn hp)) Or.inr) Or.inl\n#print axioms pnpChecked\n",
+      "sha256": "36a78b5d327f0fbef93a4aeb5f835705e2f0b32c6219e099dab9dc5c8e130e5b",
+      "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+      "status": "FORMALLY_VERIFIED",
+      "diagnostic": "'pnpChecked' does not depend on any axioms"
+    }
+  },
+  "benchmark": [
+    {
+      "family": "random",
+      "n": 4,
+      "clauses": 16,
+      "solver": "exhaustive",
+      "ns": 136300,
+      "python_peak_bytes": 1600,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 4,
+      "clauses": 16,
+      "solver": "dpll",
+      "ns": 106000,
+      "python_peak_bytes": 2880,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 4,
+      "clauses": 16,
+      "solver": "glucose",
+      "ns": 67500,
+      "python_peak_bytes": 1387,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 4,
+      "clauses": 16,
+      "solver": "exhaustive",
+      "ns": 112100,
+      "python_peak_bytes": 1456,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 4,
+      "clauses": 16,
+      "solver": "dpll",
+      "ns": 90200,
+      "python_peak_bytes": 3048,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 4,
+      "clauses": 16,
+      "solver": "glucose",
+      "ns": 50800,
+      "python_peak_bytes": 1387,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 4,
+      "clauses": 8,
+      "solver": "exhaustive",
+      "ns": 82800,
+      "python_peak_bytes": 1456,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 4,
+      "clauses": 8,
+      "solver": "dpll",
+      "ns": 112500,
+      "python_peak_bytes": 2624,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 4,
+      "clauses": 8,
+      "solver": "glucose",
+      "ns": 36100,
+      "python_peak_bytes": 1387,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 4,
+      "clauses": 8,
+      "solver": "two_sat",
+      "ns": 197500,
+      "python_peak_bytes": 10792,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "exhaustive",
+      "ns": 298800,
+      "python_peak_bytes": 1560,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "dpll",
+      "ns": 195800,
+      "python_peak_bytes": 4016,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "glucose",
+      "ns": 43000,
+      "python_peak_bytes": 1387,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "two_sat",
+      "ns": 173700,
+      "python_peak_bytes": 14968,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 6,
+      "clauses": 24,
+      "solver": "exhaustive",
+      "ns": 184700,
+      "python_peak_bytes": 1472,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 6,
+      "clauses": 24,
+      "solver": "dpll",
+      "ns": 151500,
+      "python_peak_bytes": 4040,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 6,
+      "clauses": 24,
+      "solver": "glucose",
+      "ns": 57000,
+      "python_peak_bytes": 1768,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 6,
+      "clauses": 24,
+      "solver": "exhaustive",
+      "ns": 202600,
+      "python_peak_bytes": 1472,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 6,
+      "clauses": 24,
+      "solver": "dpll",
+      "ns": 150400,
+      "python_peak_bytes": 4040,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 6,
+      "clauses": 24,
+      "solver": "glucose",
+      "ns": 55600,
+      "python_peak_bytes": 1736,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 6,
+      "clauses": 12,
+      "solver": "exhaustive",
+      "ns": 315300,
+      "python_peak_bytes": 1472,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 6,
+      "clauses": 12,
+      "solver": "dpll",
+      "ns": 233600,
+      "python_peak_bytes": 4768,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 6,
+      "clauses": 12,
+      "solver": "glucose",
+      "ns": 39700,
+      "python_peak_bytes": 1387,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 6,
+      "clauses": 12,
+      "solver": "two_sat",
+      "ns": 188300,
+      "python_peak_bytes": 15392,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "exhaustive",
+      "ns": 302900,
+      "python_peak_bytes": 1472,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "dpll",
+      "ns": 188200,
+      "python_peak_bytes": 4016,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "glucose",
+      "ns": 37600,
+      "python_peak_bytes": 1387,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "two_sat",
+      "ns": 168900,
+      "python_peak_bytes": 14896,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 8,
+      "clauses": 32,
+      "solver": "exhaustive",
+      "ns": 2286400,
+      "python_peak_bytes": 1696,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 8,
+      "clauses": 32,
+      "solver": "dpll",
+      "ns": 1144000,
+      "python_peak_bytes": 20848,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "random",
+      "n": 8,
+      "clauses": 32,
+      "solver": "glucose",
+      "ns": 70000,
+      "python_peak_bytes": 1768,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 8,
+      "clauses": 32,
+      "solver": "exhaustive",
+      "ns": 1661200,
+      "python_peak_bytes": 1488,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 8,
+      "clauses": 32,
+      "solver": "dpll",
+      "ns": 1033400,
+      "python_peak_bytes": 19096,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "planted",
+      "n": 8,
+      "clauses": 32,
+      "solver": "glucose",
+      "ns": 64200,
+      "python_peak_bytes": 1768,
+      "sat": true,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 8,
+      "clauses": 16,
+      "solver": "exhaustive",
+      "ns": 1227600,
+      "python_peak_bytes": 1488,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 8,
+      "clauses": 16,
+      "solver": "dpll",
+      "ns": 386100,
+      "python_peak_bytes": 7648,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 8,
+      "clauses": 16,
+      "solver": "glucose",
+      "ns": 42700,
+      "python_peak_bytes": 1387,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "tseitin",
+      "n": 8,
+      "clauses": 16,
+      "solver": "two_sat",
+      "ns": 236500,
+      "python_peak_bytes": 18352,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "exhaustive",
+      "ns": 303300,
+      "python_peak_bytes": 1472,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "dpll",
+      "ns": 191100,
+      "python_peak_bytes": 4016,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "glucose",
+      "ns": 40200,
+      "python_peak_bytes": 1387,
+      "sat": false,
+      "seed": 1729
+    },
+    {
+      "family": "pigeonhole",
+      "n": 6,
+      "clauses": 9,
+      "solver": "two_sat",
+      "ns": 173100,
+      "python_peak_bytes": 14824,
+      "sat": false,
+      "seed": 1729
+    }
+  ]
+}

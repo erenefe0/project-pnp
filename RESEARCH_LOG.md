@@ -1,0 +1,49 @@
+# Research log
+
+## 2026-12-17 · Discovery from observations
+
+The [demo](scripts/discovery_demo.py) used seed 1729 and an empty database to propose six Boolean equations and six automata pairs before feeding back any counterexamples. Lean 4.19.0 checked eight generated proofs with no axiom dependencies. Four conjectures had concrete counterexamples. [Results, observations and SHA-256 digests](research/examples/results.json) accompany the individual Lean files.
+
+| Family | Verified | Refuted | Example |
+|---|---|---|---|
+| Boolean expressions | 5 | 1 | [Example 04](research/examples/Example04.lean) proves that a OR ((a XOR b) AND (b OR c)) equals a OR b. The refuted equation failed at true, true, false with the identity function. |
+| Binary automata | 3 | 3 | All six pairs agreed on 15 words through length three. The shortest disagreements for three pairs were `1001`, `0001` and `0110`. [Example 08](research/examples/Example08.lean) uses three reachable state pairs to prove equality for all finite words. |
+
+A separate eight-iteration `stream` session updated its samples after each attempt. Its first pair failed on `1001` and the next seven proofs passed the audit. These runs have different histories. The comparisons establish no general success rate. The small local Qwen2.5 0.5B Q4_K_M model also produced unusable suggestions. In a three-iteration CPU run two suggestions conflicted with earlier counterexamples and one failed validation. The director used symbolic proposals in those three iterations.
+
+These are bounded discovery experiments. No literature-wide novelty or result about P versus NP follows.
+
+## 2026-12-17 · Integrity review
+
+Windows passed 27 tests. Linux passed 26 and skipped the Lean integration test in the Python-only container. A fresh Windows session verified `comm/6` and refuted `assoc/2`. Regression tests also cover rejecting proof evidence for a different theorem and retaining the model selection and literature snapshot on resume.
+
+The exhaustive, DPLL and SCC solvers consumed one-shot clause iterators during validation. All three returned a model for the contradictory stream [(1,), (-1,)]. Validation now materializes each clause before solving. The seeded replay matched all 42 previous decisions, all seven experiment records and both stored proofs. Timings and memory samples were excluded from comparison.
+
+Lean 4.19.0 verified the case analysis in `pnp proof verify bool_iterate_cases` with zero axiom dependencies. For every Boolean endofunction f and input x, f(f(f(x))) = f(x). The proof splits on x and both outputs of f. The older Mathlib-based proof retains its original audit result. Source SHA-256 is `0b741a64f3172eb20eda8e94f5374efbba2f63a915b71f28033eca0bf4669d35`.
+
+## 2026-11-26 · First Windows baseline
+
+Hardware inspection reported an Intel Core i7-14650HX, 34,066,239,488 bytes of physical RAM and an RTX 5070 Laptop GPU with 8,151 MiB of VRAM. The SAT and kernel checks ran on the CPU.
+
+The first eight-attempt session was `a8125251-1843-47d9-8afa-dbbf65f9fbe7`. Four gate laws passed Lean verification and four conjectures had counterexamples. One of the four failures concerned the specific resolution procedure at a zero-resolvent budget. Its SAT decision remained UNKNOWN.
+
+| Experiment | Observed result |
+|---|---|
+| Delete the third literal of every ternary clause | The CNF with clauses (x ∨ y ∨ z), ¬x, ¬y has model (false, false, true). After truncation the reduced formula is unsatisfiable. |
+| Bound-two variable elimination | All 28 generated, structured and boundary cases agreed with Glucose. The algorithm retains an exponential DPLL fallback. |
+| Two-input NAND circuits for XOR | Enumeration found no XOR circuit through three gates and produced a replayable four-gate circuit. Inputs and fan-out are free. Complementation and constants have no free implementation. |
+| Associativity of truth table 2 | The triple (true, false, true) produces different left and right values. |
+| XOR commutativity | The case proof passed Lean and the axiom audit. |
+| Double Boolean negation and propositional resolution | Lean 4.19.0 checked both individual declarations with zero axiom dependencies. The first tool invocation failed on an unsupported memory flag. Those failed candidates remain in the local database. |
+| Differential benchmark | The final seeded run produced 42 measurements including Glucose. Every applicable solver matched the reference decision and every returned assignment satisfied the original CNF. |
+
+The restricted NAND experiment and heuristic timings give no conclusion about asymptotic circuit lower bounds or P versus NP. The initial suite uses familiar mathematical facts to validate the equipment. No claim of priority or novelty has been made.
+
+[Machine-readable observations, exact Lean source and benchmark timings](research/baseline.json) · [Reproduction script](scripts/reproduce.py)
+
+## Cross-platform and integration checks
+
+- Windows ran 21 tests successfully. A disposable Linux Python 3.13 container ran 20 tests successfully and completed two research iterations. Its Lean kernel test was skipped because that container contained only the Python stack.
+- Mathlib v4.19.0 supplied 54 cached modules. Both baseline declarations passed again with `Mathlib.Data.Bool.Basic` imported. The library proof of the Boolean iteration identity `f (f (f x)) = f x` compiled, but its axiom report included `propext`. The strict zero-axiom audit kept this proof at `PROOF_CANDIDATE`. Reproduce with `pnp proof verify bool_iterate`.
+- Ollama returned two accepted research keys using Qwen2.5 0.5B Q4_K_M. The explicit CPU run selected `distribute/1/1`; the automatic-device run selected `assoc/3`. The latter session recovered from an earlier wall-time limit. GPU layer placement was not instrumented.
+- The built dashboard displayed stored attempts and agent events in Chrome. Its benchmark chart and numeric table rendered at a 390 × 844 viewport. Local API session `8c321972-3bee-4483-bb35-e86d4ff28f86` paused, resumed, completed four attempts and appeared in the report export. The API rejected a control request missing its required header.
