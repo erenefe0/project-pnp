@@ -1,5 +1,11 @@
 # Research log
 
+## 2026-12-18 · Release checks
+
+The Windows suite passed all 60 tests on the final run. An earlier run returned `PROOF_CANDIDATE` for resolution. Its diagnostic was absent from the assertion output and the cause remains unknown. Five direct rechecks passed the zero-axiom audit. The integration test now includes diagnostics and checks that the false associativity claim produces a Lean error. The Linux Python 3.13 container passed 56 tests and skipped the four checks requiring Lean. Ruff and the TypeScript production build passed.
+
+In Chrome, selecting stream equivalence and starting a four-iteration session produced three verified results and a disagreement on `0000`. Searching for `1001` also surfaced the earlier witness at a 390-pixel viewport. The discovery list now names the individual machines and shows the witness or reachable-pair count.
+
 ## 2026-12-17 · Discovery from observations
 
 The [demo](scripts/discovery_demo.py) used seed 1729 and an empty database to propose six Boolean equations and six automata pairs before feeding back any counterexamples. Lean 4.19.0 checked eight generated proofs with no axiom dependencies. Four conjectures had concrete counterexamples. [Results, observations and SHA-256 digests](research/examples/results.json) accompany the individual Lean files.

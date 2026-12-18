@@ -66,6 +66,32 @@ export function generatedEquations(attempts: Attempt[]) {
 
 type Equation = ReturnType<typeof generatedEquations>[number];
 
+function Summary({ equation }: { equation: Equation }) {
+  const { key, evidence, origin } = equation;
+  if (!evidence.machines || !key.startsWith("stream/")) {
+    return (
+      <span>
+        <small>{origin}</small>
+        <code>{evidence.statement ?? key}</code>
+      </span>
+    );
+  }
+  const [, left, right] = key.split("/");
+  const word = evidence.counterexample?.word;
+  return (
+    <span>
+      <small>
+        {origin} · {evidence.machines.left.transitions.length} and{" "}
+        {evidence.machines.right.transitions.length} states
+        {typeof word === "string"
+          ? ` · Disagree on ${displayValue(word)}`
+          : evidence.invariant && ` · ${evidence.invariant.length} reachable pairs`}
+      </small>
+      <code>L({left}) = L({right})?</code>
+    </span>
+  );
+}
+
 function displayValue(value: unknown) {
   return value === "" ? "ε (empty word)" : JSON.stringify(value);
 }
@@ -122,6 +148,7 @@ function EvidencePanel({ equation }: { equation: Equation }) {
   const observations = discovery?.observations;
   return (
     <div className="evidence">
+      {evidence.description && <p>{evidence.description}</p>}
       {evidence.scope && <p>{evidence.scope}</p>}
       {evidence.description && evidence.statement && (
         <details>
@@ -325,6 +352,9 @@ export function Discovery({
         row.key,
         row.evidence.statement,
         row.evidence.description,
+        typeof row.evidence.counterexample?.word === "string"
+          ? row.evidence.counterexample.word
+          : undefined,
         row.evidence.discovery?.model,
         row.evidence.local_inference?.model,
       ].some((field) => field?.toLowerCase().includes(search)),
@@ -345,7 +375,7 @@ export function Discovery({
             <input
               type="search"
               aria-label="Search generated hypotheses"
-              placeholder="Statement, key, model or ID"
+              placeholder="Statement, key, word, model or ID"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
             />
@@ -384,14 +414,7 @@ export function Discovery({
                   setActive(active === equation.id ? undefined : equation.id)
                 }
               >
-                <span>
-                  <small>{equation.origin}</small>
-                  <code>
-                    {equation.evidence.description ??
-                      equation.evidence.statement ??
-                      equation.key}
-                  </code>
-                </span>
+                <Summary equation={equation} />
                 <mark data-state={equation.status}>{equation.status}</mark>
               </button>
               {active === equation.id && <EvidencePanel equation={equation} />}

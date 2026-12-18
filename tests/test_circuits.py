@@ -16,6 +16,9 @@ def test_xor_nand_boundary():
     reason="Lean unavailable",
 )
 def test_real_kernel_accepts_and_rejects():
-    assert verify("resolution")["status"] == "FORMALLY_VERIFIED"
-    assert verify("bool_iterate_cases")["status"] == "FORMALLY_VERIFIED"
-    assert verify("assoc/2")["status"] != "FORMALLY_VERIFIED"
+    for key in ("resolution", "bool_iterate_cases"):
+        proof = verify(key)
+        assert proof["status"] == "FORMALLY_VERIFIED", (key, proof["diagnostic"])
+    rejected = verify("assoc/2")
+    assert rejected["status"] == "PROOF_CANDIDATE", rejected["diagnostic"]
+    assert "error:" in rejected["diagnostic"], rejected["diagnostic"]
