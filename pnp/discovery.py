@@ -1,15 +1,22 @@
 """Synthesize equations from observations of Boolean expression trees."""
 
 import json
+from functools import lru_cache
 from itertools import permutations, product
 from random import Random
 
 import z3
 
 VARIABLES = "abc"
+_NAMES = {v: v for v in VARIABLES}
 OPERATORS = {"A": "&&", "O": "||", "X": "^^"}
 # Each point specifies a,b,c and the two outputs of an arbitrary unary f.
 POINTS = list(product((False, True), repeat=5))
+# Reorder inputs a,b,c without permuting the two outputs of f.
+_RENAMINGS = [
+    tuple(POINTS.index(tuple(p[i] for i in order) + p[3:]) for p in POINTS)
+    for order in permutations(range(3))
+]
 
 
 def parse(code):
@@ -163,11 +170,79 @@ def depends_on(signature, variable):
     return any(value != signature[i ^ toggle] for i, value in enumerate(signature))
 
 
+@lru_cache(maxsize=2048)
+def _table(code):
+    return tuple(evaluate(code, p) for p in POINTS)
+
+
+@lru_cache(maxsize=2048)
+def _signature(code):
+    table = _table(code)
+    return min(tuple(table[i] for i in order) for order in _RENAMINGS)
+
+
+def verified_signatures(db):
+    """One orbit of truth tables per verified Boolean function."""
+    return {
+        _signature(row["key"].split("/")[1])
+        for row in db.execute(
+            "select key from attempts where key like 'synth/%' and status='FORMALLY_VERIFIED'"
+        )
+    }
+
+
+@lru_cache(maxsize=2048)
+def _shape(tree):
+    """Normalize associative nodes, declining duplicate operands and obvious rewrites."""
+    op, *args = tree
+    if not args:
+        return tree
+    children = [_shape(child) for child in args]
+    if None in children:
+        return None
+    # Do this for subterms too. An irrelevant input can hide in a constant
+    # branch even when it affects the other branch of the expression.
+    code = encode(tree, _NAMES)
+    table = _table(code)
+    if any(v in code and not depends_on(table, i) for i, v in enumerate(VARIABLES)):
+        return None
+    if "F" in code and not (depends_on(table, 3) or depends_on(table, 4)):
+        return None
+    if op in OPERATORS:
+        operands = []
+        for child in children:
+            operands.extend(child[1:] if child[0] == op else [child])
+        if len(set(operands)) != len(operands):
+            return None
+        return (op, *sorted(operands))
+    if (op == "N" and children[0][0] == "N") or "FFF" in code:
+        return None
+    return (op, *children)
+
+
+def is_useful(key, covered=()):
+    """A proposal filter only. Both genuine conjectures and false ones may pass."""
+    if not isinstance(key, str):
+        return False
+    try:
+        left, right = terms(key)
+    except ValueError:
+        return False
+    _, a, b = key.split("/")
+    inputs = set(a) & set(VARIABLES + "F")
+    if len(inputs - {"F"}) < 2 or inputs != set(b) & set(VARIABLES + "F"):
+        return False
+    if _signature(a) in covered or _signature(b) in covered:
+        return False
+    shapes = _shape(left), _shape(right)
+    return None not in shapes and shapes[0] != shapes[1]
+
+
 def propose(db, seed, limit=6):
     seen = set()
     learned = set()
     prior = {}
-    covered = set()
+    covered = verified_signatures(db)
     for row in db.execute(
         "select key,status,evidence from attempts where key like 'synth/%' order by rowid"
     ):
@@ -177,8 +252,6 @@ def propose(db, seed, limit=6):
         if row["status"] == "FORMALLY_VERIFIED":
             for term in row["key"].split("/")[1:]:
                 prior[term] = row["key"]
-                if len(covered) < 512:
-                    covered.add(tuple(evaluate(term, p) for p in POINTS))
     rng = Random(seed + len(seen))
     reused = rng.sample(sorted(prior), min(4, len(prior)))
     pool = list(VARIABLES) + reused
@@ -210,7 +283,7 @@ def propose(db, seed, limit=6):
             continue
         pool.append(code)
         sources[code] = parents
-        signature = tuple(evaluate(code, POINTS[i]) for i in samples)
+        signature = tuple(_table(code)[i] for i in samples)
         if len(set(signature)) == 1:
             continue
         group = buckets.setdefault(signature, [])
@@ -233,15 +306,17 @@ def propose(db, seed, limit=6):
             _, a, b = key.split("/")
             # Normalizing names may permute sample points. Require agreement
             # in the exact variable order that will later appear in Lean.
-            if any(evaluate(a, POINTS[i]) != evaluate(b, POINTS[i]) for i in samples):
+            if any(_table(a)[i] != _table(b)[i] for i in samples):
                 continue
-            sig = tuple(evaluate(a, p) for p in POINTS)
+            if not is_useful(key, covered):
+                continue
+            covered.update((_signature(a), _signature(b)))
+            sig = _table(a)
             support = sum(depends_on(sig, i) for i in range(3))
             cost_difference = abs(
                 sum(t.isupper() for t in a) - sum(t.isupper() for t in b)
             )
             scores[key] = (
-                sig not in covered,
                 support,
                 depends_on(sig, 3) or depends_on(sig, 4),
                 cost_difference,

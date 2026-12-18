@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { BoundChecks, type BoundData } from "./Bounds";
 
 export type Attempt = {
   id: string;
@@ -52,27 +53,53 @@ function origin(evidence: Evidence) {
   if (method === "observational synthesis") return "Symbolic synthesis";
   if (method === "local model synthesis") return "Local model";
   if (method === "stream equivalence") return "Stream equivalence";
+  if (method === "graph bounds") return "Graph bounds";
   return method ?? "Unspecified source";
 }
 
 export function generatedEquations(attempts: Attempt[]) {
   return attempts
-    .filter((a) => a.key.startsWith("synth/") || a.key.startsWith("stream/"))
+    .filter((a) => /^(synth|stream|bound)\//.test(a.key))
     .map((attempt) => {
       const evidence: Evidence = JSON.parse(attempt.evidence);
-      return { ...attempt, evidence, origin: origin(evidence) };
+      const bound = attempt.key.startsWith("bound/")
+        ? (evidence as BoundData)
+        : undefined;
+      return { ...attempt, evidence, bound, origin: origin(evidence) };
     });
 }
 
 type Equation = ReturnType<typeof generatedEquations>[number];
 
-function Summary({ equation }: { equation: Equation }) {
-  const { key, evidence, origin } = equation;
-  if (!evidence.machines || !key.startsWith("stream/")) {
+export function Summary({
+  equation,
+  compact = false,
+}: {
+  equation: Equation;
+  compact?: boolean;
+}) {
+  const { key, evidence, origin, bound } = equation;
+  if (bound) {
+    return (
+      <span>
+        <small>
+          {origin} · Restricted circuits
+          {bound.tested_graphs != null &&
+            ` · ${bound.tested_graphs} graph${bound.tested_graphs === 1 ? "" : "s"} beyond training`}
+          {bound.violations != null &&
+            ` · ${bound.violations} violation${bound.violations === 1 ? "" : "s"}`}
+        </small>
+        <code>{evidence.statement ?? bound.discovery?.statement ?? key}</code>
+      </span>
+    );
+  }
+  if (compact || !evidence.machines || !key.startsWith("stream/")) {
     return (
       <span>
         <small>{origin}</small>
-        <code>{evidence.statement ?? key}</code>
+        <code>
+          {(compact && evidence.description) || evidence.statement || key}
+        </code>
       </span>
     );
   }
@@ -85,9 +112,12 @@ function Summary({ equation }: { equation: Equation }) {
         {evidence.machines.right.transitions.length} states
         {typeof word === "string"
           ? ` · Disagree on ${displayValue(word)}`
-          : evidence.invariant && ` · ${evidence.invariant.length} reachable pairs`}
+          : evidence.invariant &&
+            ` · ${evidence.invariant.length} reachable pairs`}
       </small>
-      <code>L({left}) = L({right})?</code>
+      <code>
+        L({left}) = L({right})?
+      </code>
     </span>
   );
 }
@@ -141,21 +171,11 @@ function Witness({ values }: { values: Record<string, unknown> }) {
   );
 }
 
-function EvidencePanel({ equation }: { equation: Equation }) {
-  const { evidence, origin, id, key, session } = equation;
-  const { discovery, local_inference: model, proof, counterexample } = evidence;
-  const words = discovery?.sample_words;
-  const observations = discovery?.observations;
+function EquationChecks({ equation }: { equation: Equation }) {
+  const { evidence, origin } = equation;
+  const { discovery, local_inference: model, counterexample } = evidence;
   return (
-    <div className="evidence">
-      {evidence.description && <p>{evidence.description}</p>}
-      {evidence.scope && <p>{evidence.scope}</p>}
-      {evidence.description && evidence.statement && (
-        <details>
-          <summary>Exact statement</summary>
-          <pre>{evidence.statement}</pre>
-        </details>
-      )}
+    <>
       <div className="evidence-grid">
         <div>
           <h3>Generation</h3>
@@ -249,6 +269,30 @@ function EvidencePanel({ equation }: { equation: Equation }) {
         </div>
       </div>
       {counterexample && <Witness values={counterexample} />}
+    </>
+  );
+}
+
+function EvidencePanel({ equation }: { equation: Equation }) {
+  const { evidence, id, key, session, bound } = equation;
+  const { discovery, local_inference: model, proof } = evidence;
+  const words = discovery?.sample_words;
+  const observations = discovery?.observations;
+  return (
+    <div className="evidence">
+      {evidence.description && <p>{evidence.description}</p>}
+      {evidence.scope && <p>{evidence.scope}</p>}
+      {evidence.description && evidence.statement && (
+        <details>
+          <summary>Exact statement</summary>
+          <pre>{evidence.statement}</pre>
+        </details>
+      )}
+      {bound ? (
+        <BoundChecks data={bound} />
+      ) : (
+        <EquationChecks equation={equation} />
+      )}
       {words && observations && words.length === observations.length && (
         <details>
           <summary>Agreement on sampled words</summary>
@@ -351,6 +395,8 @@ export function Discovery({
         row.session,
         row.key,
         row.evidence.statement,
+        row.bound?.discovery?.statement,
+        row.origin,
         row.evidence.description,
         typeof row.evidence.counterexample?.word === "string"
           ? row.evidence.counterexample.word
@@ -366,7 +412,7 @@ export function Discovery({
       <h2>Generated hypotheses</h2>
       {equations.length === 0 ? (
         <p>
-          Start an equation or stream discovery session to inspect new
+          Start a circuit bounds, equation or stream session to inspect new
           hypotheses here.
         </p>
       ) : (

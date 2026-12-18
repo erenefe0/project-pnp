@@ -7,6 +7,38 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+GRAPH_DIGEST = "e556d0779c64ddf25532edfeb59cb30a504839a5fba692025982a56dc88f4408"
+GRAPH_DECLARATIONS = (
+    "matchingSupport",
+    "minimalCoverOccurs",
+    "sameTermSameCover",
+    "minimalCoversSuffice",
+    "supportLowerBound",
+    "connectedSupportLowerBound",
+    "dnfTermsGeSupportPlusOne",
+)
+
+
+def graph_support_input():
+    """Accept only the reviewed theorem, never a path or source from an agent."""
+    path = Path("lean/GraphDNF.lean")
+    if not path.is_file():
+        raise ValueError("run graph_support from the Project PNP checkout")
+    with path.open("rb") as stream:
+        raw = stream.read(65537).replace(b"\r\n", b"\n")
+    if hashlib.sha256(raw).hexdigest() != GRAPH_DIGEST:
+        raise ValueError("graph proof differs from the reviewed source")
+    source = raw.decode()
+    name = GRAPH_DECLARATIONS[-1]
+    statement = source[source.index("theorem " + name) :].split(" := by", 1)[0]
+    return {
+        "source": source,
+        "sha256": GRAPH_DIGEST,
+        "statement": statement,
+        "related_bound": "bound/1D,-1support/1",
+        "declaration": "ProjectPNP.GraphDNF." + name,
+    }
+
 
 def gate(mask, a, b):
     return bool(mask >> (2 * int(a) + int(b)) & 1)
@@ -77,6 +109,14 @@ def lean_binary():
 
 
 def proof_input(key, mathlib=False):
+    if key == "graph_support":
+        if mathlib:
+            raise ValueError("the reviewed graph proof uses Lean core")
+        return graph_support_input()
+    if key.startswith("bound/"):
+        raise ValueError(
+            "a finite study has no automatic proof. Use graph_support for the separate leaf-neighbor theorem"
+        )
     statement, tactic = construct(key)
     source = (
         f"theorem pnpChecked {statement} := by\n  {tactic}\n#print axioms pnpChecked\n"
@@ -153,7 +193,13 @@ def verify(key, mathlib=False):
         except (OSError, subprocess.SubprocessError) as exc:
             return dict(record, status="PROOF_CANDIDATE", diagnostic=str(exc))
     log = (proc.stdout + proc.stderr).strip()
-    ok = proc.returncode == 0 and log == "'pnpChecked' does not depend on any axioms"
+    names = (
+        ["ProjectPNP.GraphDNF." + name for name in GRAPH_DECLARATIONS]
+        if key == "graph_support"
+        else ["pnpChecked"]
+    )
+    expected = "\n".join(f"'{name}' does not depend on any axioms" for name in names)
+    ok = proc.returncode == 0 and log == expected
     return dict(
         record, status="FORMALLY_VERIFIED" if ok else "PROOF_CANDIDATE", diagnostic=log
     )

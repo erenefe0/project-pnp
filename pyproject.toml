@@ -14,5 +14,7 @@ test=["pytest"]
 pnp="pnp.cli:main"
 [tool.setuptools.packages.find]
 include=["pnp*"]
+[tool.setuptools.package-data]
+pnp=["data/*.txt"]
 [tool.pytest.ini_options]
 pythonpath=["."]

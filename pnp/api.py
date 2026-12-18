@@ -65,7 +65,7 @@ def report():
 
 
 @app.post("/api/control/{action}")
-def control(action: str, sid: str = "", mode: str = "mixed"):
+def control(action: str, sid: str = "", mode: str = "bounds"):
     if mode not in MODES:
         raise HTTPException(400, "unknown research mode")
     if action not in {"start", "resume", "stop"}:

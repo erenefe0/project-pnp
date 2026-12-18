@@ -146,6 +146,10 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def investigate(key, log=lambda agent, task: None):
+    if key.startswith("bound/"):
+        from .bounds import investigate as investigate_bound
+
+        return investigate_bound(key, log)
     if key.startswith("stream/"):
         from .streams import investigate as investigate_stream
 

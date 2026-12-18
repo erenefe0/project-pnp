@@ -232,6 +232,10 @@ select {
   color: #021f16;
   background: #a3f2de;
 }
+#bounds-help {
+  flex: 1 1 290px;
+  max-width: 440px;
+}
 .session > div,
 .attempt > code,
 .inspect {
@@ -355,6 +359,37 @@ mark[data-state="UNTESTED"] {
 }
 .witness-inputs code {
   color: #e0e6ea;
+}
+.bound-example {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  border-top: 1px solid #35414a;
+  padding: 16px 0;
+}
+.bound-example > div {
+  flex: 1 1 250px;
+  min-width: 0;
+}
+.bound-example h3 {
+  margin-top: 0;
+}
+.bound-example svg {
+  max-width: 180px;
+}
+.bound-example svg text {
+  fill: #eff9f6;
+}
+.bound-example .violation {
+  color: #f3a8b0;
+}
+.witness-inputs .circuit-metric {
+  color: #90e6ce;
+  font-weight: 600;
+}
+.measures dd {
+  text-align: left;
 }
 
 @media (max-width: 660px) {

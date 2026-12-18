@@ -72,10 +72,26 @@ def machines(key):
     return decode(a), decode(b)
 
 
+def _varied(words, signature):
+    """On mixed words, require more than a constant or the first/last bit."""
+    mixed = [
+        (word, value)
+        for word, value in zip(words, signature, strict=True)
+        if "0" in word and "1" in word
+    ]
+    return all(
+        any(
+            len({value for word, value in mixed if word[index] == bit}) > 1
+            for bit in "01"
+        )
+        for index in (0, -1)
+    )
+
+
 def propose(db, seed, limit=6):
     history = list(
         db.execute(
-            "select key,evidence from attempts where key like 'stream/%' order by rowid"
+            "select key,status,evidence from attempts where key like 'stream/%' order by rowid"
         )
     )
     seen = {row["key"] for row in history}
@@ -87,6 +103,12 @@ def propose(db, seed, limit=6):
         if witness:
             samples.add(witness["word"])
     words = sorted(samples, key=lambda w: (len(w), w))
+    covered = {}
+    for row in history:
+        if row["status"] == "FORMALLY_VERIFIED":
+            previous, _ = machines(row["key"])
+            signature = tuple(previous.accepts(w) for w in words)
+            covered.setdefault(signature, []).append(previous)
     rng = Random(seed + len(history))
     groups = {}
     proposals = {}
@@ -98,6 +120,12 @@ def propose(db, seed, limit=6):
         if not 0 < len(machine.accepting) < len(machine.transitions):
             continue
         signature = tuple(machine.accepts(w) for w in words)
+        if signature in proposals or not _varied(words, signature):
+            continue
+        # Observations index possible duplicates. Only the reachable product
+        # relation establishes that the entire language has been seen before.
+        if any(explore(machine, old)[1] is None for old in covered.get(signature, ())):
+            continue
         group = groups.setdefault(signature, [])
         if machine in group:
             continue

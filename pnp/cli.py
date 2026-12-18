@@ -39,7 +39,7 @@ def main():
                 or group == "hypothesis"
                 and verb == "generate"
             ):
-                sub.add_argument("--mode", choices=MODES, default="mixed")
+                sub.add_argument("--mode", choices=MODES, default="bounds")
                 sub.add_argument("--seed", type=int, default=1729)
             if verb in {"resume", "stop"}:
                 sub.add_argument("session")
@@ -62,7 +62,7 @@ def main():
                 )
                 sub.add_argument(
                     "statement",
-                    help="baseline theorem or canonical synth/ or stream/ key",
+                    help="graph_support, baseline theorem or canonical synth/ or stream/ key",
                 )
             if verb == "test":
                 sub.add_argument(
@@ -110,6 +110,15 @@ def main():
         except ValueError as exc:
             p.error(str(exc))
         with database() as db:
+            parents = []
+            if "related_bound" in out:
+                parents = [
+                    r[0]
+                    for r in db.execute(
+                        "select i.id from items i join attempts a on i.source=a.id where i.kind='conjecture' and a.key=?",
+                        (out["related_bound"],),
+                    )
+                ]
             item(
                 db,
                 "formal_proof"
@@ -119,6 +128,7 @@ def main():
                 out,
                 a.statement,
                 out["status"],
+                parents=parents,
             )
     elif a.cmd == "literature":
         if a.verb == "search":
@@ -166,7 +176,7 @@ def main():
             )
             out = {"report": str(a.output)}
     elif a.verb == "generate":
-        from . import discovery, streams
+        from . import bounds, discovery, streams
 
         with database() as db:
             generated = proposals(db, a.mode, a.seed)
@@ -177,6 +187,9 @@ def main():
             baseline = available(db) if a.mode in ("mixed", "baseline") else []
             out = {
                 "candidates": [*generated, *baseline],
+                "bounds": {
+                    k: bounds.statement(k) for k in generated if k.startswith("bound/")
+                },
                 "equations": {
                     k: discovery.theorem(k)[0]
                     for k in generated

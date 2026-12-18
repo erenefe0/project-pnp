@@ -2,7 +2,7 @@
 
 A local, MIT-licensed research engine for bounded experiments related to P versus NP. Project PNP generates mathematical conjectures, searches for counterexamples and builds Lean 4 proofs for specific statements. It also runs SAT, resolution and restricted circuit experiments. The search takes no position on P versus NP.
 
-**A reproducible discovery run** generated six Boolean equations and six pairs of finite automata. Lean verified eight statements with zero axiom dependencies. The other four conjectures failed on concrete inputs. [Inspect the evidence](research/examples/results.json), [read a generated induction proof](research/examples/Example08.lean) or [replay the run](scripts/discovery_demo.py). Generation here means the engine constructed the statements from observations. Their novelty in the literature is unknown.
+**The restricted circuit study** selected 100 inequalities from 139 small graphs, then tested them on a separate set of 1,024 graphs. The search found counterexamples for 37. Of the 63 survivors, the eighth conjecture received a separate [Lean proof](lean/GraphDNF.lean) after selection. The original finite experiment and the subsequent proof have distinct records. [Read the research log](RESEARCH_LOG.md) or [inspect all 100 outcomes](research/bounds/results.tsv). Literature-wide novelty is unknown.
 
 ## Install
 
@@ -26,6 +26,9 @@ For formal verification install the toolchain in [lean/lean-toolchain](lean/lean
 ## Discover and challenge conjectures
 
 ```shell
+pnp research start --mode bounds --iterations 100 --seed 1729 --seconds 1200
+python scripts/bounds_replay.py research/bounds/plan.json --check
+pnp proof verify graph_support
 pnp research start --mode discover --iterations 8 --seed 1729
 pnp research start --mode stream --iterations 8 --seed 1729
 pnp hypothesis generate --mode discover --seed 37
@@ -36,14 +39,17 @@ python scripts/discovery_demo.py --output-dir replay
 
 | Mode | What the engine does |
 |---|---|
+| `bounds` | Default. Learns inequalities for minimum DNF size and ordered branching programs on monotone graph 2-CNFs. Screens weak or repeated predictions, then searches for violating graphs. |
 | `discover` | Composes Boolean expression trees, groups terms with matching observations and proposes equations. Checks every assignment and both outputs of an arbitrary unary Boolean function, cross-checks with Z3 and generates Lean case proofs. |
 | `stream` | Generates two- to four-state binary automata that agree on short words. Searches their product for a shortest disagreement or synthesizes an induction invariant for **every finite input length**. |
 | `baseline` | Runs the curated SAT, circuit, resolution and gate-law experiments. |
-| `mixed` | The default rotation runs an equation, a baseline task, an automata pair and another baseline task. |
+| `mixed` | Rotates through an equation, a baseline task, an automata pair and another baseline task. |
 
 The director remembers counterexamples, reuses subexpressions from verified conjectures and skips attempted keys. A seed reproduces proposals for the same history. Copy any key returned by `hypothesis generate` to `hypothesis test`. Each key can be scheduled once per database. You can independently rerun `proof verify` at any time.
 
-The demo generates both initial batches from an empty, temporary database. Use a fresh output directory each time. It writes results and individual Lean sources. Check one independently with `lean replay/Example08.lean`. The exact declaration and its axiom audit determine the formal status. A sample match only suggests a conjecture.
+The bounds replay command uses an in-memory history and checks the recorded order and graph data digests before repeating the measurements. It works even if the local database already contains these attempts. To freeze a new clean plan use `python scripts/bounds_replay.py my-plan.json`. A finite candidate pool can be exhausted. See [the generation rules](DEVELOPMENT.md) for the exact filters and scope.
+
+The older discovery demo generates equations and automata from an empty temporary database. Use a fresh output directory each time. It writes results and individual Lean sources. The [previous examples](research/examples/results.json) were generated at revision `97c2dba` before stricter semantic filters. To check a historical proof independently, run `lean research/examples/Example08.lean`. A match on sampled inputs only suggests a conjecture.
 
 ## Run
 
@@ -84,7 +90,7 @@ Open http://127.0.0.1:8765. Select a research mode under **Activity**. Open **Di
 | Track | Implemented experiment | Evidence |
 |---|---|---|
 | A | Truncate ternary clauses or eliminate low-cost pivots before SCC/DPLL | Concrete failing reduction or Glucose differential tests, algorithm description and complexity accounting |
-| B | Enumerate bounded two-input NAND circuits or run bounded resolution | Replayable circuit/derivation, or a bounded search outcome |
+| B | Mine restricted representation bounds, enumerate bounded two-input NAND circuits or run bounded resolution | Witness graph, finite measurements, replayable circuit or derivation |
 | C | Synthesize Boolean equations and automata equivalences, test gate laws | Replayable witnesses or a generated proof, exact Lean statement and axiom report |
 
 When it verifies a gate property, the director can propose distributivity questions involving that gate. It favors families with fewer refuted candidates. UUIDs, canonical keys, provenance, assumptions, resource samples and evidence edges live in `.pnp/research.sqlite`. The dependency view includes discovery provenance. Lean's own axiom report appears on the proof record.

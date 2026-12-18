@@ -11,10 +11,10 @@
 
 The December review added iterator-safe CNF ingestion, checkpointed planner provenance, theorem-to-attempt checks and an axiom-free Boolean iteration proof. The discovery release added symbolic and local-model equation generation, machine equivalence conjectures, counterexample feedback, generated induction invariants and a dashboard evidence view.
 
-The vertical slice covers all three tracks, from candidate selection to persistent evidence. Hypotheses can be new combinations within the supported grammars. The proof builder uses reviewed tactics. The literature index supports text, Markdown and arXiv metadata. It cannot certify originality.
+The default mode now screens graph inequalities with a separate test corpus and records counterexamples. The 100-candidate study led to a separately verified DNF lower bound. The older modes now screen for redundant truth functions and automata languages. Hypotheses can be new combinations within the supported grammars. The proof builder uses reviewed tactics. The literature index supports text, Markdown and arXiv metadata. It cannot certify originality.
 
 ## Next experiments
 
 - Compare strategies on independent fresh databases using counts of distinct conjectures, witnesses, verified proofs and resource usage.
-- Explore how to reduce redundant Boolean identities and simplify the generated inductive invariants.
+- Challenge the surviving graph bounds on independent graph families and formalize supporting arguments. Track which proof steps were generated and which were added during review.
 - Extend formal coverage of preprocessing lemmas and certificates for restricted computational models. Meta-complexity and algebraic complexity beyond these experiments remain future work.

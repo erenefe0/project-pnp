@@ -1,5 +1,29 @@
 # Research log
 
+## 2026-12-18 · Restricted representation bounds
+
+The previous 100 trials included 46 verified automata pairs representing 22 distinct languages. Applying the new single-equation filter to the 50 previous Boolean candidates independently excludes 40 of them. This retrospective check uses no verified history.
+
+For the new study the symbolic generator screened 193,800 primitive forms and retained 243 after filtering. It selected 100 with distinct feature sets and distinct equality sets. Forty-six involve multiple representation measures. The [ordered plan](research/bounds/plan.json) was saved before the measured run. Training used 139 graphs, and each inequality was checked on the same 1,024 additional graphs. Seed 1729, no language model, 768 MiB sampled worker limit, 1,200 second session limit. The first and last recorded events were 72.86 seconds apart.
+
+| Observation | Count |
+|---|---:|
+| Candidate–graph checks beyond training | 102,400 |
+| Inequalities refuted on seven vertices | 29 |
+| Additional inequalities refuted by eight- or nine-vertex examples | 8 |
+| Conjectures surviving the finite test set | 63 |
+| Individual violations across all candidates | 879 |
+
+All 100 keys, statuses, violation counts and selected witnesses matched the [replay](scripts/bounds_replay.py). The [outcome table](research/bounds/results.tsv) retains the original experimental classifications. Each witness is a dot-separated list of two-digit edges with vertices numbered from zero.
+
+- Candidate 2 proposed P ≤ L + 2. The eight-vertex wheel has D = 8, L = 3 and P = 6. Eleven graphs violated the inequality.
+- Candidate 99 had one violation in the test set. On the tree with edges 01, 04, 07, 08, 12, 13, 45, 46 the expression D + 2 open is 9, while bridge + 2 is 10.
+- Candidate 8 proposed D ≥ support + 1. After selection, we separately constructed a general [Lean proof](lean/GraphDNF.lean) of this lower bound. For a connected loopless symmetric graph with decidable vertex equality and a third vertex outside any given pair, k distinct vertices with a leaf neighbor force every DNF representing the graph CNF to use at least k + 1 terms, even with negative literals. Choose one leaf per support. One cover omits all chosen leaves. Each of k additional covers instead omits one support and the other chosen leaves. No term can match two such covers, since their intersection misses both ends of some edge. The theorem `dnfTermsGeSupportPlusOne` and six supporting declarations passed Lean 4.19.0 with zero axiom dependencies. Run `pnp proof verify graph_support`. The proof applies to the abstract representation, with no reliance on the corpus or implementation of its counters.
+
+The other 62 surviving inequalities remain unproved in this study. No priority claim is made. These bounds concern restricted representations of satisfiable graph formulas and imply no P versus NP separation.
+
+Windows passed 92 tests. A Linux Python 3.13 container passed 87 tests and skipped five requiring Lean. The dashboard production build and Ruff passed. In Chrome the candidate 99 witness showed 9 versus 10 at a 390-pixel viewport.
+
 ## 2026-12-18 · Release checks
 
 The Windows suite passed all 60 tests on the final run. An earlier run returned `PROOF_CANDIDATE` for resolution. Its diagnostic was absent from the assertion output and the cause remains unknown. Five direct rechecks passed the zero-axiom audit. The integration test now includes diagnostics and checks that the false associativity claim produces a Lean error. The Linux Python 3.13 container passed 56 tests and skipped the four checks requiring Lean. Ruff and the TypeScript production build passed.

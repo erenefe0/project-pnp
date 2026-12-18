@@ -3,7 +3,12 @@ import { createRoot } from "react-dom/client";
 import "./style.css";
 import { Graph } from "./Graph";
 import { Benchmarks, type Sample } from "./Benchmarks";
-import { Discovery, generatedEquations, type Attempt } from "./Discovery";
+import {
+  Discovery,
+  Summary,
+  generatedEquations,
+  type Attempt,
+} from "./Discovery";
 type Item = {
   id: string;
   kind: string;
@@ -19,6 +24,7 @@ type Session = {
   config?: string;
 };
 const modes = {
+  bounds: "Restricted circuit bounds",
   mixed: "Discovery and baselines",
   discover: "Generate new equations",
   stream: "Stream equivalence",
@@ -34,7 +40,7 @@ type Data = {
 };
 
 function App() {
-  const [mode, setMode] = useState("mixed");
+  const [mode, setMode] = useState("bounds");
   const [selected, setSelected] = useState<string>();
   const [submitting, setSubmitting] = useState(false);
   const [connectionError, setConnectionError] = useState("");
@@ -194,6 +200,9 @@ function App() {
                 Research mode
                 <select
                   value={mode}
+                  aria-describedby={
+                    mode === "bounds" ? "bounds-help" : undefined
+                  }
                   onChange={(event) => setMode(event.target.value)}
                 >
                   {Object.entries(modes).map(([id, title]) => (
@@ -210,6 +219,12 @@ function App() {
               >
                 Start research
               </button>
+              {mode === "bounds" && (
+                <small id="bounds-help">
+                  Mine inequalities for monotone graph 2-CNF formulas. Test them
+                  on additional graphs to find counterexamples.
+                </small>
+              )}
             </div>
             {sessions
               .filter(
@@ -249,12 +264,7 @@ function App() {
                       className="inspect"
                       onClick={() => openDiscovery(a.id)}
                     >
-                      <small>{eq.origin}</small>
-                      <code>
-                        {eq.evidence.description ??
-                          eq.evidence.statement ??
-                          a.key}
-                      </code>
+                      <Summary equation={eq} compact />
                     </button>
                   ) : (
                     <code>{a.key}</code>

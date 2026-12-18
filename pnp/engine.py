@@ -8,12 +8,12 @@ from contextlib import contextmanager
 
 import psutil
 
-from . import discovery, streams
+from . import bounds, discovery, streams
 from .agents import barriers, catalogue, prioritize
 from .proofs import proof_input
 from .store import ROOT, activity, database, item, uid
 
-MODES = ("mixed", "discover", "stream", "baseline")
+MODES = ("bounds", "mixed", "discover", "stream", "baseline")
 ROTATION = ("discover", "baseline", "stream", "baseline")
 
 
@@ -33,7 +33,7 @@ def director_lock():
 
 
 def options(
-    iterations=4, seconds=120, memory=768, model="", cpu=False, mode="mixed", seed=1729
+    iterations=4, seconds=120, memory=768, model="", cpu=False, mode="bounds", seed=1729
 ):
     if mode not in MODES:
         raise ValueError("invalid research mode")
@@ -89,8 +89,10 @@ def available(db):
     )
 
 
-def proposals(db, mode, seed):
+def proposals(db, mode, seed, sid=None):
     batch = {}
+    if mode == "bounds":
+        batch.update(bounds.propose(db, seed, sid=sid))
     if mode in ("mixed", "discover"):
         batch.update(discovery.propose(db, seed))
     if mode in ("mixed", "stream"):
@@ -101,7 +103,10 @@ def proposals(db, mode, seed):
 def explicit_task(db, key):
     if db.execute("select 1 from attempts where key=?", (key,)).fetchone():
         raise ValueError("hypothesis already attempted or reserved")
-    if key.startswith("synth/"):
+    if key.startswith("bound/"):
+        if key not in {item[0] for item in bounds.pool()[0]}:
+            raise ValueError("not an eligible graph bound")
+    elif key.startswith("synth/"):
         discovery.terms(key)
     elif key.startswith("stream/"):
         streams.machines(key)
@@ -125,7 +130,7 @@ def select_task(db, config, iteration, deadline, sid):
     else:
         modes = [mode]
     for current in modes:
-        generated = proposals(db, current, config.get("seed", 1729))
+        generated = proposals(db, current, config.get("seed", 1729), sid)
         keys = available(db) if current == "baseline" else list(generated)
         if keys:
             break
@@ -151,6 +156,12 @@ def select_task(db, config, iteration, deadline, sid):
             ):
                 planner.update(
                     key=key, accepted=False, reason="contradicted by a previous witness"
+                )
+            elif not discovery.is_useful(candidate, discovery.verified_signatures(db)):
+                planner.update(
+                    key=key,
+                    accepted=False,
+                    reason="trivial or previously covered function",
                 )
             elif candidate in generated:
                 key = candidate
@@ -293,6 +304,7 @@ def run_locked(sid, resume=False, limits=None):
                     aid = uid()
                 planner = checkpoint.get("local_inference")
                 term = {
+                    "bound": "circuit",
                     "synth": "bool",
                     "stream": "automata",
                     "comm": "bool",
@@ -425,7 +437,9 @@ def run_locked(sid, resume=False, limits=None):
                         db,
                         "failed_path",
                         key,
-                        "Exclude this key and retain the counterexample for future sampling."
+                        "Exclude this bound and reuse its witness in later sessions."
+                        if key.startswith("bound/")
+                        else "Exclude this key and retain the counterexample for future sampling."
                         if "discovery" in checkpoint
                         else "Deprioritize this family. Exclude this canonical key.",
                         aid,
