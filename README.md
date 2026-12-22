@@ -114,3 +114,4 @@ Run `python -m pnp.adaptive --replay` and `python -m pnp.adaptive_audit` for the
 Run `python scripts/triage.py` with Lean 4.19.0 for the [50-candidate review](research/novelty/triage-tr.md).
 Use `pnp clique-study --count 100` for restricted monotone CLIQUE lower bounds. See [the experiment and replay commands](research/clique/report-tr.md).
 Run `pnp clique-methods --replay` to reproduce the [bounded method synthesis experiment](research/clique/methods-tr.md).
+Compare methods 24 and 54 with `python scripts/paired.py` and replay the Lean search with `python scripts/search_dual.py`. [Findings and limitations](research/clique/paired-tr.md).

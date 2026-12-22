@@ -32,3 +32,4 @@ Prioritize filtering direct definitional consequences among the 50 remaining exp
 Connect finite slot cardinalities in Distance.lean to graph sums and maxima.
 Explore distinct lower-bound measures beyond the one-extra-leaf family, keeping restricted protocol conclusions separate from general complexity.
 Compare method selection across more independent samples and add a formal account of the weight capacity lemma.
+Connect concrete allocation traces and first partition enumeration to the abstract Dual.lean hypotheses.

@@ -1,0 +1,10 @@
+{
+  "depth": 10,
+  "axioms": [
+    "'Dual.capacity' does not depend on any axioms",
+    "'Dual.weighted' depends on axioms: [propext]",
+    "'Dual.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Dual.firstSplit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "status": "PROOF_CANDIDATE"
+}
