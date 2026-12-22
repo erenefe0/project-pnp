@@ -88,3 +88,4 @@ Lean 4.19.0 accepted Fibers.formula and Fibers.equality with three standard axio
 Excess study, seed 48773. All 100 upper bounds refuted by seven first witnesses. [Details](research/novelty/report-tr.md).
 Seed 481005. All 100 descendants refuted, including 42 in a follow-up stress family. See [report](research/novelty/repairs-tr.md).
 Adaptive run 483001. 100 inequalities, 42 initial and 8 additional refutations. [Scope and audit](research/novelty/adaptive-tr.md).
+Adaptive triage refuted six additional claims and set aside 42 elementary consequences. Two finite counting lemmas compiled without axioms. See [scope](research/novelty/triage-tr.md).

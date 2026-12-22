@@ -1,0 +1,1526 @@
+{
+ "rows": [
+  {
+   "iteration": 2,
+   "id": "e1a51d18f40d25353092116d2b6c6057747984bb8571ac6aea5446f9b6fe357b",
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "min",
+    "degree",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 3,
+   "id": "10796ddb6c4d32a244b07d3768f39964c41972b824c5447f562870fdc9b2ea9e",
+   "topic": "radius <=",
+   "parameter": [
+    "positive",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "group": "nonleaf_center",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 6,
+   "id": "32634e501fe7738ee6aa1409906a438efd18d39ea9b193e10e5aa495a6ad8195",
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "degree"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 11,
+   "id": "4fd9c1eb1d50d492f35b61ea5972569d741a283c2808599c373d19159471c439",
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "common",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 13,
+   "id": "61f26d57b31940387897372eb642097b06d861cb57f73ff2b5cc3ba572ed692d",
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "degree"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 16,
+   "id": "6de495aade501900aa274c5a3205589776d242027cae0de1e033f4cacfec603a",
+   "topic": "centers <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "group": "vertex_count",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 20,
+   "id": "f837f86dba720e01fa78275d0a06c238f7669517a032bea10f1f22de6f6a3a5a",
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "max",
+    "three",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 21,
+   "id": "ee12273199a9fa0666a73ba6293c25f332333b6abe99e68f67ce3db961656214",
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "gradient"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 22,
+   "id": "c9458ba9eee5c84b7475547144673aaabfb0a4db9ecff3033651a2e86e48f5e0",
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "common",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 23,
+   "id": "d13639f72bbdfdeb322fedec8beb655f7b20ae6468e2a1ed04aeac06963a8766",
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "gradient"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 25,
+   "id": "1a48bff5a6427c0efac35c15a26e12c3d4ae9be9cdaf3c1b124c803a77ccf3b5",
+   "topic": "centers <=",
+   "parameter": [
+    "sum",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "group": "nonleaf_center",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 27,
+   "id": "33d11c193d8ea9e399e8740a38cc627becb03408895a73cfebd435984af67dfd",
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "wedges"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 28,
+   "id": "30d51ad22cb71f2766a85b8ed919128ece292bf16f88efba9ab0230b1cb11b5a",
+   "topic": "centers <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "common",
+    "degree"
+   ],
+   "group": "vertex_count",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 29,
+   "id": "6673198fbdd533a7619ed8f74afb13361fe2ddf729d1fd2837e24569fe58a688",
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "boundary",
+    "common"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 30,
+   "id": "fe58acc80591d20e151f5565ca7c66543fe250b6aaab2d5892fabbca9af63c48",
+   "topic": "bridges <=",
+   "parameter": [
+    "positive",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "group": "bridge_forest",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 31,
+   "id": "25471a887b265c76ea5a882ecaf95fc07e33aceaf49835fd5deef74b240760e7",
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "group": "leaf_neighbor",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 35,
+   "id": "42a83ddb516f521a2748616fcb661c4ec30d66040154f5fa7360b21ee6adc738",
+   "topic": "centers <=",
+   "parameter": [
+    "positive",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "group": "nonleaf_center",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 36,
+   "id": "6d51bb954d99cc87bdad7de29326393e242ccd2f2009fc7a9828c16cd8c6f175",
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "two"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 38,
+   "id": "a56978f59fdbcc8d1b8eac394e1ff9ab16aa3bfeec98a0649565fcf3c9e4c67f",
+   "topic": "centers <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "degree"
+   ],
+   "group": "vertex_count",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 39,
+   "id": "a3b53bdf81bae944de336a382f494d94a25ecb5388d38d50c9acde2207d6c02d",
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "wedges"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 40,
+   "id": "b1c8865a0391d19907a77731f8662c9db31d97e1ed6dc4d69bba106c3b82e7a3",
+   "topic": "bridges <=",
+   "parameter": [
+    "sum",
+    "min",
+    "degree",
+    "two"
+   ],
+   "group": "bridge_forest",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 43,
+   "id": "2e8c437524584c57cbcdec8cecfe539f4823f4c78d3de66d31e9263f81184c94",
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "boundary",
+    "common"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 44,
+   "id": "261acb01bfdf2e8024cf5d9ab69ee3b380e1acaea9d597807e0c4bbb6bc5630a",
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "sum",
+    "common",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 45,
+   "id": "504db34c3234efcd6b14fcb501748516f83396e66648f5a695be0511489600b1",
+   "topic": "centers <=",
+   "parameter": [
+    "sum",
+    "sum",
+    "common",
+    "wedges"
+   ],
+   "group": "nonleaf_center",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 46,
+   "id": "6eaa6be5581b7b030c7898e80b605b7cd64d7cc8a2e6885248d1a0ddfedc1f88",
+   "topic": "bridges <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "group": "vertex_count",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 47,
+   "id": "ddba27021725232ef5f5674c3e9e5a1c107b50efe75cf010377c8df634ad14fa",
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "boundary",
+    "two"
+   ],
+   "group": "counterexample",
+   "importance": 0,
+   "difficulty": 0,
+   "witness": {
+    "index": 2,
+    "lhs": 16,
+    "rhs": 12,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      13
+     ],
+     [
+      6,
+      14
+     ],
+     [
+      7,
+      15
+     ],
+     [
+      7,
+      16
+     ],
+     [
+      8,
+      17
+     ],
+     [
+      8,
+      18
+     ],
+     [
+      9,
+      19
+     ],
+     [
+      9,
+      20
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      10,
+      22
+     ],
+     [
+      11,
+      23
+     ],
+     [
+      11,
+      24
+     ],
+     [
+      12,
+      25
+     ],
+     [
+      12,
+      26
+     ],
+     [
+      13,
+      27
+     ],
+     [
+      13,
+      28
+     ],
+     [
+      14,
+      29
+     ],
+     [
+      14,
+      30
+     ]
+    ]
+   },
+   "decision": "refuted"
+  },
+  {
+   "iteration": 48,
+   "id": "cfdc3cd00447c833c3152195dd3fce2bf4f1a49fb45d09c9ab4ee2f463c9f09e",
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "two"
+   ],
+   "group": "triangle_incidence",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 50,
+   "id": "40287905e3d1ed48c38f5e3077d9e385f2f3947f54cd5573d4fc1be4da72ca8f",
+   "topic": "bridges <=",
+   "parameter": [
+    "sum",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "group": "bridge_forest",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 51,
+   "id": "bf528c1b5e27e70cecbd23a4ba5750993f155eea7cc113d95f913779f1308c45",
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "product",
+    "degree",
+    "gradient"
+   ],
+   "group": "counterexample",
+   "importance": 0,
+   "difficulty": 0,
+   "witness": {
+    "index": 2,
+    "lhs": 16,
+    "rhs": 12,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      13
+     ],
+     [
+      6,
+      14
+     ],
+     [
+      7,
+      15
+     ],
+     [
+      7,
+      16
+     ],
+     [
+      8,
+      17
+     ],
+     [
+      8,
+      18
+     ],
+     [
+      9,
+      19
+     ],
+     [
+      9,
+      20
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      10,
+      22
+     ],
+     [
+      11,
+      23
+     ],
+     [
+      11,
+      24
+     ],
+     [
+      12,
+      25
+     ],
+     [
+      12,
+      26
+     ],
+     [
+      13,
+      27
+     ],
+     [
+      13,
+      28
+     ],
+     [
+      14,
+      29
+     ],
+     [
+      14,
+      30
+     ]
+    ]
+   },
+   "decision": "refuted"
+  },
+  {
+   "iteration": 52,
+   "id": "71585ccc047a351883c8d45c682205f86454b1d4bdacd8b50eca35801da63029",
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "common",
+    "two"
+   ],
+   "group": "leaf_neighbor",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 57,
+   "id": "81a51470750872d308995ca6666b62563b85f542124d0b50393ae0b89feb382a",
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "boundary",
+    "wedges"
+   ],
+   "group": "double_count",
+   "importance": 1,
+   "difficulty": 2,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 59,
+   "id": "4167e970e52a43b65de81f0b2851ee1922d11ab10908eb3ea5240ae588015cc5",
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "min",
+    "degree",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 60,
+   "id": "3c7ad38e171fa9021ee0f13cab6855411218fbdb989c44f9eea8757a5a2fb5d7",
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "product",
+    "degree",
+    "wedges"
+   ],
+   "group": "counterexample",
+   "importance": 0,
+   "difficulty": 0,
+   "witness": {
+    "index": 2,
+    "lhs": 16,
+    "rhs": 9,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      13
+     ],
+     [
+      6,
+      14
+     ],
+     [
+      7,
+      15
+     ],
+     [
+      7,
+      16
+     ],
+     [
+      8,
+      17
+     ],
+     [
+      8,
+      18
+     ],
+     [
+      9,
+      19
+     ],
+     [
+      9,
+      20
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      10,
+      22
+     ],
+     [
+      11,
+      23
+     ],
+     [
+      11,
+      24
+     ],
+     [
+      12,
+      25
+     ],
+     [
+      12,
+      26
+     ],
+     [
+      13,
+      27
+     ],
+     [
+      13,
+      28
+     ],
+     [
+      14,
+      29
+     ],
+     [
+      14,
+      30
+     ]
+    ]
+   },
+   "decision": "refuted"
+  },
+  {
+   "iteration": 62,
+   "id": "cd7a7fadcd699979e93b7ace98eaa75ee8606cceb493a1e25127c9a1a05582e7",
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "gradient",
+    "wedges"
+   ],
+   "group": "leaf_neighbor",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 64,
+   "id": "371a4adbe847d09cf7856b0a18831065567aee41bb517c742a31ffbea4cb840c",
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "gradient",
+    "wedges"
+   ],
+   "group": "counterexample",
+   "importance": 0,
+   "difficulty": 0,
+   "witness": {
+    "index": 1,
+    "lhs": 8,
+    "rhs": 7,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      13
+     ],
+     [
+      6,
+      14
+     ]
+    ]
+   },
+   "decision": "refuted"
+  },
+  {
+   "iteration": 70,
+   "id": "ec4edb9bc0b980916b2f606b7642fc5e5995d8995f8bd908763f97aedc81d994",
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "min",
+    "boundary",
+    "gradient"
+   ],
+   "group": "leaf_neighbor",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 71,
+   "id": "714b0d420448b0ed1cecc957763c4a1a3d03500ca89d94456fdb6c1703d7aa45",
+   "topic": "leaves <=",
+   "parameter": [
+    "range",
+    "product",
+    "degree",
+    "wedges"
+   ],
+   "group": "counterexample",
+   "importance": 0,
+   "difficulty": 0,
+   "witness": {
+    "index": 2,
+    "lhs": 16,
+    "rhs": 9,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      13
+     ],
+     [
+      6,
+      14
+     ],
+     [
+      7,
+      15
+     ],
+     [
+      7,
+      16
+     ],
+     [
+      8,
+      17
+     ],
+     [
+      8,
+      18
+     ],
+     [
+      9,
+      19
+     ],
+     [
+      9,
+      20
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      10,
+      22
+     ],
+     [
+      11,
+      23
+     ],
+     [
+      11,
+      24
+     ],
+     [
+      12,
+      25
+     ],
+     [
+      12,
+      26
+     ],
+     [
+      13,
+      27
+     ],
+     [
+      13,
+      28
+     ],
+     [
+      14,
+      29
+     ],
+     [
+      14,
+      30
+     ]
+    ]
+   },
+   "decision": "refuted"
+  },
+  {
+   "iteration": 76,
+   "id": "d88ffebb41d188337591754ec22b565944c1b8e1b29dd5280f5183100757fb8e",
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "group": "leaf_neighbor",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 80,
+   "id": "fb55579ed39418d940500d3ad882c8a60206ddea3c6eed6fa1c0f16c32be058b",
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "product",
+    "gradient",
+    "wedges"
+   ],
+   "group": "leaf_charge",
+   "importance": 1,
+   "difficulty": 2,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 81,
+   "id": "dc42d5f5d7933d04385c867e90fb06e95be687938dc9a761841d0c75aa9b2fe8",
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "min",
+    "degree",
+    "two"
+   ],
+   "group": "leaf_neighbor",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 82,
+   "id": "f9ebe3f6b96c519b0cb560f267c86ea81d6a7beee16bed0e6344643485023d18",
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "boundary",
+    "common"
+   ],
+   "group": "leaf_neighbor",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 83,
+   "id": "b0a03f84ad7cd0d50c6088af5655db47e89cbb5ee714d641ad8b7ef82f232e05",
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "two",
+    "wedges"
+   ],
+   "group": "counterexample",
+   "importance": 0,
+   "difficulty": 0,
+   "witness": {
+    "index": 0,
+    "lhs": 6,
+    "rhs": 4,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      10,
+      6
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      11,
+      21
+     ],
+     [
+      13,
+      16
+     ],
+     [
+      13,
+      19
+     ],
+     [
+      13,
+      20
+     ],
+     [
+      14,
+      12
+     ],
+     [
+      14,
+      17
+     ],
+     [
+      16,
+      15
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      18,
+      12
+     ],
+     [
+      18,
+      16
+     ],
+     [
+      18,
+      17
+     ],
+     [
+      19,
+      15
+     ],
+     [
+      20,
+      15
+     ],
+     [
+      21,
+      12
+     ],
+     [
+      21,
+      17
+     ]
+    ]
+   },
+   "decision": "refuted"
+  },
+  {
+   "iteration": 84,
+   "id": "2becadc0e9547aaa4d8bbd8aeb0fdd766b763af6415983ae89371e499749534c",
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "group": "vertex_count",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 85,
+   "id": "53cc4d1e1c5288d8e373e76b88dff844362496f4d419fc9f8d7334a55ca317e7",
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 86,
+   "id": "b9fa866c8c52a090e4423aceb7d5cf72654428a14e853ce7f610423a66381ac8",
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "group": "cut_neighborhood",
+   "importance": 1,
+   "difficulty": 1,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 94,
+   "id": "53a7204ab145b0394143a28ebacf24f1ab3bce657b05c7d124b298d270eac9a9",
+   "topic": "total_two >=",
+   "parameter": [
+    "max",
+    "abs",
+    "boundary",
+    "gradient"
+   ],
+   "group": "degree_difference",
+   "importance": 2,
+   "difficulty": 2,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 95,
+   "id": "28be11ec52b176d865a32196fca52712d90b224e5fc8e5657b80959788e1883a",
+   "topic": "total_two <=",
+   "parameter": [
+    "sum",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "group": "double_count",
+   "importance": 1,
+   "difficulty": 2,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 96,
+   "id": "a4b6f037d9bcdb4041a0a7e17b355f4bf70a189958cc51a3465de8fd39c82944",
+   "topic": "total_boundary <=",
+   "parameter": [
+    "sum",
+    "product",
+    "degree",
+    "two"
+   ],
+   "group": "double_count",
+   "importance": 1,
+   "difficulty": 2,
+   "witness": null,
+   "decision": "elementary"
+  },
+  {
+   "iteration": 98,
+   "id": "2c7ed1dc4dd8a0815ab1f487ab1bffd1200055d69de553f567ec2a998510c038",
+   "topic": "total_wedges >=",
+   "parameter": [
+    "max",
+    "sum",
+    "boundary",
+    "three"
+   ],
+   "group": "distance_packing",
+   "importance": 3,
+   "difficulty": 3,
+   "witness": null,
+   "decision": "review"
+  },
+  {
+   "iteration": 100,
+   "id": "93ef3f308c0aab18d8d131fb881fd45a9da893007dca2bbcdabb55f972d29089",
+   "topic": "total_three <=",
+   "parameter": [
+    "sum",
+    "product",
+    "boundary",
+    "wedges"
+   ],
+   "group": "distance_packing",
+   "importance": 3,
+   "difficulty": 3,
+   "witness": null,
+   "decision": "review"
+  }
+ ],
+ "search": {
+  "100": {
+   "trials": 3,
+   "tactic": "obtain \u27e8h,k'\u27e9 := a; obtain \u27e8g,m'\u27e9 := b; apply inj <;> first | solve_by_elim only [swapUnique,h,g] | solve_by_elim only [Eq.trans,Eq.symm,k',m']"
+  },
+  "98": {
+   "trials": 4,
+   "tactic": "have h := decode a b; obtain \u27e8u',v'\u27e9 := h; apply inj <;> assumption"
+  }
+ }
+}

@@ -111,3 +111,4 @@ Replay the counting identity and equality characterization with `python scripts/
 Replay the [100 graph conjectures](research/novelty/report-tr.md) with `python -m pnp.novelty --replay`. Use --online for a new public OpenAlex search.
 Run `python -m pnp.repairs` to reproduce the [second 100 graph conjectures](research/novelty/repairs-tr.md).
 Run `python -m pnp.adaptive --replay` and `python -m pnp.adaptive_audit` for the [adaptive graph experiment](research/novelty/adaptive-tr.md).
+Run `python scripts/triage.py` with Lean 4.19.0 for the [50-candidate review](research/novelty/triage-tr.md).

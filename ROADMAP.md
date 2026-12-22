@@ -29,3 +29,4 @@ The residual counting identity and equality criterion now compile. Connecting th
 Expand prior-art checking beyond metadata overlap and compare theorem assumptions explicitly.
 Add reviewed theorem records beyond the two published upper-bound specializations and two local consequences.
 Prioritize filtering direct definitional consequences among the 50 remaining experimental inequalities.
+Connect finite slot cardinalities in Distance.lean to graph sums and maxima.

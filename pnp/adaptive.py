@@ -280,6 +280,17 @@ def audited_history(previous):
     return list(merged.values())
 
 
+def reviewed_history(previous):
+    records = audited_history(previous)
+    review = json.loads((ROOT / "triage50.json").read_text(encoding="utf8"))
+    by_id = {r["id"]: r for r in review["rows"]}
+    for a in records:
+        result = by_id.get(a["id"])
+        if result and result["witness"]:
+            a.update(status=FAIL, witness=result["witness"])
+    return records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--extend", action="store_true")
@@ -307,7 +318,7 @@ def main():
             if json.loads(json.dumps(report["attempts"][: len(previous)])) != previous:
                 raise SystemExit("Cannot reproduce previous prefix")
         else:
-            report = run(audited_history(previous), args.count)
+            report = run(reviewed_history(previous), args.count)
         attempts = report["attempts"]
         if not attempts:
             raise SystemExit("No untried active topics")

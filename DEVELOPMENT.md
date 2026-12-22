@@ -83,3 +83,4 @@ The fiber replay pins lean/Fibers.lean and checks three axiom reports. Reassess 
 Run `python -m pytest tests/test_novelty.py` for witness recounts. The archived metadata is separate from online refreshes.
 Run `python -m pytest tests/test_repairs.py` for parent repairs, witness counts and bound comparison tests.
 Use NetworkX 3.7 for adaptive replay. The audit overrides eight archived results when loading history.
+The reviewed Distance.lean pin covers both source theorems. Test the emitted proof and new witnesses with tests/test_triage.py.
