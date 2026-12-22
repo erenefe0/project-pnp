@@ -77,9 +77,18 @@ def main():
             if group == "report":
                 sub.add_argument("--output", type=Path)
                 sub.add_argument("--format", choices=["json", "markdown"])
+    clique = cmd.add_parser("clique-study")
+    clique.add_argument(
+        "--count", type=int, choices=range(1, 101), default=100, metavar="1..100"
+    )
+    clique.add_argument("--replay", action="store_true")
     a = p.parse_args()
     init()
-    if a.cmd == "init":
+    if a.cmd == "clique-study":
+        from .clique_study import execute
+
+        out = execute(a.count, a.replay)
+    elif a.cmd == "init":
         out = {"database": ".pnp/research.sqlite"}
     elif a.cmd == "doctor":
         out = {}

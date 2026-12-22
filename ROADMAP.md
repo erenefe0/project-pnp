@@ -30,3 +30,4 @@ Expand prior-art checking beyond metadata overlap and compare theorem assumption
 Add reviewed theorem records beyond the two published upper-bound specializations and two local consequences.
 Prioritize filtering direct definitional consequences among the 50 remaining experimental inequalities.
 Connect finite slot cardinalities in Distance.lean to graph sums and maxima.
+Explore distinct lower-bound measures beyond the one-extra-leaf family, keeping restricted protocol conclusions separate from general complexity.

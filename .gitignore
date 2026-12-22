@@ -19,3 +19,4 @@ lean/.lake/
 /pnp-report*.json
 /replay/
 /research/novelty/*latest*.json
+/research/clique/latest.json

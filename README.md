@@ -112,3 +112,4 @@ Replay the [100 graph conjectures](research/novelty/report-tr.md) with `python -
 Run `python -m pnp.repairs` to reproduce the [second 100 graph conjectures](research/novelty/repairs-tr.md).
 Run `python -m pnp.adaptive --replay` and `python -m pnp.adaptive_audit` for the [adaptive graph experiment](research/novelty/adaptive-tr.md).
 Run `python scripts/triage.py` with Lean 4.19.0 for the [50-candidate review](research/novelty/triage-tr.md).
+Use `pnp clique-study --count 100` for restricted monotone CLIQUE lower bounds. See [the experiment and replay commands](research/clique/report-tr.md).
