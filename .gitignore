@@ -18,3 +18,4 @@ lean/.lake/
 /replay.json
 /pnp-report*.json
 /replay/
+/research/novelty/*latest*.json

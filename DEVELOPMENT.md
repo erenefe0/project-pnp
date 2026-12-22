@@ -72,3 +72,14 @@ The review function searches approach descriptions for oracle invariance, constr
 ## Resource choices
 
 Small truth tables and CNFs fit comfortably on the CPU. Glucose and Z3 already execute native solver kernels. Rust acceleration needs a measured hot path before adding a second systems implementation. The GPU is available for quantized Ollama inference and dashboard telemetry. The initial proof templates need only Lean core.
+
+
+## Five graph bounds
+
+After reviewing both Lean source fragments, check their pinned hashes in `scripts/check_five.py`. Replay with `python scripts/check_five.py` and independently check `lean research/bounds/Five.lean`.
+Check scripts/pack.py with tests/test_pack.py. Review lean/Pack.lean.in before updating its normalized source pin.
+The atlas split is by order. Run `python -m pytest tests/test_equality.py` to check the split, boundaries and a negative Z3 control.
+The fiber replay pins lean/Fibers.lean and checks three axiom reports. Reassess the statements and assumptions before changing the pin.
+Run `python -m pytest tests/test_novelty.py` for witness recounts. The archived metadata is separate from online refreshes.
+Run `python -m pytest tests/test_repairs.py` for parent repairs, witness counts and bound comparison tests.
+Use NetworkX 3.7 for adaptive replay. The audit overrides eight archived results when loading history.

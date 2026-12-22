@@ -1,0 +1,613 @@
+{
+  "samples": 1181,
+  "results": [
+    {
+      "index": 1,
+      "key": "bound/1D,-1diam/0",
+      "bound": "D >= diam",
+      "outcome": "KNOWN_COROLLARY",
+      "z3": "unsat",
+      "dependencies": [
+        "path"
+      ]
+    },
+    {
+      "index": 3,
+      "key": "bound/-1W,1n/1",
+      "bound": "n >= W + 1",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 4,
+      "key": "bound/1B,-3classes/-1",
+      "bound": "B + 1 >= 3 classes",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 5,
+      "key": "bound/1D,-1cut/1",
+      "bound": "D >= cut + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 8,
+      "key": "bound/1D,-1support/1",
+      "bound": "D >= support + 1",
+      "outcome": "PREVIOUS_LEAN_RESULT",
+      "z3": "unsat",
+      "dependencies": [
+        "leaves"
+      ]
+    },
+    {
+      "index": 10,
+      "key": "bound/1B,-3L,-2levels/-1",
+      "bound": "B + 1 >= 3 L + 2 levels",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 11,
+      "key": "bound/1D,1W,-1closed/3",
+      "bound": "D + W >= closed + 3",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 12,
+      "key": "bound/-1P,1L,1match/0",
+      "bound": "L + match >= P",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 13,
+      "key": "bound/1B,-3bridge,1open/3",
+      "bound": "B + open >= 3 bridge + 3",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 14,
+      "key": "bound/1D,-1P,1low/1",
+      "bound": "D + low >= P + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 15,
+      "key": "bound/1B,-2L,-2n/-2",
+      "bound": "B + 2 >= 2 L + 2 n",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 18,
+      "key": "bound/1B,-1high,-2classes/1",
+      "bound": "B >= high + 2 classes + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 19,
+      "key": "bound/1D,1leaf,-1bridge/2",
+      "bound": "D + leaf >= bridge + 2",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 23,
+      "key": "bound/1D,1P,-2support/2",
+      "bound": "D + P >= 2 support + 2",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 25,
+      "key": "bound/1B,-3cut,-2levels/1",
+      "bound": "B >= 3 cut + 2 levels + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 26,
+      "key": "bound/3D,-3W,1low/1",
+      "bound": "3 D + low >= 3 W + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 27,
+      "key": "bound/1B,-1P,-3classes/-4",
+      "bound": "B + 4 >= P + 3 classes",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 30,
+      "key": "bound/-1W,3L,-1diam/-1",
+      "bound": "3 L + 1 >= W + diam",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 31,
+      "key": "bound/1B,-3n,1high/0",
+      "bound": "B + high >= 3 n",
+      "outcome": "PROOF_CANDIDATE",
+      "z3": "unsat",
+      "dependencies": [
+        "layer_sum",
+        "thin_layers_bound",
+        "twins"
+      ]
+    },
+    {
+      "index": 32,
+      "key": "bound/1B,-2P,-2bridge/-1",
+      "bound": "B + 1 >= 2 P + 2 bridge",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 33,
+      "key": "bound/-1W,2L,-1rad/-2",
+      "bound": "2 L + 2 >= W + rad",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 34,
+      "key": "bound/1D,1tri,-2closed/0",
+      "bound": "D + tri >= 2 closed",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 36,
+      "key": "bound/3D,-2W,-1cut/1",
+      "bound": "3 D >= 2 W + cut + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 38,
+      "key": "bound/-1P,2L,1low/1",
+      "bound": "2 L + low >= P + 1",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 39,
+      "key": "bound/1D,-1W,1classes/2",
+      "bound": "D + classes >= W + 2",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 40,
+      "key": "bound/1B,1tri,-3levels/3",
+      "bound": "B + tri >= 3 levels + 3",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 42,
+      "key": "bound/-2W,1B,-2n/-3",
+      "bound": "B + 3 >= 2 W + 2 n",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 43,
+      "key": "bound/2D,1leaf,-2cut/4",
+      "bound": "2 D + leaf >= 2 cut + 4",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 45,
+      "key": "bound/2D,-1W,-3rad/-4",
+      "bound": "2 D + 4 >= W + 3 rad",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 46,
+      "key": "bound/1B,-1deg2,-2bridge/3",
+      "bound": "B >= deg2 + 2 bridge + 3",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 48,
+      "key": "bound/1D,-1closed,-1support/0",
+      "bound": "D >= closed + support",
+      "outcome": "PROOF_CANDIDATE",
+      "z3": "unsat",
+      "dependencies": [
+        "clique_leaves",
+        "leaves"
+      ]
+    },
+    {
+      "index": 49,
+      "key": "bound/-1L,1m,-1high/-1",
+      "bound": "m + 1 >= L + high",
+      "outcome": "PROOF_CANDIDATE",
+      "z3": "unsat",
+      "dependencies": [
+        "cover_encoding",
+        "hub_cover"
+      ]
+    },
+    {
+      "index": 50,
+      "key": "bound/1B,-2leaf,-2classes/-1",
+      "bound": "B + 1 >= 2 leaf + 2 classes",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 52,
+      "key": "bound/-3W,1B,-1deg2/0",
+      "bound": "B >= 3 W + deg2",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 55,
+      "key": "bound/1D,-1cut,-1closed/0",
+      "bound": "D >= cut + closed",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 58,
+      "key": "bound/1D,-1P,1rad/1",
+      "bound": "D + rad >= P + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 59,
+      "key": "bound/-2W,3L,1high/1",
+      "bound": "3 L + high >= 2 W + 1",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 60,
+      "key": "bound/1B,-3n,1open/0",
+      "bound": "B + open >= 3 n",
+      "outcome": "PROOF_CANDIDATE",
+      "z3": "unsat",
+      "dependencies": [
+        "layer_sum",
+        "thin_layers_bound"
+      ]
+    },
+    {
+      "index": 61,
+      "key": "bound/2D,-3P,2core/-1",
+      "bound": "2 D + 2 core + 1 >= 3 P",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 62,
+      "key": "bound/-2W,2L,1n/2",
+      "bound": "2 L + n >= 2 W + 2",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 63,
+      "key": "bound/1B,-2bridge,-2match/1",
+      "bound": "B >= 2 bridge + 2 match + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 64,
+      "key": "bound/2D,-1P,-1cut/1",
+      "bound": "2 D >= P + cut + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 65,
+      "key": "bound/-3W,3L,1m/0",
+      "bound": "3 L + m >= 3 W",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 66,
+      "key": "bound/1B,-3closed,-3levels/-4",
+      "bound": "B + 4 >= 3 closed + 3 levels",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 67,
+      "key": "bound/-1P,2L,1rad/1",
+      "bound": "2 L + rad >= P + 1",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 68,
+      "key": "bound/2D,-2W,1high/2",
+      "bound": "2 D + high >= 2 W + 2",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 69,
+      "key": "bound/1B,-1low,-3classes/-2",
+      "bound": "B + 2 >= low + 3 classes",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 72,
+      "key": "bound/1B,-3diam,-2core/0",
+      "bound": "B >= 3 diam + 2 core",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 76,
+      "key": "bound/1B,-2n,-1levels/-1",
+      "bound": "B + 1 >= 2 n + levels",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 77,
+      "key": "bound/1B,-3P,1open/3",
+      "bound": "B + open >= 3 P + 3",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 79,
+      "key": "bound/-1W,2low,1high/1",
+      "bound": "2 low + high >= W + 1",
+      "outcome": "COUNTEREXAMPLE_FOUND",
+      "z3": "sat",
+      "dependencies": [],
+      "graph": "03.06.12.16.18.25.37.45.47.57",
+      "lhs": 5,
+      "rhs": 6,
+      "features": {
+        "D": 11,
+        "W": 5,
+        "B": 34,
+        "P": 5,
+        "L": 4,
+        "n": 9,
+        "m": 10,
+        "leaf": 1,
+        "deg2": 5,
+        "low": 1,
+        "high": 3,
+        "diam": 4,
+        "cut": 1,
+        "bridge": 1,
+        "match": 4,
+        "tri": 1,
+        "open": 1,
+        "closed": 1,
+        "core": 2,
+        "levels": 3,
+        "rad": 3,
+        "support": 1,
+        "classes": 9
+      }
+    },
+    {
+      "index": 80,
+      "key": "bound/2D,-2closed,-1levels/-1",
+      "bound": "2 D + 1 >= 2 closed + levels",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 81,
+      "key": "bound/2W,-3P,2m/3",
+      "bound": "2 W + 2 m >= 3 P + 3",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 84,
+      "key": "bound/1B,-2n,-1core/0",
+      "bound": "B >= 2 n + core",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 86,
+      "key": "bound/1D,-1low,2open/3",
+      "bound": "D + 2 open >= low + 3",
+      "outcome": "COUNTEREXAMPLE_FOUND",
+      "z3": "sat",
+      "dependencies": [],
+      "graph": "01.02.04.05.06.07.12.13.15.16.17.23.24.25.26.34.35.36.37.45.46.47.57.67",
+      "lhs": 8,
+      "rhs": 9,
+      "features": {
+        "D": 4,
+        "W": 3,
+        "B": 24,
+        "P": 4,
+        "L": 2,
+        "n": 8,
+        "m": 24,
+        "leaf": 0,
+        "deg2": 0,
+        "low": 6,
+        "high": 6,
+        "diam": 2,
+        "cut": 0,
+        "bridge": 0,
+        "match": 4,
+        "tri": 32,
+        "open": 2,
+        "closed": 1,
+        "core": 6,
+        "levels": 1,
+        "rad": 2,
+        "support": 0,
+        "classes": 4
+      }
+    },
+    {
+      "index": 87,
+      "key": "bound/1B,-2bridge,-2rad/1",
+      "bound": "B >= 2 bridge + 2 rad + 1",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 92,
+      "key": "bound/-2L,1tri,2classes/2",
+      "bound": "tri + 2 classes >= 2 L + 2",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 93,
+      "key": "bound/-1W,1low,1match/0",
+      "bound": "low + match >= W",
+      "outcome": "COUNTEREXAMPLE_FOUND",
+      "z3": "sat",
+      "dependencies": [],
+      "graph": "03.12.13.24.25.26.34.37.45.56.57",
+      "lhs": 4,
+      "rhs": 5,
+      "features": {
+        "D": 6,
+        "W": 5,
+        "B": 28,
+        "P": 5,
+        "L": 3,
+        "n": 8,
+        "m": 11,
+        "leaf": 1,
+        "deg2": 3,
+        "low": 1,
+        "high": 4,
+        "diam": 4,
+        "cut": 1,
+        "bridge": 1,
+        "match": 3,
+        "tri": 2,
+        "open": 1,
+        "closed": 1,
+        "core": 2,
+        "levels": 4,
+        "rad": 2,
+        "support": 1,
+        "classes": 8
+      }
+    },
+    {
+      "index": 94,
+      "key": "bound/1D,-1cut,1levels/3",
+      "bound": "D + levels >= cut + 3",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 95,
+      "key": "bound/-1L,1n,-1leaf/0",
+      "bound": "n >= L + leaf",
+      "outcome": "PROOF_CANDIDATE",
+      "z3": "unsat",
+      "dependencies": [
+        "cover_encoding",
+        "nonleaf_cover"
+      ]
+    },
+    {
+      "index": 96,
+      "key": "bound/-1P,1tri,3rad/1",
+      "bound": "tri + 3 rad >= P + 1",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 97,
+      "key": "bound/1B,-3diam,1support/4",
+      "bound": "B + support >= 3 diam + 4",
+      "outcome": "OPEN",
+      "z3": "sat",
+      "dependencies": []
+    },
+    {
+      "index": 100,
+      "key": "bound/-1P,1m,-1high/-2",
+      "bound": "m + 2 >= P + high",
+      "outcome": "EXPANDER_REFUTATION",
+      "z3": "sat",
+      "dependencies": []
+    }
+  ]
+}

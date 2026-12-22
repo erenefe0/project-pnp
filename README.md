@@ -100,3 +100,14 @@ Optional local inference uses `pnp research start --mode discover --model qwen2.
 See [the research log](RESEARCH_LOG.md), [development notes](DEVELOPMENT.md) and [roadmap](ROADMAP.md).
 
 For an independent Mathlib check, run `python scripts/setup_mathlib.py` once and then `pnp proof verify double_neg --mathlib`. The installer checks pinned Git revisions and requests the cache for the Boolean module and its imports. For an interrupted session, `pnp research resume SESSION_UUID --seconds 120 --memory 1024` changes the next execution budget.
+
+
+## Five graph bounds
+
+Run `python scripts/check_five.py` with Lean 4.19.0 to replay five graph bounds. See the [Turkish review](research/bounds/five-tr.md) for assumptions and literature.
+Run `python scripts/pack.py` for bounded witness synthesis. See [hypothesis 48](research/bounds/48-tr.md).
+Run `python scripts/equality.py` to reproduce the [equality study](research/bounds/equality-tr.md).
+Replay the counting identity and equality characterization with `python scripts/check_fibers.py` using Lean 4.19.0.
+Replay the [100 graph conjectures](research/novelty/report-tr.md) with `python -m pnp.novelty --replay`. Use --online for a new public OpenAlex search.
+Run `python -m pnp.repairs` to reproduce the [second 100 graph conjectures](research/novelty/repairs-tr.md).
+Run `python -m pnp.adaptive --replay` and `python -m pnp.adaptive_audit` for the [adaptive graph experiment](research/novelty/adaptive-tr.md).

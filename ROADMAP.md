@@ -18,3 +18,14 @@ The default mode now screens graph inequalities with a separate test corpus and 
 - Compare strategies on independent fresh databases using counts of distinct conjectures, witnesses, verified proofs and resource usage.
 - Challenge the surviving graph bounds on independent graph families and formalize supporting arguments. Track which proof steps were generated and which were added during review.
 - Extend formal coverage of preprocessing lemmas and certificates for restricted computational models. Meta-complexity and algebraic complexity beyond these experiments remain future work.
+
+
+## Five graph bounds
+
+Open work includes deriving the Cut assumptions from full branching program semantics and formalizing the graph-to-cover lists and logarithm conversion for bounds 49 and 95.
+Open work includes selection across proof methods and axiom-free certificate generation for Pack.
+Formalize residual graph counting and equality in Lean. Method selection still depends on a hand-designed grammar.
+The residual counting identity and equality criterion now compile. Connecting the minimum DNF representation to these counts in Lean remains open.
+Expand prior-art checking beyond metadata overlap and compare theorem assumptions explicitly.
+Add reviewed theorem records beyond the two published upper-bound specializations and two local consequences.
+Prioritize filtering direct definitional consequences among the 50 remaining experimental inequalities.

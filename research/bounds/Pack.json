@@ -1,0 +1,28 @@
+{
+  "step": 178,
+  "plan": [
+    [
+      "s",
+      "s",
+      true
+    ],
+    [
+      "l",
+      "s",
+      false
+    ],
+    [
+      "l",
+      "c",
+      null
+    ],
+    [
+      "c",
+      "c",
+      true
+    ]
+  ],
+  "axioms": "'ProjectPNP.GraphDNF.pack' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "status": "PROOF_CANDIDATE",
+  "sha256": "ddf29d4d52da44c85205bb0f1211c24cf46ebf3f99e02225fd7c6910fa8ce9fe"
+}

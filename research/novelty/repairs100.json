@@ -1,0 +1,13354 @@
+{
+ "seed": 481005,
+ "networkx": "3.7",
+ "train": 538,
+ "challenge": 628,
+ "first_pass": 620,
+ "sources": {
+  "SV07": "https://arxiv.org/pdf/math/0505048#page=5",
+  "STW1": "https://arxiv.org/pdf/2412.15950#page=3",
+  "STW2": "https://arxiv.org/pdf/2412.15950#page=5"
+ },
+ "rules": {
+  "STW1": [
+   "connected",
+   "threePowGlobalMatching"
+  ],
+  "SV07": [
+   "leaf",
+   [
+    "+",
+    "deleteClosedLeaf",
+    "deleteClosedSupport"
+   ]
+  ],
+  "SV07+STW2": [
+   "leaf",
+   [
+    "+",
+    [
+     "*",
+     "live",
+     "peak"
+    ],
+    [
+     "+",
+     "choices",
+     [
+      "+",
+      "residual",
+      1
+     ]
+    ]
+   ]
+  ],
+  "refined": [
+   "leaf",
+   [
+    "+",
+    [
+     "+",
+     "choices",
+     [
+      "+",
+      "residual",
+      1
+     ]
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "peak",
+      [
+       "-",
+       "live",
+       "bad"
+      ]
+     ]
+    ]
+   ]
+  ]
+ },
+ "attempts": [
+  {
+   "iteration": 1,
+   "id": "5fa6dd29b4d55c348b584339d61da6f5a392dfd67b064a81f164689a350b16cf",
+   "parent": "c5ab91deaf456d28210248556537f905d7539effc7b0a6c8225d09d73d8d38d3",
+   "parent_no": 1,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "pairs",
+     "single"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "pairs",
+      "surplus"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      2,
+      14,
+      13
+     ],
+     "smaller": [
+      509,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "smaller": [
+      4,
+      24,
+      30
+     ],
+     "larger": [
+      5,
+      14,
+      12
+     ]
+    },
+    "refined": {
+     "larger": [
+      2,
+      14,
+      13
+     ],
+     "smaller": [
+      4,
+      24,
+      27
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 6,
+   "eligible": 628,
+   "violations": 6,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 2,
+   "id": "e78a90d7f87c1c70c1af8cc577e0ac2cc9c3b2d16182ebd29b5c06e0ac4bd616",
+   "parent": "bd6586b711690053d8243bdd9f4fd3bc1695d07479376455c83d11466530ddbb",
+   "parent_no": 2,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "bad",
+     "blocks"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      2,
+      22,
+      13
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      2,
+      22,
+      14
+     ],
+     "smaller": [
+      31,
+      16,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      2,
+      22,
+      13
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 21,
+   "eligible": 628,
+   "violations": 21,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 3,
+   "id": "23302e7a61f3acd738a3b720a8ebbab1a26a10eea4e80f635fcf16d4ad551d7f",
+   "parent": "9481258e8d75fb52129a9cdd2ccf9833d4d4fbe025087effcfd169940c14ce57",
+   "parent_no": 3,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "matching"
+    ],
+    [
+     "min",
+     "clique",
+     "edges"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 10,
+   "eligible": 628,
+   "violations": 10,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 605,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 14
+   }
+  },
+  {
+   "iteration": 4,
+   "id": "afbea85330150243fe9a43c47eb39cdee5da9fb1349663aae98a4443b27a3b11",
+   "parent": "457c8eeb9362b0a8df197d6f82c4b5fd27a8bf2186d12287771e129aa27756cc",
+   "parent_no": 4,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    "bad",
+    [
+     "*",
+     "active",
+     "core"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      90,
+      13,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      13,
+      4
+     ],
+     "smaller": [
+      509,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      13,
+      4
+     ],
+     "smaller": [
+      165,
+      33,
+      34
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      13,
+      4
+     ],
+     "smaller": [
+      335,
+      35,
+      39
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 33,
+   "eligible": 628,
+   "violations": 33,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 5,
+   "id": "283b97ab80b1f0b189878931cf86eae10bc9c1a170e07db6814ed21761bba5aa",
+   "parent": "08fb07bb85382a5517d7d95afd513cdcc3731d388980d42efaa20aec173e6e75",
+   "parent_no": 5,
+   "guard_le": [
+    "bad",
+    2
+   ],
+   "gap_le": [
+    "+",
+    "choices",
+    "surplus"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      155,
+      17,
+      18
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      31,
+      17,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      155,
+      17,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 519,
+   "first_pass_violations": 11,
+   "eligible": 521,
+   "violations": 11,
+   "positive_gap": 181,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 526,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    "gap": 6,
+    "rhs": 5
+   }
+  },
+  {
+   "iteration": 6,
+   "id": "c0cd014e9134c4402254650b2f753eebd8f1c34bab4f24e8ad215631f065d9fc",
+   "parent": "23c28baf4bb3287d37ea0af3b22747a27d3398bd8496e427463e2783de8ed5c6",
+   "parent_no": 6,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "cycles",
+     "live"
+    ],
+    [
+     "max",
+     "live",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      125,
+      17,
+      19
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      31,
+      18,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      125,
+      17,
+      19
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 27,
+   "eligible": 628,
+   "violations": 27,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 581,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 7,
+   "id": "c6becbd2e170fc7ccdb0e6aa17819f12a44459cc3d2d3ba1ddf63ec48c928941",
+   "parent": "f0b31144fb48ea20eeba3ea25dad2f66dcb44ae9bc7962608dd672601d3cd317",
+   "parent_no": 7,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "blocks",
+     "exposed"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      2,
+      16,
+      13
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      2,
+      16,
+      14
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      2,
+      16,
+      13
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 29,
+   "eligible": 628,
+   "violations": 29,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 8,
+   "id": "05c507f4e7eb50d29e58fad7e71e9afa5420483a8858c5bec079e43c12c0c842",
+   "parent": "3aafdf742838ae7d7939a902c6a9b9340401f8a9563c4a937bd2ca898dbb760f",
+   "parent_no": 8,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    "pairs",
+    [
+     "*",
+     "disjoint",
+     "edges"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      3,
+      104,
+      81
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      23,
+      20,
+      21
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      28,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      23,
+      20,
+      21
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 14,
+   "eligible": 628,
+   "violations": 19,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 9,
+   "id": "609cdc58d9356a7d64ae53d0b0b2ea726385e341b97c60f9d70cd4a773690c80",
+   "parent": "74c6f04c47ffaef63bd240d4d26017e71846b1cfe789362fa423345713c211d7",
+   "parent_no": 9,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "matching"
+    ],
+    [
+     "+",
+     "degree",
+     "rich"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 10,
+   "eligible": 628,
+   "violations": 10,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 605,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 14
+   }
+  },
+  {
+   "iteration": 10,
+   "id": "1c28c99caa9eb88e10e9f19546cf2ac3514082a3684d03cfdd83f7372c75d631",
+   "parent": "b98f32379b485e4b33e1c28d6b59639df8a77bee641e74681e1280e5cf6bc0cd",
+   "parent_no": 10,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "*",
+     "clique",
+     "components"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 11,
+   "id": "43a12fa5e007a9346596e1e0f1d3f8e0a19b1d8ed0cf79a67db649c310b2e233",
+   "parent": "89085ef9af39d0908056cf1c82bf36b40eba2de44754a29a8d1586616102b1b7",
+   "parent_no": 11,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "max",
+     "choices",
+     "single"
+    ],
+    [
+     "max",
+     "live",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      31,
+      19,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 22,
+   "eligible": 628,
+   "violations": 22,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 586,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "gap": 14,
+    "rhs": 13
+   }
+  },
+  {
+   "iteration": 12,
+   "id": "48fa9067ce209db8406ee3d67ac32fd7eb39c7820c34bdcd943261f4cbb172d3",
+   "parent": "1be247e467d05e1eed0aef3a81e332af43bad1f419271a443c6206e70d58bace",
+   "parent_no": 12,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "leaves",
+     "matching"
+    ],
+    [
+     "+",
+     "surplus",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ],
+     "larger": [
+      583,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      23,
+      19,
+      21
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      4,
+      26,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      4,
+      26,
+      27
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 20,
+   "eligible": 628,
+   "violations": 20,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 13,
+   "id": "eede59ae63959c22ae820f1d511ba0055a5c8492b49b79d13bb243cb7de9bd07",
+   "parent": "c66bbafa972c2bf96fd124fb77d4f0b64f99009d1906ae6430a73db4ffcf773b",
+   "parent_no": 13,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "blocks",
+     "supports"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 14,
+   "id": "a17f91f5130e02bab193174b18c40a2fea6bce94d2b40af593fbbbe0cde25fa3",
+   "parent": "60ffb86367c770e223821b530376f63d9e8ca882c71432bef1c93531fa81f274",
+   "parent_no": 14,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "*",
+     "edges",
+     "mult"
+    ],
+    [
+     "+",
+     "pairs",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 6,
+   "eligible": 628,
+   "violations": 11,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 15,
+   "id": "41b918a3d0fdf37c0ed4482dd235e9120f69293a8417ff666bd3f6786dddeef6",
+   "parent": "dbb76136905d4501186b434a5c48e66659354561713f9a8d96444b2fa3bb14c0",
+   "parent_no": 15,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "-",
+     "core",
+     "twins"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      17,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 14,
+   "eligible": 628,
+   "violations": 19,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 16,
+   "id": "db9a49e8e32033bb24dc4fd67ff32b22492d6096d7c29cc1978890775109f840",
+   "parent": "67eb85f5e52cb600ef008be61dad9338d9d4044405933dc744c08e4a77c37979",
+   "parent_no": 16,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "width"
+    ],
+    [
+     "max",
+     "clique",
+     "cover"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      47,
+      24,
+      26
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      28,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      47,
+      24,
+      26
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 33,
+   "eligible": 628,
+   "violations": 33,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 17,
+   "id": "7bd2604943f46b76e5dcd14f33f040bbdc4097b784ca92cf2ba53648f424bf04",
+   "parent": "dbee14941458146522ebd84de2b0ea30741ce39c8102b57a59050a4256b4d9a0",
+   "parent_no": 17,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "components",
+     "residual"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 18,
+   "id": "73fbd5be4a0e773c7558134503ce71b8680905313fbaf05f119739abe4483a52",
+   "parent": "2cb07d1313c36e6c07b6af8d07726081dc5ae5835901438e62a0506684f5e6ad",
+   "parent_no": 18,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "width"
+    ],
+    [
+     "+",
+     "bad",
+     "cycles"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      2,
+      20,
+      13
+     ],
+     "smaller": [
+      47,
+      25,
+      26
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      2,
+      20,
+      14
+     ],
+     "smaller": [
+      47,
+      25,
+      26
+     ]
+    },
+    "refined": {
+     "larger": [
+      2,
+      20,
+      13
+     ],
+     "smaller": [
+      47,
+      25,
+      26
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 26,
+   "eligible": 628,
+   "violations": 26,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 569,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 16
+   }
+  },
+  {
+   "iteration": 19,
+   "id": "a9f55c3fd9509aaf849c1aa1924ff3eb0ddf3109e6a1f7b7e046c03e4c5e7f91",
+   "parent": "af5f0a3f1574f7914b338044d5eeaafe484461c600433d006df38aafe5562540",
+   "parent_no": 19,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "*",
+     "active",
+     "clique"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      90,
+      13,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 30,
+   "eligible": 628,
+   "violations": 30,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 20,
+   "id": "04d60f2a3f7ae32f168f9ec35bb00b7ffa6c77ccbb988b244f6bacf8b73add7d",
+   "parent": "1566bff1cb1cb4b45d276ede218e76d18838f149087bb52e7773eb922d4ba1ac",
+   "parent_no": 20,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "blocks",
+     "leaves"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ],
+     "larger": [
+      24,
+      12,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      31,
+      16,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 21,
+   "eligible": 628,
+   "violations": 21,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 21,
+   "id": "6967b46a59b78cefddc4569a58cc066fb26da31300a305384a97551eabad2f3e",
+   "parent": "d81661ec0dffa9dd85446c2a124d5a688d0d0a59516a618783f7fcb535a95d50",
+   "parent_no": 21,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "live",
+     "matching"
+    ],
+    [
+     "max",
+     "peak",
+     "width"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      4,
+      27,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 32,
+   "eligible": 628,
+   "violations": 32,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 550,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 16,
+    "rhs": 15
+   }
+  },
+  {
+   "iteration": 22,
+   "id": "aa05d364601360c2c3dca6c45399c4779ea25cc41b798a8697614982e5f9f5fd",
+   "parent": "a19c92b596e6d1521911927a70590a292f7f010e0faf3b09183c9399f7319382",
+   "parent_no": 22,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "min",
+     "core",
+     "edges"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 23,
+   "id": "98ca22d20e58a456df342fb9e613dd02486167197d9581339d61c7e84483cd7c",
+   "parent": "018d5c7f8ec5bb8ad2cca69d62749650f43cb0fd25c277f558c96665bfbdbde9",
+   "parent_no": 23,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "width"
+    ],
+    [
+     "+",
+     "cycles",
+     "supports"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      537,
+      49,
+      52
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      246,
+      16,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      281,
+      18,
+      19
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 25,
+   "eligible": 628,
+   "violations": 25,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 569,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 16
+   }
+  },
+  {
+   "iteration": 24,
+   "id": "9d49a25bde052defc916aa52204f7eea984dd5a7deb33c864f5428d0b6be160d",
+   "parent": "660e5e416f8c0e8b287b2901b18d09afe87dc61dc752b77d094045f671e3e8c9",
+   "parent_no": 24,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "clique",
+     "degree"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 25,
+   "id": "b916428d1074396939de3626f92a78113894e065f7c86379c8dc936ef0548d66",
+   "parent": "35d81c41983bbb44c9904f244af3789fafb3ac25f4953415668f1aa6b7feac85",
+   "parent_no": 25,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "bad",
+     "disjoint"
+    ],
+    [
+     "max",
+     "live",
+     "peak"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 28,
+   "eligible": 628,
+   "violations": 28,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 8
+   }
+  },
+  {
+   "iteration": 26,
+   "id": "6901587cd638bd2c0c34a85a67efeda989412316c916533d38be3bf1588a3bc6",
+   "parent": "9a3a4e319e6c1d0df107b3249aa006fc44c54aaab3f8cff58a6b13781c8e0573",
+   "parent_no": 26,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "max",
+     "blocks",
+     "choices"
+    ],
+    [
+     "max",
+     "live",
+     "peak"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      155,
+      21,
+      22
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 27,
+   "eligible": 628,
+   "violations": 27,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 8
+   }
+  },
+  {
+   "iteration": 27,
+   "id": "7aa559712ebccbbbd48e84f816b8f3ddb6ae9ab61a0545d08b8744ce54f27045",
+   "parent": "0eb994f50963ed3464960cae146b9584f7ec484d8324324a764c54c05a21c39b",
+   "parent_no": 27,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "edges",
+     "leafPairs"
+    ],
+    [
+     "+",
+     "pairs",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ],
+     "larger": [
+      563,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 6,
+   "eligible": 628,
+   "violations": 11,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 28,
+   "id": "b454ef09689da4c7013b279963cdeb8da686984833d07411032d786302e396c9",
+   "parent": "55e252c801f1896e8e413ce7e04b1809507faee9402ebb215236b2c3ab3701bc",
+   "parent_no": 28,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "*",
+     "clique",
+     "mult"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 29,
+   "id": "724463501d13c4c7114d28f3df66ce2a4c555c59a8ae5d7e4a5358947c5cedec",
+   "parent": "e232ec79c82ac712b0f59620fe664672d1801806a9c9a0f31af051da6787b498",
+   "parent_no": 29,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    "matching",
+    [
+     "+",
+     "disjoint",
+     "live"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      27,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 32,
+   "eligible": 628,
+   "violations": 32,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 8
+   }
+  },
+  {
+   "iteration": 30,
+   "id": "ea2f34e74e98b1fbd5d0c5cb83c7c5a75d3bc47f14a29a7bcc46dbbf86e50c4b",
+   "parent": "b26f18db1915c23b24d859e4ea33bd6943c9020cd9d21a40477978432551e79a",
+   "parent_no": 30,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "max",
+     "choices",
+     "edges"
+    ],
+    [
+     "max",
+     "live",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 21,
+   "eligible": 628,
+   "violations": 21,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 569,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 14
+   }
+  },
+  {
+   "iteration": 31,
+   "id": "345536d703115c803d7305971b2213d78bd1c98bc1fcc1438bb8ad5c2e178f29",
+   "parent": "1ea9cb5dbfb6b9ef97551f5baf77ad3621d42428ce15ad7ea78777d616c9e156",
+   "parent_no": 31,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "core",
+     "pairs"
+    ],
+    [
+     "max",
+     "live",
+     "peak"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 550,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 16,
+    "rhs": 15
+   }
+  },
+  {
+   "iteration": 32,
+   "id": "bfbf9e5a405eb3309483a31024dfa168d64c519076a64eea80ffe6b785848fc3",
+   "parent": "fc8149c1a66e88f825ae7eb12f9f07f0203244604529206271a36d1de0506fa4",
+   "parent_no": 32,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "width"
+    ],
+    [
+     "+",
+     "cycles",
+     "leaves"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ],
+     "larger": [
+      583,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      537,
+      49,
+      52
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      246,
+      16,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      281,
+      18,
+      19
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 25,
+   "eligible": 628,
+   "violations": 25,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 569,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 16
+   }
+  },
+  {
+   "iteration": 33,
+   "id": "0362daecea4470a8c0d7e2cb27075d2a10997146335b2914ce7c2d89d81150aa",
+   "parent": "52b87e38f3adab74d4f7acb0fa37b093d4cf40933f2b59045cdfbef4964a28ce",
+   "parent_no": 33,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "*",
+     "components",
+     "edges"
+    ],
+    [
+     "+",
+     "pairs",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 6,
+   "eligible": 628,
+   "violations": 11,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 34,
+   "id": "bd54e0051495d930eef6933ec43c00d2526cff9028f4d3c618cd0c33e6598de2",
+   "parent": "c29adccad58bfc93a84e700abd309026ec8608b388b1df54faf2932ed1d11adc",
+   "parent_no": 34,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "bad",
+     "matching"
+    ],
+    [
+     "+",
+     "peak",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      537,
+      47,
+      52
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      335,
+      39,
+      42
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      5,
+      4
+     ],
+     "smaller": [
+      534,
+      37,
+      39
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 23,
+   "eligible": 628,
+   "violations": 23,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 554,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      11
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 32,
+    "rhs": 24
+   }
+  },
+  {
+   "iteration": 35,
+   "id": "7e6f82f35e09da4c6f98aa9678ffd13a6fb10b9d7df5845386425417c947d366",
+   "parent": "9e6798dc21bffa01bb6048062bf2a096923d23e063c73f33295d6433396ce429",
+   "parent_no": 35,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "max",
+     "choices",
+     "clique"
+    ],
+    [
+     "max",
+     "live",
+     "width"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      109,
+      14,
+      15
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      155,
+      18,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 25,
+   "eligible": 628,
+   "violations": 25,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 36,
+   "id": "b84d2dd79bcf9a5440ace64661ebc55522d184f90c2bfc196e46e7140da03acf",
+   "parent": "70fa2e1f5a694f9912677d78fc62bbaab4dbf037e0baa994a355f62bb2a36d15",
+   "parent_no": 36,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "active",
+     "blocks"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 37,
+   "id": "5ab4564d1b0747de67ceb79d219ca3248dfea9195375aa7b370451255d0b74a5",
+   "parent": "16e8df44fc2c03f588e16822b654d4837346ccb90399f61e9541813f70121733",
+   "parent_no": 37,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "*",
+     "core",
+     "mult"
+    ],
+    [
+     "+",
+     "pairs",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      147,
+      115,
+      81
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      31,
+      17,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 14,
+   "eligible": 628,
+   "violations": 19,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 38,
+   "id": "149e31676e1061bd6dbea5fcf3918820c4bb5b9e1b4fd4b825bf6ca18fd037aa",
+   "parent": "3d8d372c1ee0447efacedc04710db3a3e4779798983d03ffe3a388d8e840658a",
+   "parent_no": 38,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "choices",
+     "matching"
+    ],
+    [
+     "max",
+     "peak",
+     "width"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      155,
+      21,
+      22
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 29,
+   "eligible": 628,
+   "violations": 29,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 550,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 16,
+    "rhs": 15
+   }
+  },
+  {
+   "iteration": 39,
+   "id": "9ae36a82c0e9da6bd07acf8b62117ac213e06e066d81272915aae8a4463ef1c7",
+   "parent": "f28cc74aa4060b981830908098414221745f78419abed66efe5595cacf350300",
+   "parent_no": 39,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "pairs"
+    ],
+    [
+     "max",
+     "clique",
+     "exposed"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      109,
+      12,
+      13
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      109,
+      12,
+      13
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 26,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 8
+   }
+  },
+  {
+   "iteration": 40,
+   "id": "2db3f3e2dd109e24ffa22b16c89112a420a8396f2f61785b03774155d8abaea9",
+   "parent": "83fbc721085ca6dd745376a36addbd91233be9e475a50b9975713fb35ebf5db3",
+   "parent_no": 40,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "defect",
+     "rich"
+    ],
+    [
+     "+",
+     "pairs",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 18,
+   "eligible": 628,
+   "violations": 23,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 41,
+   "id": "c61e3d7cedfb410e967edf693fa3755f8c6f983fd5b705f8b4fd016e87c9b680",
+   "parent": "c5caaa47322f4854ee66dbedbb88c8a3585f709813749f8e3aa104d7acdcba56",
+   "parent_no": 41,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "edges",
+     "pairs"
+    ],
+    [
+     "max",
+     "live",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 26,
+   "eligible": 628,
+   "violations": 26,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 569,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 16
+   }
+  },
+  {
+   "iteration": 42,
+   "id": "10bd7f3d52300ad96ab4a00d6d234985e0163fa522195d660976627b0e2bf04a",
+   "parent": "fed0de2b095764baa4ee8109f5e47c651bedd895b0fd3acf34cc1c7791d1079a",
+   "parent_no": 42,
+   "guard_le": [
+    "pairs",
+    1
+   ],
+   "gap_le": [
+    "*",
+    "clique",
+    "disjoint"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      623,
+      10,
+      11
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      392,
+      32,
+      35
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      623,
+      10,
+      11
+     ]
+    }
+   },
+   "first_pass_eligible": 282,
+   "first_pass_violations": 0,
+   "eligible": 290,
+   "violations": 5,
+   "positive_gap": 118,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 43,
+   "id": "23e085defcba202ac8116b49c9e6e733dc3b87fd6476edf85f7dec4940756b57",
+   "parent": "3bbd990d0f1bcaa8251ccf07c3756d2eb0a5b5c2415f9f3732eafafd6e71da7b",
+   "parent_no": 43,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "choices",
+     "cycles"
+    ],
+    [
+     "max",
+     "live",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      125,
+      17,
+      19
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      31,
+      18,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      125,
+      17,
+      19
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 26,
+   "eligible": 628,
+   "violations": 26,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 581,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 44,
+   "id": "5721e6065784f1af3063f8d27939d9282da6ce05c5284546bbdef7348426932b",
+   "parent": "ea8c49364f3553db08c96fd409c45684a32a0045d646ea8f1b0c810de95aea73",
+   "parent_no": 44,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "matching",
+     "supports"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "pairs",
+      "surplus"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      23,
+      18,
+      21
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      4,
+      24,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      4,
+      24,
+      27
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 20,
+   "eligible": 628,
+   "violations": 20,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 45,
+   "id": "d5398fd00b9193a725ac2a058c3c12390b80caa0e62b3de046f5635f34195b54",
+   "parent": "b93877e3f0c46f3e2f458278ef678845872e6af7cb014741a3d3e32bf33e67a4",
+   "parent_no": 45,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "width"
+    ],
+    [
+     "max",
+     "clique",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      47,
+      24,
+      26
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      4,
+      28,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      47,
+      24,
+      26
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 34,
+   "eligible": 628,
+   "violations": 34,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 46,
+   "id": "5043e324647622b0cfaa7a99630cc652202f123eaf43b2c42a668991d949457f",
+   "parent": "d43725ad7dbf462b0aa742fff4b851ce38538cf48d17d2173bae7bdd3960ed9e",
+   "parent_no": 46,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "*",
+     "components",
+     "core"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 47,
+   "id": "cc2bafff8061ecc27fb1b0481b29e0c5b83bb414668bef758a76d0c9392115c1",
+   "parent": "75dddcaa479745fc3adef0051731dec284389f246633f1a3bbc797f56ba0324f",
+   "parent_no": 47,
+   "guard_le": [
+    "supports",
+    2
+   ],
+   "gap_le": [
+    "max",
+    "blocks",
+    "defect"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      16,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    }
+   },
+   "first_pass_eligible": 189,
+   "first_pass_violations": 11,
+   "eligible": 191,
+   "violations": 11,
+   "positive_gap": 92,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 526,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    "gap": 6,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 48,
+   "id": "697e3ed0d429a5d7fc63e5efcbfab07276ffa91a8bd4dd279be379edfc36daed",
+   "parent": "5d3d5d79f558fee5f1243f8f39b5b28a8c9ae97fbbfb0538d49115b62ec81903",
+   "parent_no": 48,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "edges",
+     "mult"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 6,
+   "eligible": 628,
+   "violations": 11,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 49,
+   "id": "704373dc0976f25e6ed97360fe8ce806d2d9dbc477407f285d2d587b3f9bd512",
+   "parent": "f3340162372d57d4cbf75670eb4125e9d46dd5d985cfeb74b3f6625d2cb75026",
+   "parent_no": 49,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "clique",
+     "pairs"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "pairs",
+      "surplus"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      23,
+      20,
+      21
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      24,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      24,
+      27
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 11,
+   "eligible": 628,
+   "violations": 11,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 50,
+   "id": "62cf04fe7bbcbaac21b15c0d879e318b463df75be08269f9783222c843721ff1",
+   "parent": "eb33981e4e8a819746c860d6755de4ae8699397ac8a4b6a8e92b36e7fc1104a4",
+   "parent_no": 50,
+   "guard_le": [
+    "pairs",
+    3
+   ],
+   "gap_le": [
+    "*",
+    "core",
+    "disjoint"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      135,
+      11,
+      12
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      135,
+      11,
+      12
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      135,
+      11,
+      12
+     ]
+    }
+   },
+   "first_pass_eligible": 434,
+   "first_pass_violations": 9,
+   "eligible": 442,
+   "violations": 14,
+   "positive_gap": 193,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 377,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 51,
+   "id": "9295c2c5a218d49a5f333d6c52bfd7292c8020e8e897d5bfc90510efbc0ec54e",
+   "parent": "5fc237ff52a57d59f5fbc888ca600ec432d9fae0153eff58b324dd6e631566a5",
+   "parent_no": 51,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "pairs"
+    ],
+    [
+     "max",
+     "edges",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 22,
+   "eligible": 628,
+   "violations": 27,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 52,
+   "id": "e03af79d51f7c8079d8dcbf4624f5b892d5579c4738b9c3bc040deb07a858491",
+   "parent": "c829d902cc6223507972eb00918e24e620da78b98358f2fc7a5b05a45dc947d6",
+   "parent_no": 52,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    "spread",
+    [
+     "+",
+     "choices",
+     "disjoint"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 30,
+   "eligible": 628,
+   "violations": 30,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 53,
+   "id": "21eee6fba2a2098b3c75e300f8713ef596e6581c26664adbd033044416a97397",
+   "parent": "cfd8bb6862bdceca927f43b61e4f8ef420cda17de6359e65498fb8b5da4f6122",
+   "parent_no": 53,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "clique",
+     "leafPairs"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 54,
+   "id": "2c37fa7f4d0c77b2522690478e8e1de6e0c357c21c4ea71877c41bdd9719b95d",
+   "parent": "1e817e78b9434195fe872eb75cb9eef87c8429aaa5877bedd4e9cc2838ffc2a9",
+   "parent_no": 54,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "bad"
+    ],
+    [
+     "max",
+     "blocks",
+     "degree"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 35,
+   "eligible": 628,
+   "violations": 35,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 55,
+   "id": "c82cfc274953449b0cf5b0b1f20d4854ce1b32e0265c1a58c4d510574d417c8c",
+   "parent": "b73fb15ab5d407ee34583f99280d2102b62ea9e4368345c3328007333e66b89b",
+   "parent_no": 55,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "bad",
+     1
+    ],
+    [
+     "+",
+     "components",
+     "cover"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      501,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 569,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 16
+   }
+  },
+  {
+   "iteration": 56,
+   "id": "e79ade459dffe273ff2d6705303be8ed15e0a2a2ea812a43b5a28bb2a860fb86",
+   "parent": "33755e80318acac304d04a0032a778eae7d8b92e3774a11240f49e38fb6ef72a",
+   "parent_no": 56,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "*",
+     "core",
+     "matching"
+    ],
+    [
+     "+",
+     "spread",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      90,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      23,
+      19,
+      21
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      23,
+      19,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      23,
+      19,
+      21
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 26,
+   "eligible": 628,
+   "violations": 28,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 57,
+   "id": "6fd1cf9ba2331d65ed26b93477798c4f8e23844169ba83d3d9f45b7d907da60f",
+   "parent": "8b2645d2a8b31ac6cf4e871ef86e06575796f237907fd90a29ea1dea05675475",
+   "parent_no": 57,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "clique",
+     "disjoint"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 8,
+   "eligible": 628,
+   "violations": 13,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 58,
+   "id": "b9316b92714f507f7775ca99905ee5fb62dad1b93456f5d1314e75c1d52f6609",
+   "parent": "35b6742459d7abce8f84f18ea99969466fc5d7020a42d4399c0832ed72a4f26d",
+   "parent_no": 58,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "components",
+     "edges"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 28,
+   "eligible": 628,
+   "violations": 28,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 59,
+   "id": "398c47875c08571883d3ce6470c72f15d5ec1c0fdac9560186caba93ac89ae46",
+   "parent": "f8b4d99693e1e46e9900d41717651dec68e91ceed5749cc7f306fea9375bde7b",
+   "parent_no": 59,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "bad"
+    ],
+    [
+     "+",
+     "mult",
+     "residual"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 32,
+   "eligible": 628,
+   "violations": 32,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 566,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      9
+     ]
+    ],
+    "gap": 11,
+    "rhs": 10
+   }
+  },
+  {
+   "iteration": 60,
+   "id": "0c15048def00ef43ddb2dd2b6dcd2aea22b50c466cb7ec625144089c4abf7e01",
+   "parent": "f23172f37cec30fe9aae05043ca745e43b0cf436561be8329e1b00e1b3189b9d",
+   "parent_no": 60,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "*",
+     "edges",
+     "matching"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "pairs",
+      "peak"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      509,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      397,
+      28,
+      31
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 19,
+   "eligible": 628,
+   "violations": 19,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 61,
+   "id": "22375361135f960565c197efc8f2ad7ba15e59d323aac0320cab48d22b11b1bb",
+   "parent": "760058313f0964d5c0ffbc86c6916709e643898deeadc6a51d5c5bab1074f897",
+   "parent_no": 61,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "clique",
+     "twins"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 62,
+   "id": "a4bcb51de6076f9922a40c61eb7f65e012bb2a3f1320b61f670ba092f340bf4e",
+   "parent": "2aee30bd618f729ac0ef9cfc631a91e191673457e76b0062b7890215f635001d",
+   "parent_no": 62,
+   "guard_le": [
+    "supports",
+    3
+   ],
+   "gap_le": [
+    "*",
+    "active",
+    "edges"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      22,
+      247,
+      243
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      509,
+      13,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      62,
+      14,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      10,
+      4
+     ],
+     "smaller": [
+      62,
+      14,
+      16
+     ]
+    }
+   },
+   "first_pass_eligible": 337,
+   "first_pass_violations": 7,
+   "eligible": 340,
+   "violations": 7,
+   "positive_gap": 158,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 63,
+   "id": "53075bb91d1b2745603443dcf5f55bb7e4fc8579f23d5d246a0716ba3b59064c",
+   "parent": "30e2bba5bad0521e5b9a08208a143963c38cd5127b185a7d74f63f745a247b18",
+   "parent_no": 63,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "bad",
+     1
+    ],
+    [
+     "+",
+     "cover",
+     "mult"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      501,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 569,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 16
+   }
+  },
+  {
+   "iteration": 64,
+   "id": "44b2bf17617d46120d68e718b4a6c4cd515e00bf3c7d92d5bdcfaef81c9b89a8",
+   "parent": "8cec0476fab316c74b676a66908654625eb7f3d5bdd75947f507d7ddb42e14a5",
+   "parent_no": 64,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "pairs"
+    ],
+    [
+     "+",
+     "cycles",
+     "degree"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      125,
+      16,
+      19
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      19,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      125,
+      16,
+      19
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 11,
+   "eligible": 628,
+   "violations": 16,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 581,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 65,
+   "id": "5257d62a70350a50ec7429962bfac607f336f936d5ba771c3463a5282eae0200",
+   "parent": "03fd7b3c119cce0f9190a2d683fa079f387f9016dc7deb3703989c334c375520",
+   "parent_no": 65,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "clique",
+     "rich"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 66,
+   "id": "5824cc0180da73104c04116e7a3ade8bfaebeee36911a8f092914ceb61daf25f",
+   "parent": "88f730b4ceff4b2dc3196afba164a5bc8c0220d3e5ae494b86add2e5d25aa127",
+   "parent_no": 66,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "active",
+     "defect"
+    ],
+    [
+     "max",
+     "live",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ],
+     "larger": [
+      90,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      4,
+      28,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 33,
+   "eligible": 628,
+   "violations": 33,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 8
+   }
+  },
+  {
+   "iteration": 67,
+   "id": "2ab39405357f30f58a0b8ab98775a3d4b874576d87705428d08b865f393b9178",
+   "parent": "9a17b54ac1e00973b2d29503b31ed29debe2aceb37af6ee01bb348b9fbccdfb3",
+   "parent_no": 67,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "width",
+     1
+    ],
+    [
+     "max",
+     "clique",
+     "leaves"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ],
+     "larger": [
+      501,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      509,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      255,
+      30,
+      32
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      281,
+      18,
+      19
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 25,
+   "eligible": 628,
+   "violations": 25,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 68,
+   "id": "8914760cd3969256181cf47724f386a60770bcff64e4c968405d5228f24e91fa",
+   "parent": "8c20d74d9a8ff064000bcb4e9b767aaeb92840dcd7a602b958dd8f429d477a27",
+   "parent_no": 68,
+   "guard_le": [
+    "pairs",
+    1
+   ],
+   "gap_le": [
+    "+",
+    "disjoint",
+    "residual"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 282,
+   "first_pass_violations": 3,
+   "eligible": 290,
+   "violations": 8,
+   "positive_gap": 118,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 69,
+   "id": "9867642db668c738777bbf25e7aaa013ef46790295e503c056d6d1072b431252",
+   "parent": "0b076e273156519b67c22cb46aa62ea9a95af6251679c962dfb2a418dd096ef3",
+   "parent_no": 69,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "pairs"
+    ],
+    [
+     "max",
+     "core",
+     "exposed"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      155,
+      20,
+      22
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      22,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 3,
+   "eligible": 628,
+   "violations": 8,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 70,
+   "id": "241a7db739b9174d2a0ff2d90748c9d27de181d23715b634f34c59574f0b35ed",
+   "parent": "576b2c5fb5c08faff24c552505dbd0f7efb599addaed9c2eae6acf6f41e073b5",
+   "parent_no": 70,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "edges",
+     "leafPairs"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ],
+     "larger": [
+      563,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 6,
+   "eligible": 628,
+   "violations": 11,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 71,
+   "id": "2d7d20200baf587aff52c55962d7471f8f2f99236d7f3d7d7a53a48b9e995d0a",
+   "parent": "2ca3fcb3f2177e4fcd686ef9970459fd258f6f84db83e67dc46e70dacfe90522",
+   "parent_no": 71,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "*",
+     "clique",
+     "matching"
+    ],
+    [
+     "+",
+     "bad",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      501,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      557,
+      60,
+      74
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      486,
+      27,
+      29
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      553,
+      40,
+      44
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 13,
+   "eligible": 628,
+   "violations": 13,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 589,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ],
+     [
+      9,
+      12
+     ]
+    ],
+    "gap": 25,
+    "rhs": 24
+   }
+  },
+  {
+   "iteration": 72,
+   "id": "b8439f6082325aa52f3818cc1d7ecef3e47696a846c949a7839ca0a47f94a3c0",
+   "parent": "a01f9c601ec9e5084538460029ecbaad315f3cfe59f63623aaa163d92d2a45da",
+   "parent_no": 72,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "active",
+     "cover"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      8,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      8,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      8,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 73,
+   "id": "453039fea0856aade36987ec289a6ceb0c084e1537a01abf60669cabcdeb5b02",
+   "parent": "5a68e753e9b32200b03066e39b328bfd0502fd8a096360c9f6df09d5ff27a952",
+   "parent_no": 73,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "pairs"
+    ],
+    [
+     "max",
+     "edges",
+     "twins"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 22,
+   "eligible": 628,
+   "violations": 27,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 74,
+   "id": "22210cd6f86e50b1f16c9962d31bc1e7e2f826495d1711a392fe392aca14dcec",
+   "parent": "faa0e3d2bcbbf44deb821ee2debae3ce0b870ac8c7d2865416fd64afdb9a4fe9",
+   "parent_no": 74,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "width",
+     1
+    ],
+    [
+     "max",
+     "clique",
+     "supports"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ],
+     "larger": [
+      501,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      509,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      255,
+      30,
+      32
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      281,
+      18,
+      19
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 25,
+   "eligible": 628,
+   "violations": 25,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 75,
+   "id": "143dd3194bde3399f8231c45684f18b9d81093808803f0c77842df67b9b31aeb",
+   "parent": "e38cce30b07dc56c4e3604aaabac374a8b921cc85edd8791266d69c3dda8080c",
+   "parent_no": 75,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "matching",
+     "residual"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 76,
+   "id": "99e4b0a60afaf933188cc80b5b8535fdc30c5f27bd68c256fb8498e6f57c18eb",
+   "parent": "fb9b8a531776e5c3e89ca1a9f3558b812ad3a98d76426dea59cd9b1ebd5418cc",
+   "parent_no": 76,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "core",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      31,
+      17,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 14,
+   "eligible": 628,
+   "violations": 19,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 77,
+   "id": "47dbe1fedd428a90c004432878e59447d425e0c0c09b5a84c531e7654d1ebc33",
+   "parent": "90f7cc68feae0e3fc4b897ccece0421bcb33ee10a0d6391cf2cb031c0f52f8ca",
+   "parent_no": 77,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "matching"
+    ],
+    [
+     "max",
+     "bad",
+     "clique"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 10,
+   "eligible": 628,
+   "violations": 10,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 605,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 14
+   }
+  },
+  {
+   "iteration": 78,
+   "id": "9389d2dedd0056f66dc9e8e5ccf8b7a6669e17b746c34f4cd079cd042e53e6c8",
+   "parent": "035a2e05dd145b9c4d348f31b18542999b79f44eb565ba9779b69adc3ad8f293",
+   "parent_no": 78,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "+",
+     "cover",
+     "disjoint"
+    ],
+    [
+     "max",
+     "live",
+     "spread"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      4,
+      27,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 29,
+   "eligible": 628,
+   "violations": 29,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 550,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 16,
+    "rhs": 14
+   }
+  },
+  {
+   "iteration": 79,
+   "id": "096642d2666cb9e224f8073ff1f04af607c10ecbe2851fd6726ef6949fe06708",
+   "parent": "ef4d02cee973e5f23198e0a6c3d94f6a0b19ed0059075322637fa6ff8edd07a7",
+   "parent_no": 79,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "edges",
+     "pairs"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 28,
+   "eligible": 628,
+   "violations": 28,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 80,
+   "id": "7f66b18d329d4620df3eb48a0d39c4826e2f25f6c1e91099a5628f96277ae1ed",
+   "parent": "ba101864b66d8eef5f069d709a5397ab1044571e728ad878df582c0cb94293ab",
+   "parent_no": 80,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "defect",
+     "mult"
+    ],
+    [
+     "+",
+     "pairs",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      31,
+      17,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 14,
+   "eligible": 628,
+   "violations": 19,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 81,
+   "id": "8ecb0ef190578f30ad0f1969951f50e065c241632818bf86068c70239e1916f0",
+   "parent": "29cb316551c97348aa042d06cd0fa242afe5e6806426c73419c53529ed4264f0",
+   "parent_no": 81,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "pairs"
+    ],
+    [
+     "max",
+     "edges",
+     "residual"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 22,
+   "eligible": 628,
+   "violations": 27,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 82,
+   "id": "17a55fd88519d25e535551c768cb041e0668ef3abb11bd6bd1c122064a23de61",
+   "parent": "acc79dfc3dd7c8888c3a10cd1fff43fa05778735e40493bf68a56165c5c180d6",
+   "parent_no": 82,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "clique",
+     "leafPairs"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 83,
+   "id": "8fadbee0a7b71f88c4487229f7bdca09542a1f5562525b9165d998fc9bb9cc65",
+   "parent": "fb3d8aa09844aee655fe988fd95edbafe150a6dd0332c69eec9ae09fc5413acb",
+   "parent_no": 83,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "cover",
+     "matching"
+    ],
+    [
+     "+",
+     "pairs",
+     1
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      17,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 9,
+   "eligible": 628,
+   "violations": 14,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 84,
+   "id": "a1610c1990ea460d6b44862fe3ec68c134ffc2979a6a62c358b37db49dea3487",
+   "parent": "ca66537d016bb312031bd6908a428b2e4f3995569c1e250dcaf721e1d641cfb7",
+   "parent_no": 84,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "width"
+    ],
+    [
+     "+",
+     "active",
+     "degree"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      9,
+      4
+     ],
+     "smaller": [
+      509,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      9,
+      4
+     ],
+     "smaller": [
+      387,
+      22,
+      25
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      9,
+      4
+     ],
+     "smaller": [
+      387,
+      22,
+      23
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 27,
+   "eligible": 628,
+   "violations": 27,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 85,
+   "id": "327d2094da413de673deec86ded061ed5432d284788b428f92bacd8f3df7bd9e",
+   "parent": "9c5d35632db5e5d34891a5406a4a081e779af3cb9a6ac129eaff3406e9393f91",
+   "parent_no": 85,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "clique",
+     "pairs"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 86,
+   "id": "f34476496a3dfd9866d165a103e6fbbf6a12b508a14ea6ba6e7d5bd5a21a80bf",
+   "parent": "986d053741593d648551c43acbfe5f9dc8279a4246fe75ed0fd79a2c12d4a64c",
+   "parent_no": 86,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "bad",
+     "pairs"
+    ],
+    [
+     "max",
+     "bad",
+     "edges"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      21,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 22,
+   "eligible": 628,
+   "violations": 22,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 600,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    "gap": 8,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 87,
+   "id": "978e6774595f29be5032c874f42345b73d49c30e8fcf54942ba6bb35e6f60a1c",
+   "parent": "857a3c7cb42d5d96e1cfc915ed71a4e6730e00cb8e09cfcba2d8f9eef7defd80",
+   "parent_no": 87,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "bad",
+     1
+    ],
+    [
+     "+",
+     "components",
+     "degree"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ],
+     "larger": [
+      501,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 35,
+   "eligible": 628,
+   "violations": 35,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 585,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "gap": 10,
+    "rhs": 9
+   }
+  },
+  {
+   "iteration": 88,
+   "id": "5053d3b8c60bbab8f78eeb6a366abe4b492adf0825959c5bfa152a94739f715f",
+   "parent": "b99a3bc1b7043fe93ce8938d328f5cb1bd4c8fa250aa59b1b7f225fd843e0fb6",
+   "parent_no": 88,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "edges",
+     "leaves"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ],
+     "larger": [
+      583,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 28,
+   "eligible": 628,
+   "violations": 28,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 89,
+   "id": "b0d9ca833e9dabf4807fbab18d425070fbc4ad2579614dd5403f84d93bf29406",
+   "parent": "492132781caf61581e47e935c0df6ffb376e7124a9e9c7a949b608f46d633acc",
+   "parent_no": 89,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "matching"
+    ],
+    [
+     "+",
+     "clique",
+     "twins"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 10,
+   "eligible": 628,
+   "violations": 10,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 605,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 14
+   }
+  },
+  {
+   "iteration": 90,
+   "id": "e8a404e56c19bc9d7be3d348164e744142743457a90bb1db3684973d5e216ec2",
+   "parent": "c51fc06b0d251df15fa2f79ebaf22458895fde9498416b38eb2270168b16305d",
+   "parent_no": 90,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "core",
+     "leafPairs"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      4,
+      9
+     ],
+     "larger": [
+      563,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      31,
+      17,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      4,
+      3
+     ],
+     "smaller": [
+      220,
+      25,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 14,
+   "eligible": 628,
+   "violations": 19,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 91,
+   "id": "a4daf202c3732af06f8911744ffb807db1930b04b4fd40a35a4d575fd854d366",
+   "parent": "b6c26bac1d7aecf11837d5f2f4570eb183eaddccd036bae0f496e7c8ab4fa459",
+   "parent_no": 91,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "edges",
+     "twins"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 28,
+   "eligible": 628,
+   "violations": 28,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 92,
+   "id": "b51cbb2670afd99860ac555f9571d25333c7aaf84c6c9c0bcf72490fdbe72aa1",
+   "parent": "ae5229acd1c3a040a22878f8e81559a01d03142bf6eab6f0c82bdbe8287f7a08",
+   "parent_no": 92,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "pairs"
+    ],
+    [
+     "+",
+     "active",
+     "residual"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      8,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      8,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      8,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 9,
+   "eligible": 628,
+   "violations": 14,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 8
+   }
+  },
+  {
+   "iteration": 93,
+   "id": "1c0178c29afc5b7aa22a33cdb87557257d0fc0adbd13abd78e5eda4480b35aaa",
+   "parent": "e0d85cf8569ab0b340ece4af9d2605d17791a92169e71749b6bae10629172ca5",
+   "parent_no": 93,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ],
+    [
+     "max",
+     "clique",
+     "cycles"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 29,
+   "eligible": 628,
+   "violations": 29,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 94,
+   "id": "7abe6411ceebf16344e40a23152db0006d610eb8b12f344ea55e18169df3a0fe",
+   "parent": "d5401a86f08b0bda6c3f49d7ea3d9bdf62d9dfa8188bcb3e5773128af7ed96e8",
+   "parent_no": 94,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "width",
+     1
+    ],
+    [
+     "max",
+     "edges",
+     "supports"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      5,
+      9
+     ],
+     "larger": [
+      3,
+      132,
+      81
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      509,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      397,
+      29,
+      34
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      5,
+      3
+     ],
+     "smaller": [
+      397,
+      29,
+      31
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 15,
+   "eligible": 628,
+   "violations": 15,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 95,
+   "id": "a7bcbcf29751e02ea061307e9ef925f2fcb4aef59f0b26b3495a40881186c183",
+   "parent": "3a432c2314f37e9929b04531a927375b9af4b8b9fe088160ae024abe6f308cc2",
+   "parent_no": 95,
+   "guard_le": [
+    "pairs",
+    2
+   ],
+   "gap_le": [
+    "+",
+    "defect",
+    "disjoint"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      24,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      62,
+      14,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      62,
+      14,
+      16
+     ]
+    }
+   },
+   "first_pass_eligible": 360,
+   "first_pass_violations": 10,
+   "eligible": 368,
+   "violations": 15,
+   "positive_gap": 156,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 546,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 96,
+   "id": "5774539e93d3714138bf3bbd7810a70265f6b8526229abb518679a866d94df1f",
+   "parent": "24caf2d461c3220d291a4dbcc31bbd1f55b465755da878d0430489b0c659817d",
+   "parent_no": 96,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "live",
+     "matching"
+    ],
+    [
+     "max",
+     "clique",
+     "components"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      20,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      23,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 10,
+   "eligible": 628,
+   "violations": 10,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 605,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "gap": 18,
+    "rhs": 14
+   }
+  },
+  {
+   "iteration": 97,
+   "id": "027d232533d25b8cd27091faa54cbd7bdf9a201a940df9156e14abd246ffaf37",
+   "parent": "b16978d98b537dc88a6271044cb9bc8eeb9f28458e920365d2dfcfb8bc3d1ab2",
+   "parent_no": 97,
+   "guard_le": null,
+   "gap_le": [
+    "*",
+    [
+     "+",
+     "pairs",
+     1
+    ],
+    [
+     "max",
+     "disjoint",
+     "edges"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      62,
+      17,
+      18
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      220,
+      27,
+      29
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 2,
+   "eligible": 628,
+   "violations": 7,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 623,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 98,
+   "id": "38b112bece704ca69ee980f1d97f3285852acf7dc132468d335ce9bef7716d6c",
+   "parent": "dd0b735a6d016d589a50c965491302774e6ceca4056796f4147c20d977d70096",
+   "parent_no": 98,
+   "guard_le": null,
+   "gap_le": [
+    "max",
+    [
+     "+",
+     "degree",
+     "mult"
+    ],
+    [
+     "+",
+     "single",
+     [
+      "*",
+      "matching",
+      "pairs"
+     ]
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      220,
+      26,
+      29
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      4,
+      29,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      7,
+      4
+     ],
+     "smaller": [
+      155,
+      19,
+      20
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 31,
+   "eligible": 628,
+   "violations": 31,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 509,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "gap": 7,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 99,
+   "id": "df6b35bb8645fb3491fb98501c14ad487e7e6df2ef19baaa2c746e379f1eab0b",
+   "parent": "10f795a7b77dc7d9edde6e64f8b25657ca40da556bbea82935547a599d8590dd",
+   "parent_no": 99,
+   "guard_le": [
+    "supports",
+    2
+   ],
+   "gap_le": [
+    "max",
+    "clique",
+    "defect"
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      3,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      16,
+      21
+     ]
+    },
+    "refined": {
+     "larger": [
+      1,
+      6,
+      4
+     ],
+     "smaller": [
+      31,
+      16,
+      17
+     ]
+    }
+   },
+   "first_pass_eligible": 189,
+   "first_pass_violations": 12,
+   "eligible": 191,
+   "violations": 12,
+   "positive_gap": 92,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 526,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    "gap": 6,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 100,
+   "id": "b52c43437b0925de68ae177852e95cd5114050ca3c19c6f0e4d4468827a6cf6a",
+   "parent": "0f1ee8687e8f3f60e287e7e3d62790dcf962af078adc8d9b2bd1c830cfee3f9a",
+   "parent_no": 100,
+   "guard_le": null,
+   "gap_le": [
+    "+",
+    [
+     "*",
+     "pairs",
+     "surplus"
+    ],
+    [
+     "max",
+     "core",
+     "leaves"
+    ]
+   ],
+   "comparison": {
+    "STW1": "unresolved",
+    "SV07": "unresolved",
+    "SV07+STW2": "unresolved",
+    "refined": "unresolved"
+   },
+   "order_examples": {
+    "STW1": {
+     "smaller": [
+      0,
+      6,
+      9
+     ],
+     "larger": [
+      583,
+      10,
+      9
+     ]
+    },
+    "SV07": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      23,
+      18,
+      21
+     ]
+    },
+    "SV07+STW2": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      4,
+      23,
+      30
+     ]
+    },
+    "refined": {
+     "larger": [
+      0,
+      6,
+      3
+     ],
+     "smaller": [
+      4,
+      23,
+      27
+     ]
+    }
+   },
+   "first_pass_eligible": 620,
+   "first_pass_violations": 28,
+   "eligible": 628,
+   "violations": 28,
+   "positive_gap": 288,
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 377,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  }
+ ]
+}

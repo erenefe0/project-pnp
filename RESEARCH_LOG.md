@@ -77,3 +77,14 @@ The restricted NAND experiment and heuristic timings give no conclusion about as
 - Mathlib v4.19.0 supplied 54 cached modules. Both baseline declarations passed again with `Mathlib.Data.Bool.Basic` imported. The library proof of the Boolean iteration identity `f (f (f x)) = f x` compiled, but its axiom report included `propext`. The strict zero-axiom audit kept this proof at `PROOF_CANDIDATE`. Reproduce with `pnp proof verify bool_iterate`.
 - Ollama returned two accepted research keys using Qwen2.5 0.5B Q4_K_M. The explicit CPU run selected `distribute/1/1`; the automatic-device run selected `assoc/3`. The latter session recovered from an earlier wall-time limit. GPU layer placement was not instrumented.
 - The built dashboard displayed stored attempts and agent events in Chrome. Its benchmark chart and numeric table rendered at a 390 × 844 viewport. Local API session `8c321972-3bee-4483-bb35-e86d4ff28f86` paused, resumed, completed four attempts and appeared in the report export. The API rejected a control request missing its required header.
+
+
+## Five graph bounds
+
+Lean 4.19.0 checked bound48, bound60, bound31, bound49 and bound95 without axioms. Tactic search filled one intermediate step per proof. [Scope and evidence](research/bounds/five-tr.md). Original experiment statuses remain unchanged.
+Graph bound 48 follow-up. Plan 178 compiled with three Lean axioms. Status PROOF_CANDIDATE. See [analysis](research/bounds/48-tr.md).
+Bound 48 follow-up. The residual graph count and equality criterion matched 853 held-out graphs. See [scope](research/bounds/equality-tr.md).
+Lean 4.19.0 accepted Fibers.formula and Fibers.equality with three standard axioms. Both remain PROOF_CANDIDATE. See [prior work and scope](research/bounds/equality-tr.md).
+Excess study, seed 48773. All 100 upper bounds refuted by seven first witnesses. [Details](research/novelty/report-tr.md).
+Seed 481005. All 100 descendants refuted, including 42 in a follow-up stress family. See [report](research/novelty/repairs-tr.md).
+Adaptive run 483001. 100 inequalities, 42 initial and 8 additional refutations. [Scope and audit](research/novelty/adaptive-tr.md).

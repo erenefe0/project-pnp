@@ -1,0 +1,3367 @@
+{
+ "seed": 483001,
+ "networkx": "3.7",
+ "training": 141,
+ "challenge": 1073,
+ "prior": 200,
+ "events": [
+  {
+   "after": 0,
+   "topic": "gap <=",
+   "reason": "prior_loss_streak"
+  },
+  {
+   "after": 5,
+   "topic": "triangles <=",
+   "reason": "exhausted"
+  },
+  {
+   "after": 41,
+   "topic": "radius <=",
+   "reason": "exhausted"
+  },
+  {
+   "after": 45,
+   "topic": "centers <=",
+   "reason": "exhausted"
+  },
+  {
+   "after": 48,
+   "topic": "triangles >=",
+   "reason": "exhausted"
+  },
+  {
+   "after": 50,
+   "topic": "bridges <=",
+   "reason": "exhausted"
+  },
+  {
+   "after": 77,
+   "topic": "centers >=",
+   "reason": "loss_streak"
+  },
+  {
+   "after": 78,
+   "topic": "diameter >=",
+   "reason": "loss_streak"
+  },
+  {
+   "after": 79,
+   "topic": "radius >=",
+   "reason": "loss_streak"
+  },
+  {
+   "after": 84,
+   "topic": "leaves <=",
+   "reason": "exhausted"
+  },
+  {
+   "after": 87,
+   "topic": "cuts <=",
+   "reason": "exhausted"
+  },
+  {
+   "after": 87,
+   "reason": "new_objectives"
+  },
+  {
+   "after": 97,
+   "topic": "total_gradient >=",
+   "reason": "exhausted"
+  }
+ ],
+ "attempts": [
+  {
+   "iteration": 1,
+   "topic": "bridges <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "common",
+    "two"
+   ],
+   "training_ties": 8,
+   "id": "8172f38f4b02424be0c9cc6109befdabf94bc7820fd870cb54146c384647d7ea",
+   "checked": 111,
+   "positive_ties": 3,
+   "witness": {
+    "index": 110,
+    "lhs": 2,
+    "rhs": 1,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 2,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "min",
+    "degree",
+    "wedges"
+   ],
+   "training_ties": 34,
+   "id": "e1a51d18f40d25353092116d2b6c6057747984bb8571ac6aea5446f9b6fe357b",
+   "checked": 1073,
+   "positive_ties": 108,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 3,
+   "topic": "radius <=",
+   "parameter": [
+    "positive",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 8,
+   "id": "10796ddb6c4d32a244b07d3768f39964c41972b824c5447f562870fdc9b2ea9e",
+   "checked": 1073,
+   "positive_ties": 14,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 4,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "max",
+    "degree",
+    "gradient"
+   ],
+   "training_ties": 6,
+   "id": "70cdd857f134bfbdbf662a210aafc7eb1f16eda7dfa791c175bce363f72e8ab5",
+   "checked": 918,
+   "positive_ties": 12,
+   "witness": {
+    "index": 917,
+    "lhs": 6,
+    "rhs": 4,
+    "edges": [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      9
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 5,
+   "topic": "triangles <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 3,
+   "id": "f25c8ac04e04746db8789410dbb56a3593b233eb941c138e913d7daa4182bd51",
+   "checked": 466,
+   "positive_ties": 1,
+   "witness": {
+    "index": 465,
+    "lhs": 6,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 6,
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "degree"
+   ],
+   "training_ties": 45,
+   "id": "32634e501fe7738ee6aa1409906a438efd18d39ea9b193e10e5aa495a6ad8195",
+   "checked": 1073,
+   "positive_ties": 181,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 7,
+   "topic": "centers <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "degree",
+    "three"
+   ],
+   "training_ties": 43,
+   "id": "b493f9170f402840b56402e78d9ca36f170012915e94692ea23cce9268e9d09a",
+   "checked": 44,
+   "positive_ties": 1,
+   "witness": {
+    "index": 43,
+    "lhs": 7,
+    "rhs": 0,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 8,
+   "topic": "centers >=",
+   "parameter": [
+    "min",
+    "abs",
+    "common",
+    "degree"
+   ],
+   "training_ties": 41,
+   "id": "f2b32fa81a9e5c6de1d04343e232a5d66796c6912fe0aff2fbfb2e047821e33a",
+   "checked": 105,
+   "positive_ties": 41,
+   "witness": {
+    "index": 104,
+    "lhs": 1,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 9,
+   "topic": "diameter >=",
+   "parameter": [
+    "max",
+    "min",
+    "degree",
+    "two"
+   ],
+   "training_ties": 64,
+   "id": "f3af3bbaf06b3eb6e4398f26a8da1ea8b2dea2ea51003bdc18a955e018a74b57",
+   "checked": 45,
+   "positive_ties": 8,
+   "witness": {
+    "index": 44,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 10,
+   "topic": "radius >=",
+   "parameter": [
+    "max",
+    "min",
+    "two",
+    "wedges"
+   ],
+   "training_ties": 66,
+   "id": "11b163326fb56a183ba534d249a78ffd8f7893422f7ac161da1e133d96bb4742",
+   "checked": 3,
+   "positive_ties": 0,
+   "witness": {
+    "index": 2,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 11,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 13,
+   "id": "4fd9c1eb1d50d492f35b61ea5972569d741a283c2808599c373d19159471c439",
+   "checked": 1073,
+   "positive_ties": 58,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 12,
+   "topic": "radius <=",
+   "parameter": [
+    "max",
+    "sum",
+    "degree",
+    "three"
+   ],
+   "training_ties": 5,
+   "id": "f78fd38a3ced8a571ee20966e501f5acb156d135c93a8471ecddb07002eb7531",
+   "checked": 894,
+   "positive_ties": 4,
+   "witness": {
+    "index": 893,
+    "lhs": 5,
+    "rhs": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 13,
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "degree"
+   ],
+   "training_ties": 41,
+   "id": "61f26d57b31940387897372eb642097b06d861cb57f73ff2b5cc3ba572ed692d",
+   "checked": 1073,
+   "positive_ties": 180,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 14,
+   "topic": "bridges <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 6,
+   "id": "a82e509b7a7bd9fc6466ea86688cdcaa8a2e61323ff2c9ebea31a97839507256",
+   "checked": 111,
+   "positive_ties": 3,
+   "witness": {
+    "index": 110,
+    "lhs": 2,
+    "rhs": 1,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 15,
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "boundary",
+    "three"
+   ],
+   "training_ties": 5,
+   "id": "7cc2e57fce0e36c3487a0c7e5c67f8c5b9ff33479c6de44d84629229c84913a1",
+   "checked": 906,
+   "positive_ties": 4,
+   "witness": {
+    "index": 905,
+    "lhs": 3,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 16,
+   "topic": "centers <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 36,
+   "id": "6de495aade501900aa274c5a3205589776d242027cae0de1e033f4cacfec603a",
+   "checked": 1073,
+   "positive_ties": 305,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 17,
+   "topic": "centers >=",
+   "parameter": [
+    "min",
+    "max",
+    "three",
+    "wedges"
+   ],
+   "training_ties": 14,
+   "id": "6349c06fe54279c1f17af4412fb8a66337bc9c3d41b0c158ad4ad62bcb8d881d",
+   "checked": 6,
+   "positive_ties": 3,
+   "witness": {
+    "index": 5,
+    "lhs": 1,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 18,
+   "topic": "diameter >=",
+   "parameter": [
+    "range",
+    "max",
+    "degree",
+    "two"
+   ],
+   "training_ties": 39,
+   "id": "9a204b60c3e9b3a18531e3a79fce12fc25d2eebcaf2579060bde98d7166a1718",
+   "checked": 2,
+   "positive_ties": 0,
+   "witness": {
+    "index": 1,
+    "lhs": 3,
+    "rhs": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 19,
+   "topic": "radius >=",
+   "parameter": [
+    "range",
+    "min",
+    "two",
+    "wedges"
+   ],
+   "training_ties": 54,
+   "id": "01057df0aadda0ede1d18256035fbb55eacae67634ed03a862dab56207f2c349",
+   "checked": 3,
+   "positive_ties": 0,
+   "witness": {
+    "index": 2,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 20,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "max",
+    "three",
+    "wedges"
+   ],
+   "training_ties": 13,
+   "id": "f837f86dba720e01fa78275d0a06c238f7669517a032bea10f1f22de6f6a3a5a",
+   "checked": 1073,
+   "positive_ties": 21,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 21,
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "gradient"
+   ],
+   "training_ties": 37,
+   "id": "ee12273199a9fa0666a73ba6293c25f332333b6abe99e68f67ce3db961656214",
+   "checked": 1073,
+   "positive_ties": 162,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 22,
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 5,
+   "id": "c9458ba9eee5c84b7475547144673aaabfb0a4db9ecff3033651a2e86e48f5e0",
+   "checked": 1073,
+   "positive_ties": 13,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 23,
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "gradient"
+   ],
+   "training_ties": 34,
+   "id": "d13639f72bbdfdeb322fedec8beb655f7b20ae6468e2a1ed04aeac06963a8766",
+   "checked": 1073,
+   "positive_ties": 161,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 24,
+   "topic": "radius <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 4,
+   "id": "bea5e7573b5ab54fe25765a8cab2a3d524ae27c59c952ab961e39430591d2b64",
+   "checked": 111,
+   "positive_ties": 0,
+   "witness": {
+    "index": 110,
+    "lhs": 2,
+    "rhs": 1,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 25,
+   "topic": "centers <=",
+   "parameter": [
+    "sum",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 6,
+   "id": "1a48bff5a6427c0efac35c15a26e12c3d4ae9be9cdaf3c1b124c803a77ccf3b5",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 26,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "gradient",
+    "wedges"
+   ],
+   "training_ties": 5,
+   "id": "ae8de29b2696a655028bf71b34f5856755f122b7a98765310eb2407501745b76",
+   "checked": 42,
+   "positive_ties": 2,
+   "witness": {
+    "index": 41,
+    "lhs": 3,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 27,
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 34,
+   "id": "33d11c193d8ea9e399e8740a38cc627becb03408895a73cfebd435984af67dfd",
+   "checked": 1073,
+   "positive_ties": 158,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 28,
+   "topic": "centers <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "common",
+    "degree"
+   ],
+   "training_ties": 4,
+   "id": "30d51ad22cb71f2766a85b8ed919128ece292bf16f88efba9ab0230b1cb11b5a",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 29,
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 33,
+   "id": "6673198fbdd533a7619ed8f74afb13361fe2ddf729d1fd2837e24569fe58a688",
+   "checked": 1073,
+   "positive_ties": 162,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 30,
+   "topic": "bridges <=",
+   "parameter": [
+    "positive",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 4,
+   "id": "fe58acc80591d20e151f5565ca7c66543fe250b6aaab2d5892fabbca9af63c48",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 31,
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 4,
+   "id": "25471a887b265c76ea5a882ecaf95fc07e33aceaf49835fd5deef74b240760e7",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 32,
+   "topic": "centers >=",
+   "parameter": [
+    "min",
+    "abs",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 11,
+   "id": "d050bc1c398627ca25dae472df5793d814d61b802f95e2cae44fa82373af71d0",
+   "checked": 614,
+   "positive_ties": 23,
+   "witness": {
+    "index": 613,
+    "lhs": 1,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 33,
+   "topic": "diameter >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "two"
+   ],
+   "training_ties": 37,
+   "id": "f0f58ff242fb4ea7acb66abc29f5585a5f3e08537195ee3e522fdef56108d867",
+   "checked": 862,
+   "positive_ties": 342,
+   "witness": {
+    "index": 861,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 34,
+   "topic": "radius >=",
+   "parameter": [
+    "min",
+    "sum",
+    "three",
+    "two"
+   ],
+   "training_ties": 30,
+   "id": "3a2615ae50f4b0f544d4cce6894c60a0eb81c011a9760e728894dc2a51296342",
+   "checked": 6,
+   "positive_ties": 3,
+   "witness": {
+    "index": 5,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 35,
+   "topic": "centers <=",
+   "parameter": [
+    "positive",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 49,
+   "id": "42a83ddb516f521a2748616fcb661c4ec30d66040154f5fa7360b21ee6adc738",
+   "checked": 1073,
+   "positive_ties": 329,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 36,
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "two"
+   ],
+   "training_ties": 29,
+   "id": "6d51bb954d99cc87bdad7de29326393e242ccd2f2009fc7a9828c16cd8c6f175",
+   "checked": 1073,
+   "positive_ties": 146,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 37,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "boundary",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "71f33aa14fd37496454f2bd7a1283a37fcb31698108e4c8609646c614442b88c",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 38,
+   "topic": "centers <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 36,
+   "id": "a56978f59fdbcc8d1b8eac394e1ff9ab16aa3bfeec98a0649565fcf3c9e4c67f",
+   "checked": 1073,
+   "positive_ties": 305,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 39,
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 34,
+   "id": "a3b53bdf81bae944de336a382f494d94a25ecb5388d38d50c9acde2207d6c02d",
+   "checked": 1073,
+   "positive_ties": 158,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 40,
+   "topic": "bridges <=",
+   "parameter": [
+    "sum",
+    "min",
+    "degree",
+    "two"
+   ],
+   "training_ties": 4,
+   "id": "b1c8865a0391d19907a77731f8662c9db31d97e1ed6dc4d69bba106c3b82e7a3",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 41,
+   "topic": "radius <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "degree",
+    "three"
+   ],
+   "training_ties": 3,
+   "id": "3f4e858864915027b79b286e8cce4e254a95a429ddef645b6a090a972869bd2b",
+   "checked": 44,
+   "positive_ties": 1,
+   "witness": {
+    "index": 43,
+    "lhs": 3,
+    "rhs": 0,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 42,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "boundary",
+    "gradient"
+   ],
+   "training_ties": 4,
+   "id": "855fede76e1850ee786a95ea10505dae7c85568f8a519bf89f71aef5b691df05",
+   "checked": 1073,
+   "positive_ties": 14,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 43,
+   "topic": "triangles >=",
+   "parameter": [
+    "range",
+    "min",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 33,
+   "id": "2e8c437524584c57cbcdec8cecfe539f4823f4c78d3de66d31e9263f81184c94",
+   "checked": 1073,
+   "positive_ties": 162,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 44,
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "sum",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "261acb01bfdf2e8024cf5d9ab69ee3b380e1acaea9d597807e0c4bbb6bc5630a",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 45,
+   "topic": "centers <=",
+   "parameter": [
+    "sum",
+    "sum",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 6,
+   "id": "504db34c3234efcd6b14fcb501748516f83396e66648f5a695be0511489600b1",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 46,
+   "topic": "bridges <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 4,
+   "id": "6eaa6be5581b7b030c7898e80b605b7cd64d7cc8a2e6885248d1a0ddfedc1f88",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 47,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "boundary",
+    "two"
+   ],
+   "training_ties": 3,
+   "id": "ddba27021725232ef5f5674c3e9e5a1c107b50efe75cf010377c8df634ad14fa",
+   "checked": 1073,
+   "positive_ties": 0,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 48,
+   "topic": "triangles >=",
+   "parameter": [
+    "max",
+    "min",
+    "common",
+    "two"
+   ],
+   "training_ties": 29,
+   "id": "cfdc3cd00447c833c3152195dd3fce2bf4f1a49fb45d09c9ab4ee2f463c9f09e",
+   "checked": 1073,
+   "positive_ties": 146,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 49,
+   "topic": "cuts <=",
+   "parameter": [
+    "max",
+    "product",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 3,
+   "id": "8eb3d747eea95342de3f66e5b35daf187476dbf55098312f68ad2d660fce2a60",
+   "checked": 11,
+   "positive_ties": 0,
+   "witness": {
+    "index": 10,
+    "lhs": 5,
+    "rhs": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 50,
+   "topic": "bridges <=",
+   "parameter": [
+    "sum",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 4,
+   "id": "40287905e3d1ed48c38f5e3077d9e385f2f3947f54cd5573d4fc1be4da72ca8f",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 51,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "product",
+    "degree",
+    "gradient"
+   ],
+   "training_ties": 3,
+   "id": "bf528c1b5e27e70cecbd23a4ba5750993f155eea7cc113d95f913779f1308c45",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 52,
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "common",
+    "two"
+   ],
+   "training_ties": 6,
+   "id": "71585ccc047a351883c8d45c682205f86454b1d4bdacd8b50eca35801da63029",
+   "checked": 1073,
+   "positive_ties": 13,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 53,
+   "topic": "centers >=",
+   "parameter": [
+    "min",
+    "min",
+    "boundary",
+    "two"
+   ],
+   "training_ties": 10,
+   "id": "2e938bfb4c2ce5168015af512c141486b8b282660d51e57d1b93875346dfab60",
+   "checked": 24,
+   "positive_ties": 11,
+   "witness": {
+    "index": 23,
+    "lhs": 1,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 54,
+   "topic": "diameter >=",
+   "parameter": [
+    "range",
+    "min",
+    "degree",
+    "two"
+   ],
+   "training_ties": 35,
+   "id": "ea8dcb2db66316421024a443f51ad66037f429f5120afbd911ba9ab78371d7db",
+   "checked": 45,
+   "positive_ties": 1,
+   "witness": {
+    "index": 44,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 55,
+   "topic": "radius >=",
+   "parameter": [
+    "max",
+    "min",
+    "boundary",
+    "three"
+   ],
+   "training_ties": 20,
+   "id": "5a0b39132ad9a874a309a83b2c3cee48d5a8b0197f1e5d92c886c9191028e079",
+   "checked": 867,
+   "positive_ties": 293,
+   "witness": {
+    "index": 866,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 56,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "gradient",
+    "three"
+   ],
+   "training_ties": 5,
+   "id": "dd7e044121e3c6a9ed3427fb43fcbb4d99bcf0f6cee138836b5bb3c3f6468bfe",
+   "checked": 1073,
+   "positive_ties": 13,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 57,
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "boundary",
+    "wedges"
+   ],
+   "training_ties": 3,
+   "id": "81a51470750872d308995ca6666b62563b85f542124d0b50393ae0b89feb382a",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 58,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 4,
+   "id": "3e656d08d8c35c9c67d29f1e80641ffe81f0e12b6e6efc141167393a535225af",
+   "checked": 1073,
+   "positive_ties": 14,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 59,
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "min",
+    "degree",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "4167e970e52a43b65de81f0b2851ee1922d11ab10908eb3ea5240ae588015cc5",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 60,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "product",
+    "degree",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "3c7ad38e171fa9021ee0f13cab6855411218fbdb989c44f9eea8757a5a2fb5d7",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 61,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "two",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "0dc43ea2b3771ce7bc07fdfb73485e20866ef4c8d0838f0170c43ce00e29f0f4",
+   "checked": 1073,
+   "positive_ties": 14,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 62,
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "gradient",
+    "wedges"
+   ],
+   "training_ties": 3,
+   "id": "cd7a7fadcd699979e93b7ace98eaa75ee8606cceb493a1e25127c9a1a05582e7",
+   "checked": 1073,
+   "positive_ties": 0,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 63,
+   "topic": "cuts <=",
+   "parameter": [
+    "max",
+    "product",
+    "degree",
+    "two"
+   ],
+   "training_ties": 3,
+   "id": "69dd7c3aefeeef98a02ff91d4b9fa536b1d83ddba40a95c1e9059ef597069c11",
+   "checked": 11,
+   "positive_ties": 0,
+   "witness": {
+    "index": 10,
+    "lhs": 5,
+    "rhs": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 64,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "gradient",
+    "wedges"
+   ],
+   "training_ties": 3,
+   "id": "371a4adbe847d09cf7856b0a18831065567aee41bb517c742a31ffbea4cb840c",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 65,
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "three",
+    "two"
+   ],
+   "training_ties": 5,
+   "id": "184ef16cd7699b9aa09170cf975f672d0b0bafe047f819878f6ba1244e1ab3ac",
+   "checked": 906,
+   "positive_ties": 4,
+   "witness": {
+    "index": 905,
+    "lhs": 3,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 66,
+   "topic": "centers >=",
+   "parameter": [
+    "min",
+    "abs",
+    "three",
+    "wedges"
+   ],
+   "training_ties": 9,
+   "id": "bf8ff3dfe8437e60ae1972f55393638294660eaac6951d647c1fda5f16a08169",
+   "checked": 808,
+   "positive_ties": 31,
+   "witness": {
+    "index": 807,
+    "lhs": 1,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 67,
+   "topic": "diameter >=",
+   "parameter": [
+    "distinct",
+    "sum",
+    "degree",
+    "two"
+   ],
+   "training_ties": 32,
+   "id": "74de748b50c975442d894e591cafa7e43393296e99dcd5bac4e9ad5c01e8d1be",
+   "checked": 5,
+   "positive_ties": 3,
+   "witness": {
+    "index": 4,
+    "lhs": 4,
+    "rhs": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 68,
+   "topic": "radius >=",
+   "parameter": [
+    "min",
+    "max",
+    "three",
+    "two"
+   ],
+   "training_ties": 19,
+   "id": "7e9364b0e4d0150926503c0b4a83325112ecad9ac7f1da02b747691b7a47aa4e",
+   "checked": 101,
+   "positive_ties": 54,
+   "witness": {
+    "index": 100,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 69,
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "gradient",
+    "wedges"
+   ],
+   "training_ties": 3,
+   "id": "ac3febe9949dab1a0c02cc5d77e610b5260f1937e8d7af0cbbfa1eca90ae7b90",
+   "checked": 42,
+   "positive_ties": 1,
+   "witness": {
+    "index": 41,
+    "lhs": 3,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 70,
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "min",
+    "boundary",
+    "gradient"
+   ],
+   "training_ties": 4,
+   "id": "ec4edb9bc0b980916b2f606b7642fc5e5995d8995f8bd908763f97aedc81d994",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 71,
+   "topic": "leaves <=",
+   "parameter": [
+    "range",
+    "product",
+    "degree",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "714b0d420448b0ed1cecc957763c4a1a3d03500ca89d94456fdb6c1703d7aa45",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 72,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "degree",
+    "two"
+   ],
+   "training_ties": 4,
+   "id": "4fbc3c5cc216e01f1f0622bb35e74060cf00523a8b6afdcc314af5c4feb5e9f1",
+   "checked": 1073,
+   "positive_ties": 14,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 73,
+   "topic": "leaves <=",
+   "parameter": [
+    "range",
+    "sum",
+    "degree",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "b3cef6b8a45f6d1fc84475c4f23cac6f19a3df6eb8fc2ceeb386cfede2199b89",
+   "checked": 918,
+   "positive_ties": 6,
+   "witness": {
+    "index": 917,
+    "lhs": 6,
+    "rhs": 5,
+    "edges": [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      9
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 74,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "common",
+    "two"
+   ],
+   "training_ties": 4,
+   "id": "51f508e49c297e50fff45f0bba45967738d52d98835d74a2f8d2f584f272828c",
+   "checked": 111,
+   "positive_ties": 1,
+   "witness": {
+    "index": 110,
+    "lhs": 3,
+    "rhs": 1,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 75,
+   "topic": "leaves <=",
+   "parameter": [
+    "max",
+    "sum",
+    "gradient",
+    "two"
+   ],
+   "training_ties": 4,
+   "id": "9f0edc007fe4fd9140b896bccd40694e6f6350340c8587ba692eedeb1d312d8f",
+   "checked": 1073,
+   "positive_ties": 14,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 76,
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 4,
+   "id": "d88ffebb41d188337591754ec22b565944c1b8e1b29dd5280f5183100757fb8e",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 77,
+   "topic": "centers >=",
+   "parameter": [
+    "min",
+    "min",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 8,
+   "id": "16cb79e5c260c9d1b247faf5ff792a89171825fa98a99f437269ec0d311ec40c",
+   "checked": 105,
+   "positive_ties": 37,
+   "witness": {
+    "index": 104,
+    "lhs": 1,
+    "rhs": 2,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 78,
+   "topic": "diameter >=",
+   "parameter": [
+    "range",
+    "max",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 31,
+   "id": "b8e6e9b7ce05e15ee1b44546f0f0aab281552ceb9a3e9e73e5a449d4a68196e4",
+   "checked": 2,
+   "positive_ties": 0,
+   "witness": {
+    "index": 1,
+    "lhs": 3,
+    "rhs": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 79,
+   "topic": "radius >=",
+   "parameter": [
+    "max",
+    "min",
+    "gradient",
+    "three"
+   ],
+   "training_ties": 18,
+   "id": "178719b7bfe8b823a36dcc32eb0c9afde505c51369668de62e6ffe22591c7d0c",
+   "checked": 882,
+   "positive_ties": 275,
+   "witness": {
+    "index": 881,
+    "lhs": 2,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      8
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 80,
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "product",
+    "gradient",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "fb55579ed39418d940500d3ad882c8a60206ddea3c6eed6fa1c0f16c32be058b",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 81,
+   "topic": "leaves <=",
+   "parameter": [
+    "sum",
+    "min",
+    "degree",
+    "two"
+   ],
+   "training_ties": 4,
+   "id": "dc42d5f5d7933d04385c867e90fb06e95be687938dc9a761841d0c75aa9b2fe8",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 82,
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 4,
+   "id": "f9ebe3f6b96c519b0cb560f267c86ea81d6a7beee16bed0e6344643485023d18",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 83,
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "abs",
+    "two",
+    "wedges"
+   ],
+   "training_ties": 3,
+   "id": "b0a03f84ad7cd0d50c6088af5655db47e89cbb5ee714d641ad8b7ef82f232e05",
+   "checked": 1073,
+   "positive_ties": 13,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 84,
+   "topic": "leaves <=",
+   "parameter": [
+    "positive",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 4,
+   "id": "2becadc0e9547aaa4d8bbd8aeb0fdd766b763af6415983ae89371e499749534c",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 85,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 13,
+   "id": "53cc4d1e1c5288d8e373e76b88dff844362496f4d419fc9f8d7334a55ca317e7",
+   "checked": 1073,
+   "positive_ties": 57,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 86,
+   "topic": "cuts <=",
+   "parameter": [
+    "sum",
+    "max",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 4,
+   "id": "b9fa866c8c52a090e4423aceb7d5cf72654428a14e853ce7f610423a66381ac8",
+   "checked": 1073,
+   "positive_ties": 12,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 87,
+   "topic": "cuts <=",
+   "parameter": [
+    "positive",
+    "abs",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 3,
+   "id": "e71744245296f76d72b0d348cd68f1cb1599fe49d1fab7fb175b729202a6a654",
+   "checked": 111,
+   "positive_ties": 1,
+   "witness": {
+    "index": 110,
+    "lhs": 3,
+    "rhs": 1,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 88,
+   "topic": "variety_common <=",
+   "parameter": [
+    "distinct",
+    "sum",
+    "degree",
+    "wedges"
+   ],
+   "training_ties": 40,
+   "id": "1e764beed1a697d6d0909382898f6aa7c156367e5e2423cc232e26dcbb7b3708",
+   "checked": 409,
+   "positive_ties": 19,
+   "witness": {
+    "index": 408,
+    "lhs": 4,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 89,
+   "topic": "variety_degree <=",
+   "parameter": [
+    "distinct",
+    "sum",
+    "common",
+    "wedges"
+   ],
+   "training_ties": 127,
+   "id": "ffd749fe1e5063ae1df02f47d1a741a441a7e643220b428f6f26d0ba636c87dd",
+   "checked": 625,
+   "positive_ties": 465,
+   "witness": {
+    "index": 624,
+    "lhs": 4,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 90,
+   "topic": "variety_two <=",
+   "parameter": [
+    "max",
+    "max",
+    "common",
+    "degree"
+   ],
+   "training_ties": 9,
+   "id": "43c6adcd7f394d9e39abc41300d33625a16cb2140484a5385eec45beb8d15c1e",
+   "checked": 878,
+   "positive_ties": 47,
+   "witness": {
+    "index": 877,
+    "lhs": 4,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      8
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 91,
+   "topic": "variety_boundary <=",
+   "parameter": [
+    "max",
+    "max",
+    "degree",
+    "wedges"
+   ],
+   "training_ties": 14,
+   "id": "50ca4e609d23c022b35f3ac0102bf523e710b9ba7d731eaf7510053d833ab4f7",
+   "checked": 32,
+   "positive_ties": 10,
+   "witness": {
+    "index": 31,
+    "lhs": 4,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 92,
+   "topic": "variety_wedges <=",
+   "parameter": [
+    "max",
+    "max",
+    "boundary",
+    "degree"
+   ],
+   "training_ties": 35,
+   "id": "92ac7448b751deccf33e84fd3c62ef1c266a53eba977d50fbe55225718075ec3",
+   "checked": 34,
+   "positive_ties": 12,
+   "witness": {
+    "index": 33,
+    "lhs": 4,
+    "rhs": 3,
+    "edges": [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 93,
+   "topic": "variety_gradient <=",
+   "parameter": [
+    "max",
+    "sum",
+    "degree",
+    "two"
+   ],
+   "training_ties": 5,
+   "id": "e86accc535afc1e2158e5fbcda2a70a8102fd66ceccbf72e513ab74752d8dac6",
+   "checked": 1073,
+   "positive_ties": 14,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 94,
+   "topic": "total_two >=",
+   "parameter": [
+    "max",
+    "abs",
+    "boundary",
+    "gradient"
+   ],
+   "training_ties": 47,
+   "id": "53a7204ab145b0394143a28ebacf24f1ab3bce657b05c7d124b298d270eac9a9",
+   "checked": 1073,
+   "positive_ties": 177,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 95,
+   "topic": "total_two <=",
+   "parameter": [
+    "sum",
+    "max",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 26,
+   "id": "28be11ec52b176d865a32196fca52712d90b224e5fc8e5657b80959788e1883a",
+   "checked": 1073,
+   "positive_ties": 113,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 96,
+   "topic": "total_boundary <=",
+   "parameter": [
+    "sum",
+    "product",
+    "degree",
+    "two"
+   ],
+   "training_ties": 18,
+   "id": "a4b6f037d9bcdb4041a0a7e17b355f4bf70a189958cc51a3465de8fd39c82944",
+   "checked": 1073,
+   "positive_ties": 24,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 97,
+   "topic": "total_gradient >=",
+   "parameter": [
+    "range",
+    "product",
+    "boundary",
+    "common"
+   ],
+   "training_ties": 4,
+   "id": "6d45efb7c6ee2ec5dd41815dc5ca479b1f8b1ffb56eb3710b930cbb86808bdab",
+   "checked": 517,
+   "positive_ties": 5,
+   "witness": {
+    "index": 516,
+    "lhs": 8,
+    "rhs": 10,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 98,
+   "topic": "total_wedges >=",
+   "parameter": [
+    "max",
+    "sum",
+    "boundary",
+    "three"
+   ],
+   "training_ties": 13,
+   "id": "2c7ed1dc4dd8a0815ab1f487ab1bffd1200055d69de553f567ec2a998510c038",
+   "checked": 1073,
+   "positive_ties": 6,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  },
+  {
+   "iteration": 99,
+   "topic": "total_degree >=",
+   "parameter": [
+    "sum",
+    "product",
+    "common",
+    "two"
+   ],
+   "training_ties": 4,
+   "id": "a925c3d59b4d1a883ce43428ee5b32b738260ffe2f845256557fefabe3da7c6d",
+   "checked": 117,
+   "positive_ties": 6,
+   "witness": {
+    "index": 116,
+    "lhs": 18,
+    "rhs": 20,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "status": "COUNTEREXAMPLE_FOUND"
+  },
+  {
+   "iteration": 100,
+   "topic": "total_three <=",
+   "parameter": [
+    "sum",
+    "product",
+    "boundary",
+    "wedges"
+   ],
+   "training_ties": 7,
+   "id": "93ef3f308c0aab18d8d131fb881fd45a9da893007dca2bbcdabb55f972d29089",
+   "checked": 1073,
+   "positive_ties": 29,
+   "witness": null,
+   "status": "EXPERIMENTALLY_SUPPORTED"
+  }
+ ]
+}

@@ -1,0 +1,5400 @@
+{
+ "support": {
+  "query": "\"maximal independent sets\" support vertices leaves",
+  "records": [
+   {
+    "id": "https://openalex.org/W2013101429",
+    "title": "Trees with extremal numbers of maximal independent sets including the set of leaves",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.08.087",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1963707128",
+    "title": "On maximal independent sets of vertices in claw-free graphs",
+    "year": 1980,
+    "doi": "https://doi.org/10.1016/0095-8956(80)90074-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2740769895",
+    "title": "Maximal Independent Sets without Including any Leaves in Trees 1",
+    "year": 2011,
+    "doi": null,
+    "terms": [
+     "independent",
+     "leaves",
+     "maximal",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2788475759",
+    "title": "Fully dynamic maximal independent set with sublinear update time",
+    "year": 2018,
+    "doi": "https://doi.org/10.1145/3188745.3188922",
+    "terms": [
+     "bound",
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2908664940",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3461458",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4235082106",
+    "title": "Fully Dynamic Maximal Independent Set with Sublinear in n Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1137/1.9781611975482.116",
+    "terms": [
+     "edges",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7108231612",
+    "title": "Binary trees with extremal number of maximal independent sets",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114911",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "leaves",
+     "lower",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2958362635",
+    "title": "Greedy maximal independent sets via local limits",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/rsa.21200",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2082133081",
+    "title": "Maximal independent sets in graphs with at most one cycle",
+    "year": 1997,
+    "doi": "https://doi.org/10.1016/s0166-218x(97)00033-4",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7242383513",
+    "title": "Generating all trees with a prescribed number of maximal independent sets",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.24800704",
+    "terms": [
+     "bound",
+     "degree",
+     "dominating",
+     "equality",
+     "graph",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "support",
+     "trees",
+     "twin",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4405465405",
+    "title": "The Minimum Number of Maximal Independent Sets in Twin-Free Graphs",
+    "year": 2024,
+    "doi": "https://doi.org/10.37236/12789",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees",
+     "twin",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2075056990",
+    "title": "On Graphs Having Maximal Independent Sets of Exactly t Distinct Cardinalities",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/s00373-012-1132-8",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2795587979",
+    "title": "Simple dynamic algorithms for Maximal Independent Set and other problems",
+    "year": 2018,
+    "doi": "https://doi.org/10.48550/arxiv.1804.01823",
+    "terms": [
+     "bounds",
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3110101364",
+    "title": "Building a Maximal Independent Set for the Vertex-coloring Problem on Planar Graphs",
+    "year": 2020,
+    "doi": "https://doi.org/10.1016/j.entcs.2020.10.007",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7235013337",
+    "title": "Maximal Independent Sets in Set Systems",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.20167",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3151182529",
+    "title": "Trees with the second largest number of maximal independent sets",
+    "year": 2009,
+    "doi": "https://doi.org/10.1016/j.disc.2009.02.007",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7225339237",
+    "title": "Faster Dynamic Maximal Independent Set against Adaptive Adversaries",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.05932",
+    "terms": [
+     "bound",
+     "bounds",
+     "edges",
+     "graph",
+     "independent",
+     "lower",
+     "maximal",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7202199927",
+    "title": "Truly Work-efficient Parallel Deterministic $(Δ+1)$-coloring and Maximal Independent Set",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2608.08296",
+    "terms": [
+     "edges",
+     "graph",
+     "independent",
+     "maximal",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4407998293",
+    "title": "The minimum number of maximal independent sets in graphs with given order and independence number",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.dam.2025.02.027",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4416267188",
+    "title": "Maximal independent sets in graphs with a given matching number",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114880",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2811238923",
+    "title": "Maximal Independent Sets and Maximal Matchings in Series-Parallel and Related Graph Classes",
+    "year": 2018,
+    "doi": "https://doi.org/10.4230/lipics.aofa.2018.18",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2136041647",
+    "title": "Axiom of Choice, Maximal Independent Sets, Argumentation and Dialogue Games",
+    "year": 2014,
+    "doi": "https://doi.org/10.4230/oasics.iccsw.2014.91",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3118483938",
+    "title": "Simple dynamic algorithms for Maximal Independent Set, Maximum Flow and Maximum Matching",
+    "year": 2021,
+    "doi": "https://doi.org/10.1137/1.9781611976496.10",
+    "terms": [
+     "bound",
+     "bounds",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7110215012",
+    "title": "Energy-Efficient Maximal Independent Sets in Radio Networks",
+    "year": 2025,
+    "doi": "https://doi.org/10.4230/lipics.disc.2025.14",
+    "terms": [
+     "bound",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7252420411",
+    "title": "Transversals of maximal independent sets with a fixed number of parts",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25219954",
+    "terms": [
+     "bounds",
+     "clique",
+     "independent",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4396917320",
+    "title": "Distinct sizes of maximal independent sets on graphs with restricted girth",
+    "year": 2024,
+    "doi": "https://doi.org/10.1051/ro/2024110",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2949363820",
+    "title": "Maximal Independent Sets and Maximal Matchings in Series-Parallel and Related Graph Classes",
+    "year": 2020,
+    "doi": "https://doi.org/10.37236/8683",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1992702935",
+    "title": "A nearly optimal parallel algorithm for constructing maximal independent set in planar graphs",
+    "year": 1988,
+    "doi": "https://doi.org/10.1016/0304-3975(88)90106-5",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2737424497",
+    "title": "Bluetooth scatternet formation protocol for wireless devices based on maximal independent sets",
+    "year": 2008,
+    "doi": "https://doi.org/10.20381/ruor-12331",
+    "terms": [
+     "connected",
+     "degree",
+     "graph",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2022840766",
+    "title": "On graphs with maximal independent sets of few sizes, minimum degree at least 2, and girth at least 7",
+    "year": 2013,
+    "doi": "https://doi.org/10.1016/j.disc.2013.04.019",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4226048850",
+    "title": "Polynomial-time Algorithm for Maximum Weight Independent Set on P 6 -free Graphs",
+    "year": 2022,
+    "doi": "https://doi.org/10.1145/3414473",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "minimal",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2950136068",
+    "title": "Maximal and maximum independent sets in graphs with at most r cycles",
+    "year": 2006,
+    "doi": "https://doi.org/10.1002/jgt.20186",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2804464688",
+    "title": "On Almost Well-Covered Graphs of Girth at Least 6",
+    "year": 2018,
+    "doi": "https://doi.org/10.23638/dmtcs-20-2-17",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7252022944",
+    "title": "The Blackwell Comparison Rank of Forest-Supported Statistical Experiments",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25172759",
+    "terms": [
+     "bound",
+     "components",
+     "connected",
+     "covers",
+     "edges",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "minimal",
+     "number",
+     "sets",
+     "support",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1618811119",
+    "title": "Local Computation Algorithms for Graphs of Non-constant Degrees",
+    "year": 2016,
+    "doi": "https://doi.org/10.1007/s00453-016-0126-y",
+    "terms": []
+   }
+  ],
+  "utc": "2026-12-22T22:40:52.557718+00:00"
+ },
+ "miss": {
+  "query": "\"maximal independent sets\" pendant vertices neighborhood",
+  "records": [
+   {
+    "id": "https://openalex.org/W2053281228",
+    "title": "Maximal independent sets in minimum colorings",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.disc.2010.06.045",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3134763633",
+    "title": "Coverings, Matchings and the number of maximal independent sets of graphs",
+    "year": 2016,
+    "doi": "https://doi.org/10.48550/arxiv.1610.06058",
+    "terms": [
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4396917320",
+    "title": "Distinct sizes of maximal independent sets on graphs with restricted girth",
+    "year": 2024,
+    "doi": "https://doi.org/10.1051/ro/2024110",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7250738059",
+    "title": "The Holroyd–Talbot Conjecture for Graphs with Pendant Paths of Length Two and Three",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25110663",
+    "terms": [
+     "edges",
+     "graph",
+     "independent",
+     "maximal",
+     "pendant",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7250726930",
+    "title": "Largest independent-set stars in caterpillars can be centered away from maximum-degree vertices",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25123501",
+    "terms": [
+     "degree",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4413068108",
+    "title": "Independent Domination Number of Planar Triangulations",
+    "year": 2025,
+    "doi": "https://doi.org/10.1002/jgt.23285",
+    "terms": [
+     "dominating",
+     "independent",
+     "maximal",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4399198303",
+    "title": "Resonance Graphs that are Daisy Cubes: from Hypercubes to Independent Sets via Resonant Sets",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s40840-026-02122-5",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2604989626",
+    "title": "On well-covered pentagonalizations of the plane",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.dam.2017.02.016",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2102546781",
+    "title": "On the roots of independence polynomials of almost all very well-covered graphs",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.dam.2006.06.016",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4361860327",
+    "title": "The competition-independence game with prevention",
+    "year": 2022,
+    "doi": "https://doi.org/10.2298/fil2218197b",
+    "terms": [
+     "bounds",
+     "connected",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "neighborhood",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1674270313",
+    "title": "A Family of Well-Covered Graphs with Unimodal Independence Polynomials",
+    "year": 2003,
+    "doi": "https://doi.org/10.48550/arxiv.math/0307012",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "pendant",
+     "sets",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4390627280",
+    "title": "Independence gap in graphs of girth at least 6",
+    "year": 2020,
+    "doi": "https://doi.org/10.59254/sbpo-2020-122670",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4406651669",
+    "title": "Face-Hitting Dominating Sets in Planar Graphs",
+    "year": 2025,
+    "doi": "https://doi.org/10.1007/978-3-031-75409-8_15",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2995257617",
+    "title": "On the (parameterized) complexity of recognizing well-covered (r,ℓ)-graph",
+    "year": 2018,
+    "doi": "https://doi.org/10.1016/j.tcs.2018.06.024",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2284647561",
+    "title": "Practical Aspects of the Graph Parameter Boolean-width",
+    "year": 2014,
+    "doi": null,
+    "terms": [
+     "bound",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2558138609",
+    "title": "Counting independent sets in tree convex bipartite graphs",
+    "year": 2016,
+    "doi": "https://doi.org/10.1016/j.dam.2016.08.017",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7250205153",
+    "title": "Exterior traces, strict Erdős–Ko–Rado theorems, and stability of nilpotent exterior subspaces",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25029035",
+    "terms": [
+     "clique",
+     "degree",
+     "equality",
+     "graph",
+     "graphs",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "number",
+     "support",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2527172197",
+    "title": "Graphs vertex-partitionable into strong cliques",
+    "year": 2018,
+    "doi": "https://doi.org/10.1016/j.disc.2018.02.013",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2604526143",
+    "title": "On Well-Covered Cartesian Products",
+    "year": 2018,
+    "doi": "https://doi.org/10.1007/s00373-018-1943-3",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4317739094",
+    "title": "On Trees with Given Independence Numbers with Maximum Gourava Indices",
+    "year": 2023,
+    "doi": "https://doi.org/10.3390/sym15020308",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4365456747",
+    "title": "When Should You Wait Before Updating? - Toward a Robustness Refinement",
+    "year": 2023,
+    "doi": "https://doi.org/10.4230/lipics.sand.2023.7",
+    "terms": [
+     "bound",
+     "connected",
+     "edges",
+     "graphs",
+     "independent",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7159642604",
+    "title": "On the minimum number of maximal distance-$k$ independent sets in trees",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2604.27424",
+    "terms": [
+     "bound",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7249376981",
+    "title": "Uniform trace inequalities and the Holroyd–Talbot conjecture for split, simplicial, and pendant graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25019792",
+    "terms": [
+     "bound",
+     "bounds",
+     "clique",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "neighborhood",
+     "number",
+     "pendant",
+     "sets",
+     "support",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3036465497",
+    "title": "The least Laplacian eigenvalue of the unbalanced unicyclic signed graphs with $k$ pendant vertices",
+    "year": 2020,
+    "doi": "https://doi.org/10.13001/ela.2020.5077",
+    "terms": [
+     "connected",
+     "graph",
+     "graphs",
+     "pendant",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3160201418",
+    "title": "Symbolic powers of cover ideals of graphs and Koszul property",
+    "year": 2021,
+    "doi": "https://doi.org/10.1142/s0218196721500405",
+    "terms": [
+     "graph",
+     "pendant",
+     "vertex",
+     "vertices",
+     "whiskers"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2800238886",
+    "title": "Neighborhood preferences for minimal dominating sets enumeration",
+    "year": 2018,
+    "doi": null,
+    "terms": [
+     "dominating",
+     "minimal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7167087069",
+    "title": "Computational and Combinatorial Results on Conflict-Free Choosability",
+    "year": 2026,
+    "doi": "https://doi.org/10.4230/lipics.wg.2026.20",
+    "terms": [
+     "degree",
+     "free",
+     "graph",
+     "graphs",
+     "maximum",
+     "neighborhood",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4407310039",
+    "title": "Cohen-Macaulayness of powers of edge ideals of edge-weighted graphs",
+    "year": 2025,
+    "doi": "https://doi.org/10.48550/arxiv.2502.04872",
+    "terms": [
+     "connected",
+     "edges",
+     "graph",
+     "matching",
+     "pendant",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7242569582",
+    "title": "A Proof and Lean 4 Formalization of Written on the Wall II Conjecture 432b",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.24845193",
+    "terms": [
+     "connected",
+     "graph",
+     "independent",
+     "number",
+     "pendant",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2077326803",
+    "title": "Independent domination in graphs: A survey and recent results",
+    "year": 2013,
+    "doi": "https://doi.org/10.1016/j.disc.2012.11.031",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2540507702",
+    "title": "On the (Parameterized) Complexity of Recognizing Well-Covered $$(r,\\ell )$$ -graphs",
+    "year": 2016,
+    "doi": "https://doi.org/10.1007/978-3-319-48749-6_31",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1982529066",
+    "title": "On a class of graphs between threshold and total domishold graphs",
+    "year": 2014,
+    "doi": "https://doi.org/10.1016/j.dam.2014.02.013",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2255753884",
+    "title": "The independent resolving number of a graph",
+    "year": 2003,
+    "doi": "https://doi.org/10.21136/mb.2003.134003",
+    "terms": [
+     "connected",
+     "graph",
+     "graphs",
+     "independent",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2963944565",
+    "title": "Neighborhood Inclusions for Minimal Dominating Sets Enumeration: Linear and Polynomial Delay Algorithms in P_7 - Free and P_8 - Free Chordal Graphs",
+    "year": 2018,
+    "doi": "https://doi.org/10.4230/lipics.isaac.2019.63",
+    "terms": [
+     "dominating",
+     "free",
+     "graphs",
+     "minimal",
+     "neighborhood",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2521882261",
+    "title": "Graphs with maximal induced matchings of the same size",
+    "year": 2016,
+    "doi": "https://doi.org/10.1016/j.dam.2016.08.015",
+    "terms": []
+   }
+  ],
+  "utc": "2026-12-22T22:40:55.577447+00:00"
+ },
+ "cover": {
+  "query": "\"maximal independent sets\" minimal vertex covers whiskers",
+  "records": [
+   {
+    "id": "https://openalex.org/W3011863282",
+    "title": "Symbolic powers of vertex cover ideals",
+    "year": 2020,
+    "doi": "https://doi.org/10.1142/s0218196720500368",
+    "terms": [
+     "graph",
+     "graphs",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3160201418",
+    "title": "Symbolic powers of cover ideals of graphs and Koszul property",
+    "year": 2021,
+    "doi": "https://doi.org/10.1142/s0218196721500405",
+    "terms": [
+     "graph",
+     "pendant",
+     "vertex",
+     "vertices",
+     "whiskers"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2890117438",
+    "title": "Shedding vertices of vertex decomposable well-covered graphs",
+    "year": 2018,
+    "doi": "https://doi.org/10.1016/j.disc.2018.07.029",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4399301245",
+    "title": "Very Well-Covered Graphs via the Rees Algebra",
+    "year": 2024,
+    "doi": "https://doi.org/10.1007/s00009-024-02678-1",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4381611283",
+    "title": "Vertex decomposability, shellability and Cohen–Macaulayness of graphs upon graph operations",
+    "year": 2023,
+    "doi": "https://doi.org/10.1007/s13348-023-00408-6",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7234324484",
+    "title": "Cohen Macaulayness and Buchsbaumness of Cartesian Products of Paths and Cycles",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.18495",
+    "terms": [
+     "cycles",
+     "graphs",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2016532306",
+    "title": "Cohen–Macaulay Graphs and Face Vectors of Flag Complexes",
+    "year": 2012,
+    "doi": "https://doi.org/10.1137/100818170",
+    "terms": [
+     "graph",
+     "graphs",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7128688911",
+    "title": "Realizable (reg,deg h)-pairs for cover ideals via independence polynomials",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.jpaa.2026.108421",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3101986180",
+    "title": "Boolean graphs are Cohen–Macaulay",
+    "year": 2018,
+    "doi": "https://doi.org/10.1080/00927872.2018.1448839",
+    "terms": [
+     "graph",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4416935846",
+    "title": "Algebraic study on rooted products of graphs and multi-clique corona graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.jpaa.2026.108312",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3005702118",
+    "title": "Efficiently Enumerating Hitting Sets of Hypergraphs Arising in Data Profiling",
+    "year": 2019,
+    "doi": "https://doi.org/10.1137/1.9781611975499.11",
+    "terms": [
+     "bounds",
+     "lower",
+     "minimal",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3210423718",
+    "title": "Extending simplicial complexes: Topological and combinatorial properties",
+    "year": 2024,
+    "doi": "https://doi.org/10.1016/j.disc.2024.114335",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1995950617",
+    "title": "Embedded associated primes of powers of square-free monomial ideals",
+    "year": 2009,
+    "doi": "https://doi.org/10.1016/j.jpaa.2009.05.002",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7204791630",
+    "title": "Diagonal F-threshold of binomial edge ideals",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2608.28083",
+    "terms": [
+     "components",
+     "connected",
+     "cycles",
+     "edges",
+     "graph",
+     "minimal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7133322531",
+    "title": "Induced matching, ordered matching and Castelnuovo-Mumford regularity of bipartite graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.5802/alco.461",
+    "terms": [
+     "graph",
+     "graphs",
+     "matching",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7238763842",
+    "title": "Quadratic unconstrained binary optimization benchmark problems from mixed Hamming packings",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.27637",
+    "terms": [
+     "connected"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2922655639",
+    "title": "Regularity and Koszul property of symbolic powers of monomial ideals",
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/s00209-020-02657-8",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4414124683",
+    "title": "DEPTH AND SINGULAR VARIETIES OF EXTERIOR EDGE IDEALS",
+    "year": 2025,
+    "doi": "https://doi.org/10.1216/rmj.2025.55.1091",
+    "terms": [
+     "bound",
+     "cycles",
+     "graph",
+     "graphs"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3040307711",
+    "title": "Systems of parameters and the Cohen–Macaulay property",
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/s10801-021-01046-6",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7134037417",
+    "title": "Lattice points arising from regularity and $\\mathrm{v}$-number of Graphs: Whisker and Cameron-Walker",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2603.04876",
+    "terms": [
+     "bounds",
+     "connected",
+     "graph",
+     "graphs",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2932615844",
+    "title": "Cohen Macaulay Hybrid Graphs",
+    "year": 2019,
+    "doi": "https://doi.org/10.48550/arxiv.1904.03824",
+    "terms": [
+     "graph",
+     "graphs"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2806470187",
+    "title": "IMPROVED BOUNDS FOR THE REGULARITY OF POWERS OF EDGE IDEALS OF GRAPHS",
+    "year": 2023,
+    "doi": "https://doi.org/10.1216/jca.2023.15.85",
+    "terms": [
+     "graph",
+     "graphs",
+     "matching",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7130352429",
+    "title": "Drone Delivery Packing Problem on a Neutral‐Atom Quantum Computer",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/qute.70468",
+    "terms": [
+     "graph",
+     "independent",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7203451234",
+    "title": "Shots-to-approximate-solution scaling in neutral-atom quantum optimization",
+    "year": 2026,
+    "doi": "https://doi.org/10.1103/p5jl-s6tc",
+    "terms": [
+     "independent",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7250630617",
+    "title": "Hardware Acceleration of Machine Learning and Combinatorial Optimization Problems",
+    "year": 2026,
+    "doi": null,
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7252389381",
+    "title": "DiFoG: A Framework for Diffusion and Flow Matching for Combinatorial Optimization on Graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.34726/hss.2026.146520",
+    "terms": [
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximum",
+     "neighborhood",
+     "number",
+     "sets"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:40:57.029206+00:00"
+ },
+ "edges": {
+  "query": "\"maximal independent sets\" edges lower bounds",
+  "records": [
+   {
+    "id": "https://openalex.org/W2908664940",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3461458",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2953390354",
+    "title": "An Improved Distributed Algorithm for Maximal Independent Set",
+    "year": 2015,
+    "doi": "https://doi.org/10.1137/1.9781611974331.ch20",
+    "terms": [
+     "bound",
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2071114738",
+    "title": "A simple parallel algorithm for the maximal independent set problem",
+    "year": 1985,
+    "doi": "https://doi.org/10.1145/22145.22146",
+    "terms": [
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2026143151",
+    "title": "A fast parallel algorithm for the maximal independent set problem",
+    "year": 1985,
+    "doi": "https://doi.org/10.1145/4221.4226",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2568091325",
+    "title": "Beeping a maximal independent set",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/s00446-012-0175-7",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2151690061",
+    "title": "Greedy sequential maximal independent set and matching are parallel on average",
+    "year": 2012,
+    "doi": "https://doi.org/10.1145/2312005.2312058",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2124240997",
+    "title": "Small Maximal Independent Sets and Faster Exact Graph Coloring",
+    "year": 2003,
+    "doi": "https://doi.org/10.7155/jgaa.00064",
+    "terms": [
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227252",
+    "title": "Rounds vs Communication Tradeoffs for Maximal Independent Sets",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00115",
+    "terms": [
+     "bound",
+     "bounds",
+     "clique",
+     "edges",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3046669889",
+    "title": "Lower Bounds for Distributed Sketching of Maximal Matchings and Maximal Independent Sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1145/3382734.3405732",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "neighborhood",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2888049653",
+    "title": "Stability for Maximal Independent Sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.37236/8530",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2788475759",
+    "title": "Fully dynamic maximal independent set with sublinear update time",
+    "year": 2018,
+    "doi": "https://doi.org/10.1145/3188745.3188922",
+    "terms": [
+     "bound",
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1489660296",
+    "title": "Fast Deterministic Distributed Maximal Independent Set Computation on Growth-Bounded Graphs",
+    "year": 2005,
+    "doi": "https://doi.org/10.1007/11561927_21",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2588893232",
+    "title": "Derandomized Concentration Bounds for Polynomials, and Hypergraph Maximal Independent Set",
+    "year": 2018,
+    "doi": "https://doi.org/10.1145/3326171",
+    "terms": [
+     "bounds",
+     "degree",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4393142241",
+    "title": "Rounds vs. Communication Tradeoffs for Maximal Independent Sets",
+    "year": 2024,
+    "doi": "https://doi.org/10.1137/22m1536972",
+    "terms": [
+     "bound",
+     "bounds",
+     "clique",
+     "edges",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227551",
+    "title": "Local Computation of Maximal Independent Set",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00049",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1992380959",
+    "title": "Statistical mechanics of maximal independent sets",
+    "year": 2009,
+    "doi": "https://doi.org/10.1103/physreve.80.061136",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1980501142",
+    "title": "An optimal maximal independent set algorithm for bounded-independence graphs",
+    "year": 2010,
+    "doi": "https://doi.org/10.1007/s00446-010-0097-1",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4399521882",
+    "title": "O(log log n) Passes Is Optimal for Semi-streaming Maximal Independent Set",
+    "year": 2024,
+    "doi": "https://doi.org/10.1145/3618260.3649763",
+    "terms": [
+     "bounds",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1957963525",
+    "title": "Local Computation: Lower and Upper Bounds",
+    "year": 2016,
+    "doi": "https://doi.org/10.1145/2742012",
+    "terms": [
+     "bound",
+     "bounds",
+     "connected",
+     "dominating",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "neighborhood",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2795587979",
+    "title": "Simple dynamic algorithms for Maximal Independent Set and other problems",
+    "year": 2018,
+    "doi": "https://doi.org/10.48550/arxiv.1804.01823",
+    "terms": [
+     "bounds",
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3118483938",
+    "title": "Simple dynamic algorithms for Maximal Independent Set, Maximum Flow and Maximum Matching",
+    "year": 2021,
+    "doi": "https://doi.org/10.1137/1.9781611976496.10",
+    "terms": [
+     "bound",
+     "bounds",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2000803309",
+    "title": "Maximal independent sets in the covering graph of the cube",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.dam.2010.09.003",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2973064604",
+    "title": "The Number of Maximal Independent Sets in the Hamming Cube",
+    "year": 2022,
+    "doi": "https://doi.org/10.1007/s00493-021-4729-9",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7225339237",
+    "title": "Faster Dynamic Maximal Independent Set against Adaptive Adversaries",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.05932",
+    "terms": [
+     "bound",
+     "bounds",
+     "edges",
+     "graph",
+     "independent",
+     "lower",
+     "maximal",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4316652274",
+    "title": "Distributed Maximal Matching and Maximal Independent Set on Hypergraphs",
+    "year": 2023,
+    "doi": "https://doi.org/10.1137/1.9781611977554.ch100",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4391095687",
+    "title": "Maximal Independent Set via Mobile Agents",
+    "year": 2024,
+    "doi": "https://doi.org/10.1145/3631461.3631543",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2895291977",
+    "title": "Distributed reconfiguration of maximal independent sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1016/j.jcss.2020.03.003",
+    "terms": [
+     "degree",
+     "dominating",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2053281228",
+    "title": "Maximal independent sets in minimum colorings",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.disc.2010.06.045",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7153331539",
+    "title": "Parallel Batch-Dynamic Maximal Independent Set",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2604.07515",
+    "terms": [
+     "bound",
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7252420411",
+    "title": "Transversals of maximal independent sets with a fixed number of parts",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25219954",
+    "terms": [
+     "bounds",
+     "clique",
+     "independent",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2958362635",
+    "title": "Greedy maximal independent sets via local limits",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/rsa.21200",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4387346441",
+    "title": "On the Maximal Independent Sets of k -mers with the Edit Distance",
+    "year": 2023,
+    "doi": "https://doi.org/10.1145/3584371.3612982",
+    "terms": [
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4415153038",
+    "title": "\\({\\mathcal{O}}\\)\\({(\\log\\,\\log\\,{{n}})}\\) Passes Are Optimal for Semistreaming Maximal Independent Set",
+    "year": 2025,
+    "doi": "https://doi.org/10.1137/24m1689910",
+    "terms": [
+     "bounds",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7235013337",
+    "title": "Maximal Independent Sets in Set Systems",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.20167",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2485865435",
+    "title": "On Computing Maximal Independent Sets of Hypergraphs in Parallel",
+    "year": 2016,
+    "doi": "https://doi.org/10.1145/2938436",
+    "terms": [
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:40:58.418609+00:00"
+ },
+ "clique": {
+  "query": "\"maximal independent sets\" clique number",
+  "records": [
+   {
+    "id": "https://openalex.org/W2953390354",
+    "title": "An Improved Distributed Algorithm for Maximal Independent Set",
+    "year": 2015,
+    "doi": "https://doi.org/10.1137/1.9781611974331.ch20",
+    "terms": [
+     "bound",
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2568091325",
+    "title": "Beeping a maximal independent set",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/s00446-012-0175-7",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3195989086",
+    "title": "Maximal independent sets in clique-free graphs",
+    "year": 2022,
+    "doi": "https://doi.org/10.1016/j.ejc.2022.103575",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2069114326",
+    "title": "Maximal independent sets in caterpillar graphs",
+    "year": 2011,
+    "doi": "https://doi.org/10.1016/j.dam.2011.10.024",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2116396312",
+    "title": "Disjoint cliques and disjoint maximal independent sets of vertices in graphs",
+    "year": 1982,
+    "doi": "https://doi.org/10.1016/0012-365x(82)90053-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1632119805",
+    "title": "On the number of maximal independent sets in a graph",
+    "year": 2011,
+    "doi": "https://doi.org/10.46298/dmtcs.543",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2124240997",
+    "title": "Small Maximal Independent Sets and Faster Exact Graph Coloring",
+    "year": 2003,
+    "doi": "https://doi.org/10.7155/jgaa.00064",
+    "terms": [
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2151690061",
+    "title": "Greedy sequential maximal independent set and matching are parallel on average",
+    "year": 2012,
+    "doi": "https://doi.org/10.1145/2312005.2312058",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W297160816",
+    "title": "On the Number of Maximal Independent Sets in a Graph",
+    "year": 2002,
+    "doi": "https://doi.org/10.7146/brics.v9i15.21733",
+    "terms": [
+     "bound",
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4405155290",
+    "title": "1-well-covered graphs containing a clique of size n∕3",
+    "year": 2024,
+    "doi": "https://doi.org/10.5614/ejgta.2024.12.2.8",
+    "terms": [
+     "clique",
+     "connected",
+     "graph",
+     "graphs",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1489660296",
+    "title": "Fast Deterministic Distributed Maximal Independent Set Computation on Growth-Bounded Graphs",
+    "year": 2005,
+    "doi": "https://doi.org/10.1007/11561927_21",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1980965858",
+    "title": "On graphs with the third largest number of maximal independent sets",
+    "year": 2008,
+    "doi": "https://doi.org/10.1016/j.ipl.2008.10.013",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7252420411",
+    "title": "Transversals of maximal independent sets with a fixed number of parts",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25219954",
+    "terms": [
+     "bounds",
+     "clique",
+     "independent",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2002646974",
+    "title": "The maximum number of maximal independent sets in unicyclic connected graphs",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.07.079",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1980501142",
+    "title": "An optimal maximal independent set algorithm for bounded-independence graphs",
+    "year": 2010,
+    "doi": "https://doi.org/10.1007/s00446-010-0097-1",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2750840549",
+    "title": "Maximal independent sets on a grid graph",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.disc.2017.08.015",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2888049653",
+    "title": "Stability for Maximal Independent Sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.37236/8530",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2082133081",
+    "title": "Maximal independent sets in graphs with at most one cycle",
+    "year": 1997,
+    "doi": "https://doi.org/10.1016/s0166-218x(97)00033-4",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W63345549",
+    "title": "Efficient Counting of Maximal Independent Sets in Sparse Graphs",
+    "year": 2013,
+    "doi": "https://doi.org/10.1007/978-3-642-38527-8_11",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4235082106",
+    "title": "Fully Dynamic Maximal Independent Set with Sublinear in n Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1137/1.9781611975482.116",
+    "terms": [
+     "edges",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227252",
+    "title": "Rounds vs Communication Tradeoffs for Maximal Independent Sets",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00115",
+    "terms": [
+     "bound",
+     "bounds",
+     "clique",
+     "edges",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3151182529",
+    "title": "Trees with the second largest number of maximal independent sets",
+    "year": 2009,
+    "doi": "https://doi.org/10.1016/j.disc.2009.02.007",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2951938968",
+    "title": "Maximal independent sets in graphs with at most r cycles",
+    "year": 2006,
+    "doi": "https://doi.org/10.1002/jgt.20185",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2895291977",
+    "title": "Distributed reconfiguration of maximal independent sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1016/j.jcss.2020.03.003",
+    "terms": [
+     "degree",
+     "dominating",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2752348400",
+    "title": "Listing Maximal Independent Sets with Minimal Space and Bounded Delay",
+    "year": 2017,
+    "doi": "https://doi.org/10.1007/978-3-319-67428-5_13",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2040379672",
+    "title": "On a Ramsey-Turán type problem",
+    "year": 1976,
+    "doi": "https://doi.org/10.1016/0095-8956(76)90057-5",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3112367873",
+    "title": "All maximal independent sets and dynamic dominance for sparse graphs",
+    "year": 2009,
+    "doi": "https://doi.org/10.1145/1597036.1597042",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4416267188",
+    "title": "Maximal independent sets in graphs with a given matching number",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114880",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2963597942",
+    "title": "Maximal Independent Sets and Separating Covers",
+    "year": 2011,
+    "doi": "https://doi.org/10.4169/amer.math.monthly.118.05.418",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1562423976",
+    "title": "Inverse problems for the number of maximal independent sets",
+    "year": 2011,
+    "doi": "https://doi.org/10.48550/arxiv.1111.4442",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "minimal",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2000803309",
+    "title": "Maximal independent sets in the covering graph of the cube",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.dam.2010.09.003",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3134763633",
+    "title": "Coverings, Matchings and the number of maximal independent sets of graphs",
+    "year": 2016,
+    "doi": "https://doi.org/10.48550/arxiv.1610.06058",
+    "terms": [
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4366828367",
+    "title": "On the number of maximal independent sets: From Moon–Moser to Hujter–Tuza",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/jgt.22971",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3113160913",
+    "title": "Maximizing the number of maximal independent sets of a fixed size",
+    "year": 2020,
+    "doi": "https://doi.org/10.48550/arxiv.2012.06066",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7250715910",
+    "title": "Verification code for \"The independence number and maximal independent sets of triangular grid graphs\"",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25139576",
+    "terms": [
+     "clique",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:40:59.522194+00:00"
+ },
+ "components": {
+  "query": "\"maximal independent sets\" connected components",
+  "records": [
+   {
+    "id": "https://openalex.org/W2953390354",
+    "title": "An Improved Distributed Algorithm for Maximal Independent Set",
+    "year": 2015,
+    "doi": "https://doi.org/10.1137/1.9781611974331.ch20",
+    "terms": [
+     "bound",
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1963707128",
+    "title": "On maximal independent sets of vertices in claw-free graphs",
+    "year": 1980,
+    "doi": "https://doi.org/10.1016/0095-8956(80)90074-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2002646974",
+    "title": "The maximum number of maximal independent sets in unicyclic connected graphs",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.07.079",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2003987495",
+    "title": "Fixed points and maximal independent sets in AND–OR networks",
+    "year": 2003,
+    "doi": "https://doi.org/10.1016/s0166-218x(03)00461-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2908664940",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3461458",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227551",
+    "title": "Local Computation of Maximal Independent Set",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00049",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2951938968",
+    "title": "Maximal independent sets in graphs with at most r cycles",
+    "year": 2006,
+    "doi": "https://doi.org/10.1002/jgt.20185",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2750840549",
+    "title": "Maximal independent sets on a grid graph",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.disc.2017.08.015",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W297160816",
+    "title": "On the Number of Maximal Independent Sets in a Graph",
+    "year": 2002,
+    "doi": "https://doi.org/10.7146/brics.v9i15.21733",
+    "terms": [
+     "bound",
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2973064604",
+    "title": "The Number of Maximal Independent Sets in the Hamming Cube",
+    "year": 2022,
+    "doi": "https://doi.org/10.1007/s00493-021-4729-9",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4316652274",
+    "title": "Distributed Maximal Matching and Maximal Independent Set on Hypergraphs",
+    "year": 2023,
+    "doi": "https://doi.org/10.1137/1.9781611977554.ch100",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W63345549",
+    "title": "Efficient Counting of Maximal Independent Sets in Sparse Graphs",
+    "year": 2013,
+    "doi": "https://doi.org/10.1007/978-3-642-38527-8_11",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2895291977",
+    "title": "Distributed reconfiguration of maximal independent sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1016/j.jcss.2020.03.003",
+    "terms": [
+     "degree",
+     "dominating",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4416267188",
+    "title": "Maximal independent sets in graphs with a given matching number",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114880",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2963597942",
+    "title": "Maximal Independent Sets and Separating Covers",
+    "year": 2011,
+    "doi": "https://doi.org/10.4169/amer.math.monthly.118.05.418",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2958362635",
+    "title": "Greedy maximal independent sets via local limits",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/rsa.21200",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1552788442",
+    "title": "Maximal independent sets in bipartite graphs with at least one cycle",
+    "year": 2013,
+    "doi": "https://doi.org/10.46298/dmtcs.607",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2013101429",
+    "title": "Trees with extremal numbers of maximal independent sets including the set of leaves",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.08.087",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7235013337",
+    "title": "Maximal Independent Sets in Set Systems",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.20167",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7233545718",
+    "title": "Extremal number of maximal independent sets in graphs with a given minimum degree",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.dam.2026.11.026",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3151182529",
+    "title": "Trees with the second largest number of maximal independent sets",
+    "year": 2009,
+    "doi": "https://doi.org/10.1016/j.disc.2009.02.007",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7252432802",
+    "title": "Uniform sampling of maximal independent sets by exponential clocks on connected six-vertex graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25223548",
+    "terms": [
+     "bound",
+     "connected",
+     "covers",
+     "edges",
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "twin",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2398517511",
+    "title": "Fixed points in conjunctive networks and maximal independent sets in graph contractions",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.jcss.2017.03.016",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3141558296",
+    "title": "A Self-stabilizing 1-maximal Independent Set Algorithm",
+    "year": 2021,
+    "doi": "https://doi.org/10.2197/ipsjjip.29.247",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3195989086",
+    "title": "Maximal independent sets in clique-free graphs",
+    "year": 2022,
+    "doi": "https://doi.org/10.1016/j.ejc.2022.103575",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2132805701",
+    "title": "Finite graphs in which the point neighbourhoods are the maximal independent sets",
+    "year": 1994,
+    "doi": null,
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1680351252",
+    "title": "Maximal independent sets in a generalisation of caterpillar graph",
+    "year": 2015,
+    "doi": "https://doi.org/10.1007/s10878-015-9960-0",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3211621365",
+    "title": "Self-stabilization and Byzantine Tolerance for Maximal Independent Set",
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/978-3-030-91081-5_33",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3085832973",
+    "title": "Maximal independent sets, variants of chain/antichain principle and cofinal subsets without AC",
+    "year": 2024,
+    "doi": "https://doi.org/10.14712/1213-7243.2023.028",
+    "terms": [
+     "clique",
+     "connected",
+     "graph",
+     "independent",
+     "maximal",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4366828367",
+    "title": "On the number of maximal independent sets: From Moon–Moser to Hujter–Tuza",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/jgt.22971",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3134763633",
+    "title": "Coverings, Matchings and the number of maximal independent sets of graphs",
+    "year": 2016,
+    "doi": "https://doi.org/10.48550/arxiv.1610.06058",
+    "terms": [
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7118500956",
+    "title": "Sublinear Metric Steiner Forest via Maximal Independent Set",
+    "year": 2026,
+    "doi": "https://doi.org/10.1137/1.9781611978971.211",
+    "terms": [
+     "degree",
+     "edges",
+     "graphs",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2508885656",
+    "title": "An Alternative Proof of the Largest Number of Maximal Independent Sets in Connected Graphs Having at Most Two Cycles",
+    "year": 2016,
+    "doi": "https://doi.org/10.4236/ojdm.2016.64019",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4416261437",
+    "title": "Statistics of maximal independent sets in grid-like graphs",
+    "year": 2025,
+    "doi": "https://doi.org/10.48550/arxiv.2506.22317",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7108231612",
+    "title": "Binary trees with extremal number of maximal independent sets",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114911",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "leaves",
+     "lower",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:41:02.033095+00:00"
+ },
+ "matching": {
+  "query": "\"maximal independent sets\" matching number",
+  "records": [
+   {
+    "id": "https://openalex.org/W4388321097",
+    "title": "Maximal independent sets",
+    "year": 1998,
+    "doi": "https://doi.org/10.1093/oso/9780198501626.003.0008",
+    "terms": [
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2151690061",
+    "title": "Greedy sequential maximal independent set and matching are parallel on average",
+    "year": 2012,
+    "doi": "https://doi.org/10.1145/2312005.2312058",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2954841372",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/focs.2019.00037",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2908664940",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3461458",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1963707128",
+    "title": "On maximal independent sets of vertices in claw-free graphs",
+    "year": 1980,
+    "doi": "https://doi.org/10.1016/0095-8956(80)90074-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2026143151",
+    "title": "A fast parallel algorithm for the maximal independent set problem",
+    "year": 1985,
+    "doi": "https://doi.org/10.1145/4221.4226",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2071114738",
+    "title": "A simple parallel algorithm for the maximal independent set problem",
+    "year": 1985,
+    "doi": "https://doi.org/10.1145/22145.22146",
+    "terms": [
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2953390354",
+    "title": "An Improved Distributed Algorithm for Maximal Independent Set",
+    "year": 2015,
+    "doi": "https://doi.org/10.1137/1.9781611974331.ch20",
+    "terms": [
+     "bound",
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4316652274",
+    "title": "Distributed Maximal Matching and Maximal Independent Set on Hypergraphs",
+    "year": 2023,
+    "doi": "https://doi.org/10.1137/1.9781611977554.ch100",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2138720431",
+    "title": "Self-stabilizing protocols for maximal matching and maximal independent sets for ad hoc networks",
+    "year": 2004,
+    "doi": "https://doi.org/10.1109/ipdps.2003.1213302",
+    "terms": [
+     "independent",
+     "matching",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2094302618",
+    "title": "Twelve Countings with Rooted Plane Trees",
+    "year": 1997,
+    "doi": "https://doi.org/10.1006/eujc.1995.0095",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2973064604",
+    "title": "The Number of Maximal Independent Sets in the Hamming Cube",
+    "year": 2022,
+    "doi": "https://doi.org/10.1007/s00493-021-4729-9",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4416267188",
+    "title": "Maximal independent sets in graphs with a given matching number",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114880",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2971957671",
+    "title": "Fully Dynamic Maximal Independent Set with Polylogarithmic Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/focs.2019.00032",
+    "terms": [
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3134763633",
+    "title": "Coverings, Matchings and the number of maximal independent sets of graphs",
+    "year": 2016,
+    "doi": "https://doi.org/10.48550/arxiv.1610.06058",
+    "terms": [
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2788475759",
+    "title": "Fully dynamic maximal independent set with sublinear update time",
+    "year": 2018,
+    "doi": "https://doi.org/10.1145/3188745.3188922",
+    "terms": [
+     "bound",
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2888049653",
+    "title": "Stability for Maximal Independent Sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.37236/8530",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1980501142",
+    "title": "An optimal maximal independent set algorithm for bounded-independence graphs",
+    "year": 2010,
+    "doi": "https://doi.org/10.1007/s00446-010-0097-1",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1489660296",
+    "title": "Fast Deterministic Distributed Maximal Independent Set Computation on Growth-Bounded Graphs",
+    "year": 2005,
+    "doi": "https://doi.org/10.1007/11561927_21",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7119644729",
+    "title": "Maximizing the number of maximal independent sets in graphs with a given matching number",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.dam.2025.12.057",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1966756977",
+    "title": "An upper bound for the number of maximal independent sets in a graph",
+    "year": 2007,
+    "doi": "https://doi.org/10.1515/dma.2007.030",
+    "terms": [
+     "bound",
+     "dominating",
+     "edges",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2884459710",
+    "title": "Round Compression for Parallel Graph Algorithms in Strongly Sublinear Space",
+    "year": 2018,
+    "doi": "https://doi.org/10.48550/arxiv.1807.08745",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227551",
+    "title": "Local Computation of Maximal Independent Set",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00049",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3046669889",
+    "title": "Lower Bounds for Distributed Sketching of Maximal Matchings and Maximal Independent Sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1145/3382734.3405732",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "neighborhood",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4235082106",
+    "title": "Fully Dynamic Maximal Independent Set with Sublinear in n Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1137/1.9781611975482.116",
+    "terms": [
+     "edges",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3118483938",
+    "title": "Simple dynamic algorithms for Maximal Independent Set, Maximum Flow and Maximum Matching",
+    "year": 2021,
+    "doi": "https://doi.org/10.1137/1.9781611976496.10",
+    "terms": [
+     "bound",
+     "bounds",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2888394449",
+    "title": "Detecting strong cliques",
+    "year": 2019,
+    "doi": "https://doi.org/10.1016/j.disc.2019.06.010",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4366828367",
+    "title": "On the number of maximal independent sets: From Moon–Moser to Hujter–Tuza",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/jgt.22971",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2975721026",
+    "title": "When Algorithms for Maximal Independent Set and Maximal Matching Run in Sublinear Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.4230/lipics.icalp.2019.17",
+    "terms": [
+     "bound",
+     "clique",
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "neighborhood",
+     "number",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227252",
+    "title": "Rounds vs Communication Tradeoffs for Maximal Independent Sets",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00115",
+    "terms": [
+     "bound",
+     "bounds",
+     "clique",
+     "edges",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2949363820",
+    "title": "Maximal Independent Sets and Maximal Matchings in Series-Parallel and Related Graph Classes",
+    "year": 2020,
+    "doi": "https://doi.org/10.37236/8683",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2895291977",
+    "title": "Distributed reconfiguration of maximal independent sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1016/j.jcss.2020.03.003",
+    "terms": [
+     "degree",
+     "dominating",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2971440960",
+    "title": "Fully Dynamic Maximal Independent Set in Expected Poly-Log Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/focs.2019.00031",
+    "terms": [
+     "edges",
+     "graph",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3112367873",
+    "title": "All maximal independent sets and dynamic dominance for sparse graphs",
+    "year": 2009,
+    "doi": "https://doi.org/10.1145/1597036.1597042",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2811238923",
+    "title": "Maximal Independent Sets and Maximal Matchings in Series-Parallel and Related Graph Classes",
+    "year": 2018,
+    "doi": "https://doi.org/10.4230/lipics.aofa.2018.18",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:41:04.927829+00:00"
+ },
+ "degree": {
+  "query": "\"maximal independent sets\" maximum degree",
+  "records": [
+   {
+    "id": "https://openalex.org/W2953390354",
+    "title": "An Improved Distributed Algorithm for Maximal Independent Set",
+    "year": 2015,
+    "doi": "https://doi.org/10.1137/1.9781611974331.ch20",
+    "terms": [
+     "bound",
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1964089073",
+    "title": "A fast and simple randomized parallel algorithm for the maximal independent set problem",
+    "year": 1986,
+    "doi": "https://doi.org/10.1016/0196-6774(86)90019-2",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1963707128",
+    "title": "On maximal independent sets of vertices in claw-free graphs",
+    "year": 1980,
+    "doi": "https://doi.org/10.1016/0095-8956(80)90074-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2071114738",
+    "title": "A simple parallel algorithm for the maximal independent set problem",
+    "year": 1985,
+    "doi": "https://doi.org/10.1145/22145.22146",
+    "terms": [
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2026143151",
+    "title": "A fast parallel algorithm for the maximal independent set problem",
+    "year": 1985,
+    "doi": "https://doi.org/10.1145/4221.4226",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2568091325",
+    "title": "Beeping a maximal independent set",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/s00446-012-0175-7",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7217324170",
+    "title": "Maximal independent sets in trees with large maximum degree",
+    "year": 2009,
+    "doi": null,
+    "terms": [
+     "degree",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2954841372",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/focs.2019.00037",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1997707549",
+    "title": "A log-star distributed maximal independent set algorithm for growth-bounded graphs",
+    "year": 2008,
+    "doi": "https://doi.org/10.1145/1400751.1400758",
+    "terms": [
+     "bound",
+     "connected",
+     "degree",
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2908664940",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3461458",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7249250526",
+    "title": "Counting the maximal independent sets in trees with two degrees of maximum degree",
+    "year": 2010,
+    "doi": null,
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2788475759",
+    "title": "Fully dynamic maximal independent set with sublinear update time",
+    "year": 2018,
+    "doi": "https://doi.org/10.1145/3188745.3188922",
+    "terms": [
+     "bound",
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2971957671",
+    "title": "Fully Dynamic Maximal Independent Set with Polylogarithmic Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/focs.2019.00032",
+    "terms": [
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227551",
+    "title": "Local Computation of Maximal Independent Set",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00049",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2151690061",
+    "title": "Greedy sequential maximal independent set and matching are parallel on average",
+    "year": 2012,
+    "doi": "https://doi.org/10.1145/2312005.2312058",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1980501142",
+    "title": "An optimal maximal independent set algorithm for bounded-independence graphs",
+    "year": 2010,
+    "doi": "https://doi.org/10.1007/s00446-010-0097-1",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4255054927",
+    "title": "Distributed Maximal Independent Set using Small Messages",
+    "year": 2019,
+    "doi": "https://doi.org/10.1137/1.9781611975482.50",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2378948046",
+    "title": "Counting the maximal independent sets in trees with two maximum degree vertices",
+    "year": 2010,
+    "doi": null,
+    "terms": [
+     "degree",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1489660296",
+    "title": "Fast Deterministic Distributed Maximal Independent Set Computation on Growth-Bounded Graphs",
+    "year": 2005,
+    "doi": "https://doi.org/10.1007/11561927_21",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3118483938",
+    "title": "Simple dynamic algorithms for Maximal Independent Set, Maximum Flow and Maximum Matching",
+    "year": 2021,
+    "doi": "https://doi.org/10.1137/1.9781611976496.10",
+    "terms": [
+     "bound",
+     "bounds",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1632119805",
+    "title": "On the number of maximal independent sets in a graph",
+    "year": 2011,
+    "doi": "https://doi.org/10.46298/dmtcs.543",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1992380959",
+    "title": "Statistical mechanics of maximal independent sets",
+    "year": 2009,
+    "doi": "https://doi.org/10.1103/physreve.80.061136",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7241978696",
+    "title": "Maximal independent sets in graphs with bounded minimum degree",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.41396",
+    "terms": [
+     "bound",
+     "degree",
+     "equality",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1998747828",
+    "title": "Constraints on the number of maximal independent sets in graphs",
+    "year": 1994,
+    "doi": "https://doi.org/10.1002/jgt.3190180211",
+    "terms": [
+     "connected",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2888049653",
+    "title": "Stability for Maximal Independent Sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.37236/8530",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4316652274",
+    "title": "Distributed Maximal Matching and Maximal Independent Set on Hypergraphs",
+    "year": 2023,
+    "doi": "https://doi.org/10.1137/1.9781611977554.ch100",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7233545718",
+    "title": "Extremal number of maximal independent sets in graphs with a given minimum degree",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.dam.2026.11.026",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2951938968",
+    "title": "Maximal independent sets in graphs with at most r cycles",
+    "year": 2006,
+    "doi": "https://doi.org/10.1002/jgt.20185",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4391095687",
+    "title": "Maximal Independent Set via Mobile Agents",
+    "year": 2024,
+    "doi": "https://doi.org/10.1145/3631461.3631543",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W111187085",
+    "title": "Counting Maximal Independent Sets in Subcubic Graphs",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/978-3-642-27660-6_27",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2750840549",
+    "title": "Maximal independent sets on a grid graph",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.disc.2017.08.015",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1996466460",
+    "title": "Local Structure When All Maximal Independent Sets Have Equal Weight",
+    "year": 1998,
+    "doi": "https://doi.org/10.1137/s0895480196300479",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2053281228",
+    "title": "Maximal independent sets in minimum colorings",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.disc.2010.06.045",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W297160816",
+    "title": "On the Number of Maximal Independent Sets in a Graph",
+    "year": 2002,
+    "doi": "https://doi.org/10.7146/brics.v9i15.21733",
+    "terms": [
+     "bound",
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3112367873",
+    "title": "All maximal independent sets and dynamic dominance for sparse graphs",
+    "year": 2009,
+    "doi": "https://doi.org/10.1145/1597036.1597042",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:41:06.500313+00:00"
+ },
+ "cycles": {
+  "query": "\"maximal independent sets\" cycles",
+  "records": [
+   {
+    "id": "https://openalex.org/W2340157858",
+    "title": "Maximal independent sets in grid graphs",
+    "year": 2016,
+    "doi": "https://doi.org/10.1111/itor.12291",
+    "terms": [
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2112009244",
+    "title": "Distributive graph algorithms Global solutions from local data",
+    "year": 1987,
+    "doi": "https://doi.org/10.1109/sfcs.1987.20",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2953390354",
+    "title": "An Improved Distributed Algorithm for Maximal Independent Set",
+    "year": 2015,
+    "doi": "https://doi.org/10.1137/1.9781611974331.ch20",
+    "terms": [
+     "bound",
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2082133081",
+    "title": "Maximal independent sets in graphs with at most one cycle",
+    "year": 1997,
+    "doi": "https://doi.org/10.1016/s0166-218x(97)00033-4",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2093776691",
+    "title": "Generating All Maximal Independent Sets: NP-Hardness and Polynomial-Time Algorithms",
+    "year": 1980,
+    "doi": "https://doi.org/10.1137/0209042",
+    "terms": [
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2951938968",
+    "title": "Maximal independent sets in graphs with at most r cycles",
+    "year": 2006,
+    "doi": "https://doi.org/10.1002/jgt.20185",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4327666264",
+    "title": "The $i$-Graphs of Paths and Cycles",
+    "year": 2023,
+    "doi": "https://doi.org/10.48550/arxiv.2303.08190",
+    "terms": [
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2124240997",
+    "title": "Small Maximal Independent Sets and Faster Exact Graph Coloring",
+    "year": 2003,
+    "doi": "https://doi.org/10.7155/jgaa.00064",
+    "terms": [
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2908664940",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3461458",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2027773173",
+    "title": "Independent protection in graphs",
+    "year": 2014,
+    "doi": "https://doi.org/10.1016/j.disc.2014.07.011",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1552788442",
+    "title": "Maximal independent sets in bipartite graphs with at least one cycle",
+    "year": 2013,
+    "doi": "https://doi.org/10.46298/dmtcs.607",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2750840549",
+    "title": "Maximal independent sets on a grid graph",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.disc.2017.08.015",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2006825168",
+    "title": "Graphs with the second largest number of maximal independent sets",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.10.032",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W297160816",
+    "title": "On the Number of Maximal Independent Sets in a Graph",
+    "year": 2002,
+    "doi": "https://doi.org/10.7146/brics.v9i15.21733",
+    "terms": [
+     "bound",
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3049100359",
+    "title": "On the homology of independence complexes",
+    "year": 2022,
+    "doi": "https://doi.org/10.5070/c62156880",
+    "terms": [
+     "cycles",
+     "graph",
+     "independent",
+     "maximal",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2148448937",
+    "title": "Counting non-isomorphic maximal independent sets of the n-cycle graph",
+    "year": 2007,
+    "doi": "https://doi.org/10.48550/arxiv.math/0701647",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4391095687",
+    "title": "Maximal Independent Set via Mobile Agents",
+    "year": 2024,
+    "doi": "https://doi.org/10.1145/3631461.3631543",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4316652274",
+    "title": "Distributed Maximal Matching and Maximal Independent Set on Hypergraphs",
+    "year": 2023,
+    "doi": "https://doi.org/10.1137/1.9781611977554.ch100",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7163362095",
+    "title": "CHARACTERIZATION OF GRAPHS WITH EQUAL DOMINATION AND INDEPENDENT DOMINATION NUMBERS",
+    "year": 2026,
+    "doi": "https://doi.org/10.17654/0974165826043",
+    "terms": [
+     "cycles",
+     "dominating",
+     "equality",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "minimal",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2083686159",
+    "title": "The number of maximal independent sets in connected triangle-free graphs",
+    "year": 1999,
+    "doi": "https://doi.org/10.1016/s0012-365x(99)90057-2",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2002646974",
+    "title": "The maximum number of maximal independent sets in unicyclic connected graphs",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.07.079",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2053281228",
+    "title": "Maximal independent sets in minimum colorings",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.disc.2010.06.045",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1493995530",
+    "title": "Local Search with Maximal Independent Sets",
+    "year": 2004,
+    "doi": "https://doi.org/10.1007/978-3-540-30201-8_74",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2910768365",
+    "title": "On well-covered direct products",
+    "year": 2020,
+    "doi": "https://doi.org/10.7151/dmgt.2296",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "neighborhood",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2963597942",
+    "title": "Maximal Independent Sets and Separating Covers",
+    "year": 2011,
+    "doi": "https://doi.org/10.4169/amer.math.monthly.118.05.418",
+    "terms": [
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4313227252",
+    "title": "Rounds vs Communication Tradeoffs for Maximal Independent Sets",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00115",
+    "terms": [
+     "bound",
+     "bounds",
+     "clique",
+     "edges",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2958362635",
+    "title": "Greedy maximal independent sets via local limits",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/rsa.21200",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7217885044",
+    "title": "The numbers of maximal independent sets in connected unicyclic graphs",
+    "year": 2016,
+    "doi": null,
+    "terms": [
+     "connected",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7223112670",
+    "title": "Frozen colorings and recolorability of blowups",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2610.27527",
+    "terms": [
+     "connected",
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1963654174",
+    "title": "The second largest number of maximal independent sets in connected graphs with at most one cycle",
+    "year": 2011,
+    "doi": "https://doi.org/10.1007/s10878-011-9376-4",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1531362872",
+    "title": "THE SECOND LARGEST NUMBER OF MAXIMAL INDEPENDENT SETS IN GRAPHS WITH AT MOST k CYCLES",
+    "year": 2009,
+    "doi": "https://doi.org/10.11650/twjm/1500405548",
+    "terms": [
+     "cycles",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7235013337",
+    "title": "Maximal Independent Sets in Set Systems",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.20167",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2075056990",
+    "title": "On Graphs Having Maximal Independent Sets of Exactly t Distinct Cardinalities",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/s00373-012-1132-8",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3151182529",
+    "title": "Trees with the second largest number of maximal independent sets",
+    "year": 2009,
+    "doi": "https://doi.org/10.1016/j.disc.2009.02.007",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2802606988",
+    "title": "On maximal independent sets in circulant digraphs",
+    "year": 2007,
+    "doi": null,
+    "terms": [
+     "graphs",
+     "independent",
+     "maximal",
+     "sets"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:41:07.576232+00:00"
+ },
+ "independent": {
+  "query": "\"maximal independent sets\" independent dominating sets",
+  "records": [
+   {
+    "id": "https://openalex.org/W2093381928",
+    "title": "Minimum connected dominating sets and maximal independent sets in unit disk graphs",
+    "year": 2005,
+    "doi": "https://doi.org/10.1016/j.tcs.2005.08.037",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1969641356",
+    "title": "Self-stabilizing algorithms for minimal dominating sets and maximal independent sets",
+    "year": 2003,
+    "doi": "https://doi.org/10.1016/s0898-1221(03)90143-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2105432809",
+    "title": "MAXIMAL INDEPENDENT SET, WEAKLY-CONNECTED DOMINATING SET, AND INDUCED SPANNERS IN WIRELESS AD HOC NETWORKS",
+    "year": 2003,
+    "doi": "https://doi.org/10.1142/s012905410300173x",
+    "terms": [
+     "connected",
+     "dominating",
+     "edges",
+     "graph",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2568091325",
+    "title": "Beeping a maximal independent set",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/s00446-012-0175-7",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1997707549",
+    "title": "A log-star distributed maximal independent set algorithm for growth-bounded graphs",
+    "year": 2008,
+    "doi": "https://doi.org/10.1145/1400751.1400758",
+    "terms": [
+     "bound",
+     "connected",
+     "degree",
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2090487839",
+    "title": "On approximating the minimum independent dominating set",
+    "year": 1991,
+    "doi": "https://doi.org/10.1016/0020-0190(91)90188-n",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2387530178",
+    "title": "Maximal Independent Set Based Distributed Algorithm for Minimum Connected Dominating Set",
+    "year": 2007,
+    "doi": null,
+    "terms": [
+     "connected",
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2729550471",
+    "title": "Utilizing Maximal Independent Sets as Dominating Sets in Scale-Free Networks",
+    "year": 2016,
+    "doi": null,
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1980501142",
+    "title": "An optimal maximal independent set algorithm for bounded-independence graphs",
+    "year": 2010,
+    "doi": "https://doi.org/10.1007/s00446-010-0097-1",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3200840328",
+    "title": "Maximal Independent Set and Minimum Connected Dominating Set in Unit Disk Graphs",
+    "year": 2004,
+    "doi": null,
+    "terms": [
+     "connected",
+     "dominating",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2053281228",
+    "title": "Maximal independent sets in minimum colorings",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.disc.2010.06.045",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2124240997",
+    "title": "Small Maximal Independent Sets and Faster Exact Graph Coloring",
+    "year": 2003,
+    "doi": "https://doi.org/10.7155/jgaa.00064",
+    "terms": [
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2895291977",
+    "title": "Distributed reconfiguration of maximal independent sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1016/j.jcss.2020.03.003",
+    "terms": [
+     "degree",
+     "dominating",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1489660296",
+    "title": "Fast Deterministic Distributed Maximal Independent Set Computation on Growth-Bounded Graphs",
+    "year": 2005,
+    "doi": "https://doi.org/10.1007/11561927_21",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4313227551",
+    "title": "Local Computation of Maximal Independent Set",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/focs54457.2022.00049",
+    "terms": [
+     "degree",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2162438988",
+    "title": "Maximal independent sets in multichannel radio networks",
+    "year": 2013,
+    "doi": "https://doi.org/10.1145/2484239.2484257",
+    "terms": [
+     "bounds",
+     "connected",
+     "degree",
+     "dominating",
+     "graph",
+     "independent",
+     "lower",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2151423246",
+    "title": "Fast algorithms for min independent dominating set",
+    "year": 2012,
+    "doi": "https://doi.org/10.1016/j.dam.2012.01.003",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1966756977",
+    "title": "An upper bound for the number of maximal independent sets in a graph",
+    "year": 2007,
+    "doi": "https://doi.org/10.1515/dma.2007.030",
+    "terms": [
+     "bound",
+     "dominating",
+     "edges",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3112367873",
+    "title": "All maximal independent sets and dynamic dominance for sparse graphs",
+    "year": 2009,
+    "doi": "https://doi.org/10.1145/1597036.1597042",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2316343185",
+    "title": "Maximal Independent Sets in Heterogeneous Wireless Ad Hoc Networks",
+    "year": 2015,
+    "doi": "https://doi.org/10.1109/tmc.2015.2508805",
+    "terms": [
+     "bounds",
+     "connected",
+     "dominating",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2971440960",
+    "title": "Fully Dynamic Maximal Independent Set in Expected Poly-Log Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/focs.2019.00031",
+    "terms": [
+     "edges",
+     "graph",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3122488962",
+    "title": "On the Number of k‐Dominating Independent Sets",
+    "year": 2016,
+    "doi": "https://doi.org/10.1002/jgt.22042",
+    "terms": [
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4316652274",
+    "title": "Distributed Maximal Matching and Maximal Independent Set on Hypergraphs",
+    "year": 2023,
+    "doi": "https://doi.org/10.1137/1.9781611977554.ch100",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W586872452",
+    "title": "On Breadth First Construction of OBDDs Representing Maximal Independent Sets",
+    "year": 1995,
+    "doi": null,
+    "terms": [
+     "dominating",
+     "graph",
+     "independent",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4237882989",
+    "title": "Efficient computation of maximal independent sets in unstructured multi-hop radio networks",
+    "year": 2005,
+    "doi": "https://doi.org/10.1109/mahss.2004.1392071",
+    "terms": [
+     "dominating",
+     "graph",
+     "independent",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2092808095",
+    "title": "Trees with two disjoint minimum independent dominating sets",
+    "year": 2005,
+    "doi": "https://doi.org/10.1016/j.disc.2005.09.012",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2796857883",
+    "title": "On the number of maximal independent sets in minimum colorings of split graphs",
+    "year": 2018,
+    "doi": "https://doi.org/10.1016/j.dam.2018.03.083",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2136053075",
+    "title": "Independent and Dominating Sets in Wireless Communication Graphs",
+    "year": 2006,
+    "doi": null,
+    "terms": [
+     "connected",
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2091835776",
+    "title": "Independent dominating sets in regular graphs",
+    "year": 2011,
+    "doi": "https://doi.org/10.1007/s10878-011-9439-6",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2056653592",
+    "title": "MAGHOUT METHOD FOR DETERMINATION OF FUZZY INDEPENDENT, DOMINATING VERTEX SETS AND FUZZY GRAPH KERNELS",
+    "year": 2001,
+    "doi": "https://doi.org/10.1080/03081070108960697",
+    "terms": [
+     "degree",
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "minimal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2591681738",
+    "title": "Maximal Independent Sets in Radio Networks",
+    "year": 2004,
+    "doi": "https://doi.org/10.3929/ethz-a-006776788",
+    "terms": [
+     "bound",
+     "independent",
+     "lower",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7242383513",
+    "title": "Generating all trees with a prescribed number of maximal independent sets",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.24800704",
+    "terms": [
+     "bound",
+     "degree",
+     "dominating",
+     "equality",
+     "graph",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "support",
+     "trees",
+     "twin",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2485865435",
+    "title": "On Computing Maximal Independent Sets of Hypergraphs in Parallel",
+    "year": 2016,
+    "doi": "https://doi.org/10.1145/2938436",
+    "terms": [
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1549934469",
+    "title": "A Convex-Hull Based Algorithm to Connect the Maximal Independent Set in Unit-Disk Graphs",
+    "year": 2006,
+    "doi": "https://doi.org/10.1007/11814856_35",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2127616682",
+    "title": "Efficient Computation of Maximal Independent Sets in Unstructured Multi-Hop Radio Networks",
+    "year": 2004,
+    "doi": "https://doi.org/10.3929/ethz-a-006744438",
+    "terms": [
+     "dominating",
+     "graph",
+     "independent",
+     "maximal"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:41:10.102471+00:00"
+ },
+ "twin": {
+  "query": "\"maximal independent sets\" twin free graphs",
+  "records": [
+   {
+    "id": "https://openalex.org/W4405465405",
+    "title": "The Minimum Number of Maximal Independent Sets in Twin-Free Graphs",
+    "year": 2024,
+    "doi": "https://doi.org/10.37236/12789",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees",
+     "twin",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4405030145",
+    "title": "Twin-free $K_r$-saturated Graphs and Maximally Independent Sets in $K_3$-free Graphs",
+    "year": 2024,
+    "doi": "https://doi.org/10.48550/arxiv.2411.19267",
+    "terms": [
+     "degree",
+     "edges",
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "number",
+     "sets",
+     "twin",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7252432802",
+    "title": "Uniform sampling of maximal independent sets by exponential clocks on connected six-vertex graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25223548",
+    "terms": [
+     "bound",
+     "connected",
+     "covers",
+     "edges",
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "twin",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4407998293",
+    "title": "The minimum number of maximal independent sets in graphs with given order and independence number",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.dam.2025.02.027",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7108231612",
+    "title": "Binary trees with extremal number of maximal independent sets",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114911",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "leaves",
+     "lower",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7252420411",
+    "title": "Transversals of maximal independent sets with a fixed number of parts",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25219954",
+    "terms": [
+     "bounds",
+     "clique",
+     "independent",
+     "maximal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7140574048",
+    "title": "A Differentiable Digital Twin of Distributed Link Scheduling for Contention-Aware Networking",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/ieeeconf67917.2025.11443889",
+    "terms": [
+     "cycles",
+     "graph",
+     "independent",
+     "maximal",
+     "twin"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4384112232",
+    "title": "Words fixing the kernel network and maximum independent sets in graphs",
+    "year": 2023,
+    "doi": "https://doi.org/10.48550/arxiv.2307.05216",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4405155290",
+    "title": "1-well-covered graphs containing a clique of size n∕3",
+    "year": 2024,
+    "doi": "https://doi.org/10.5614/ejgta.2024.12.2.8",
+    "terms": [
+     "clique",
+     "connected",
+     "graph",
+     "graphs",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4406519228",
+    "title": "Generalising the maximum independent set algorithm via Boolean networks",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.ic.2025.105266",
+    "terms": [
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2963221276",
+    "title": "An improvement on the maximum number of ‐dominating independent sets",
+    "year": 2018,
+    "doi": "https://doi.org/10.1002/jgt.22422",
+    "terms": [
+     "bound",
+     "dominating",
+     "graph",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4403663630",
+    "title": "Fine-Grained Complexity of Multiple Domination and Dominating Patterns in Sparse Graphs",
+    "year": 2024,
+    "doi": "https://doi.org/10.4230/lipics.ipec.2024.9",
+    "terms": [
+     "clique",
+     "dominating",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "matching",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7244741268",
+    "title": "Lower bounds on the number of maximal distance-k independent sets in isolate-free (bipartite) graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.61091/um129-02",
+    "terms": [
+     "bounds",
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "maximal",
+     "number",
+     "sets",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4394644059",
+    "title": "Efficient Algorithms and Data Structures for Massive Data Sets",
+    "year": 2010,
+    "doi": "https://doi.org/10.48550/arxiv.1005.3473",
+    "terms": [
+     "bounds",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "number",
+     "trees",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7250205153",
+    "title": "Exterior traces, strict Erdős–Ko–Rado theorems, and stability of nilpotent exterior subspaces",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25029035",
+    "terms": [
+     "clique",
+     "degree",
+     "equality",
+     "graph",
+     "graphs",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "number",
+     "support",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7159642604",
+    "title": "On the minimum number of maximal distance-$k$ independent sets in trees",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2604.27424",
+    "terms": [
+     "bound",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2140934298",
+    "title": "Even-hole-free graphs: A survey",
+    "year": 2010,
+    "doi": "https://doi.org/10.2298/aadm100812027v",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2884274930",
+    "title": "Triangle‐free equimatchable graphs",
+    "year": 2021,
+    "doi": "https://doi.org/10.1002/jgt.22750",
+    "terms": [
+     "connected",
+     "free",
+     "graph",
+     "graphs",
+     "maximal"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2066158472",
+    "title": "Triangle-free graphs and forbidden subgraphs",
+    "year": 2002,
+    "doi": "https://doi.org/10.1016/s0166-218x(01)00277-3",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2460958546",
+    "title": "Equimatchable claw-free graphs",
+    "year": 2018,
+    "doi": "https://doi.org/10.1016/j.disc.2018.06.043",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2143470177",
+    "title": "On the size of identifying codes in triangle-free graphs",
+    "year": 2012,
+    "doi": "https://doi.org/10.1016/j.dam.2012.02.009",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2059639406",
+    "title": "On the stable set problem in special P5-free graphs",
+    "year": 2002,
+    "doi": "https://doi.org/10.1016/s0166-218x(01)00321-3",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4408671717",
+    "title": "The Generic Circular Triangle‐Free Graph",
+    "year": 2025,
+    "doi": "https://doi.org/10.1002/jgt.23235",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "minimal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2887702900",
+    "title": "Maximal Induced Matchings in Triangle-Free Graphs",
+    "year": 2015,
+    "doi": "https://doi.org/10.1002/jgt.21994",
+    "terms": [
+     "bound",
+     "edges",
+     "free",
+     "graph",
+     "matching",
+     "maximal",
+     "maximum",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W78054942",
+    "title": "New Width Parameters of Graphs",
+    "year": 2012,
+    "doi": null,
+    "terms": [
+     "clique",
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2950093755",
+    "title": "Triply Existentially Complete Triangle‐Free Graphs",
+    "year": 2014,
+    "doi": "https://doi.org/10.1002/jgt.21808",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3036315659",
+    "title": "Parameterized Complexity of Independent Set in H-Free Graphs",
+    "year": 2020,
+    "doi": "https://doi.org/10.1007/s00453-020-00730-6",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2153169639",
+    "title": "Another Infinite Sequence of Dense Triangle-Free Graphs",
+    "year": 1998,
+    "doi": "https://doi.org/10.37236/1381",
+    "terms": [
+     "degree",
+     "free",
+     "graph",
+     "graphs",
+     "maximal",
+     "minimal",
+     "number"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2075003686",
+    "title": "A 4-colour problem for dense triangle-free graphs",
+    "year": 2002,
+    "doi": "https://doi.org/10.1016/s0012-365x(01)00340-5",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W1553451955",
+    "title": "Polynomial time recognition of squares of Ptolemaic graphs and 3-sun-free split graphs",
+    "year": 2015,
+    "doi": "https://doi.org/10.1016/j.tcs.2015.07.060",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4406651639",
+    "title": "Independent Set Reconfiguration in H-Free Graphs",
+    "year": 2025,
+    "doi": "https://doi.org/10.1007/978-3-031-75409-8_3",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3036033298",
+    "title": "Parameterized Inapproximability of Independent Set in H-Free Graphs",
+    "year": 2022,
+    "doi": "https://doi.org/10.1007/s00453-022-01052-5",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4415882124",
+    "title": "Vu's conjecture holds for claw-free graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.4153/s0008414x26102466",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "equality",
+     "free",
+     "graph",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7165137869",
+    "title": "Monadic dependence from reducts, and applications to twin-width of oriented graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2606.18934",
+    "terms": [
+     "graph",
+     "graphs",
+     "number",
+     "twin"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3167580896",
+    "title": "Finding large induced sparse subgraphs in c >t -free graphs in quasipolynomial time",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3406325.3451034",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "maximum",
+     "vertex",
+     "vertices"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:41:11.034857+00:00"
+ },
+ "tree": {
+  "query": "\"maximal independent sets\" trees leaves",
+  "records": [
+   {
+    "id": "https://openalex.org/W2013101429",
+    "title": "Trees with extremal numbers of maximal independent sets including the set of leaves",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.08.087",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4221097846",
+    "title": "The number of maximal independent sets in trees with a given number of leaves",
+    "year": 2022,
+    "doi": "https://doi.org/10.1016/j.dam.2022.03.012",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2740769895",
+    "title": "Maximal Independent Sets without Including any Leaves in Trees 1",
+    "year": 2011,
+    "doi": null,
+    "terms": [
+     "independent",
+     "leaves",
+     "maximal",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3006674424",
+    "title": "Trees without twin-leaves with smallest number of maximal independent sets",
+    "year": 2020,
+    "doi": "https://doi.org/10.1515/dma-2020-0006",
+    "terms": [
+     "independent",
+     "leaves",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W3151182529",
+    "title": "Trees with the second largest number of maximal independent sets",
+    "year": 2009,
+    "doi": "https://doi.org/10.1016/j.disc.2009.02.007",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4391095687",
+    "title": "Maximal Independent Set via Mobile Agents",
+    "year": 2024,
+    "doi": "https://doi.org/10.1145/3631461.3631543",
+    "terms": [
+     "degree",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2958362635",
+    "title": "Greedy maximal independent sets via local limits",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/rsa.21200",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7242383513",
+    "title": "Generating all trees with a prescribed number of maximal independent sets",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.24800704",
+    "terms": [
+     "bound",
+     "degree",
+     "dominating",
+     "equality",
+     "graph",
+     "independent",
+     "leaves",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "support",
+     "trees",
+     "twin",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4280537242",
+    "title": "Proofs For Progressively Generalized Fibonacci Identities Using Maximal Independent Sets of Tree Graphs",
+    "year": 2022,
+    "doi": "https://doi.org/10.48550/arxiv.2205.06722",
+    "terms": [
+     "graph"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1680351252",
+    "title": "Maximal independent sets in a generalisation of caterpillar graph",
+    "year": 2015,
+    "doi": "https://doi.org/10.1007/s10878-015-9960-0",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W172898561",
+    "title": "Sharp bounds for the number of maximal independent sets in trees of fixed diameter",
+    "year": 2008,
+    "doi": "https://doi.org/10.48550/arxiv.0812.4948",
+    "terms": [
+     "bounds",
+     "independent",
+     "lower",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4405465405",
+    "title": "The Minimum Number of Maximal Independent Sets in Twin-Free Graphs",
+    "year": 2024,
+    "doi": "https://doi.org/10.37236/12789",
+    "terms": [
+     "free",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees",
+     "twin",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2949363820",
+    "title": "Maximal Independent Sets and Maximal Matchings in Series-Parallel and Related Graph Classes",
+    "year": 2020,
+    "doi": "https://doi.org/10.37236/8683",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4396917320",
+    "title": "Distinct sizes of maximal independent sets on graphs with restricted girth",
+    "year": 2024,
+    "doi": "https://doi.org/10.1051/ro/2024110",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W1963707128",
+    "title": "On maximal independent sets of vertices in claw-free graphs",
+    "year": 1980,
+    "doi": "https://doi.org/10.1016/0095-8956(80)90074-x",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2811238923",
+    "title": "Maximal Independent Sets and Maximal Matchings in Series-Parallel and Related Graph Classes",
+    "year": 2018,
+    "doi": "https://doi.org/10.4230/lipics.aofa.2018.18",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2014650830",
+    "title": "A characterization of i-excellent trees",
+    "year": 2002,
+    "doi": "https://doi.org/10.1016/s0012-365x(01)00274-6",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W4407998293",
+    "title": "The minimum number of maximal independent sets in graphs with given order and independence number",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.dam.2025.02.027",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2008327005",
+    "title": "Erdős–Ko–Rado theorems for chordal graphs and trees",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.jcta.2010.11.017",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2908664940",
+    "title": "Lower Bounds for Maximal Matchings and Maximal Independent Sets",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3461458",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graph",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "maximum",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7108231612",
+    "title": "Binary trees with extremal number of maximal independent sets",
+    "year": 2025,
+    "doi": "https://doi.org/10.1016/j.disc.2025.114911",
+    "terms": [
+     "bound",
+     "degree",
+     "independent",
+     "leaves",
+     "lower",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2788475759",
+    "title": "Fully dynamic maximal independent set with sublinear update time",
+    "year": 2018,
+    "doi": "https://doi.org/10.1145/3188745.3188922",
+    "terms": [
+     "bound",
+     "degree",
+     "edges",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2542341248",
+    "title": "On intersecting families of independent sets in trees",
+    "year": 2022,
+    "doi": "https://doi.org/10.1016/j.dam.2022.06.028",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W7220383032",
+    "title": "Greedy Uniformity on Trees: Exact Obstruction and Near-Uniform Spiders",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2610.02276",
+    "terms": [
+     "independent",
+     "maximal",
+     "pendant",
+     "sets",
+     "support",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2949297927",
+    "title": "Erdős–Ko–Rado theorems for a family of trees",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.dam.2017.10.009",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2082133081",
+    "title": "Maximal independent sets in graphs with at most one cycle",
+    "year": 1997,
+    "doi": "https://doi.org/10.1016/s0166-218x(97)00033-4",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W297160816",
+    "title": "On the Number of Maximal Independent Sets in a Graph",
+    "year": 2002,
+    "doi": "https://doi.org/10.7146/brics.v9i15.21733",
+    "terms": [
+     "bound",
+     "bounds",
+     "graph",
+     "independent",
+     "maximal",
+     "number",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2961443933",
+    "title": "Breaking the Linear-Memory Barrier in $$\\mathsf {MPC}$$: Fast $$\\mathsf {MIS}$$ on Trees with Strongly Sublinear Memory",
+    "year": 2019,
+    "doi": "https://doi.org/10.1007/978-3-030-24922-9_9",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W2913644044",
+    "title": "Tutorials for using the Digraph3 Python software collection",
+    "year": 2018,
+    "doi": null,
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "sets"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4390627280",
+    "title": "Independence gap in graphs of girth at least 6",
+    "year": 2020,
+    "doi": "https://doi.org/10.59254/sbpo-2020-122670",
+    "terms": [
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4235082106",
+    "title": "Fully Dynamic Maximal Independent Set with Sublinear in n Update Time",
+    "year": 2019,
+    "doi": "https://doi.org/10.1137/1.9781611975482.116",
+    "terms": [
+     "edges",
+     "graphs",
+     "independent",
+     "maximal",
+     "number",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W2002646974",
+    "title": "The maximum number of maximal independent sets in unicyclic connected graphs",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.disc.2007.07.079",
+    "terms": []
+   },
+   {
+    "id": "https://openalex.org/W3122488962",
+    "title": "On the Number of k‐Dominating Independent Sets",
+    "year": 2016,
+    "doi": "https://doi.org/10.1002/jgt.22042",
+    "terms": [
+     "dominating",
+     "graph",
+     "graphs",
+     "independent",
+     "maximal",
+     "maximum",
+     "number",
+     "sets",
+     "trees",
+     "vertex"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W7253822169",
+    "title": "On the asymptotic constant 1 − 7e⁻² for random greedy independent sets on trees",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.25500371",
+    "terms": [
+     "bound",
+     "degree",
+     "edges",
+     "independent",
+     "leaves",
+     "maximal",
+     "number",
+     "sets",
+     "trees",
+     "vertex",
+     "vertices"
+    ]
+   },
+   {
+    "id": "https://openalex.org/W4415025851",
+    "title": "Towards Optimal Deterministic LOCAL Algorithms on Trees",
+    "year": 2025,
+    "doi": "https://doi.org/10.48550/arxiv.2505.01410",
+    "terms": [
+     "bound",
+     "bounds",
+     "degree",
+     "graphs",
+     "independent",
+     "lower",
+     "matching",
+     "maximal",
+     "trees"
+    ]
+   }
+  ],
+  "utc": "2026-12-22T22:41:12.463954+00:00"
+ }
+}

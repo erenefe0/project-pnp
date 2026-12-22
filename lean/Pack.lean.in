@@ -1,0 +1,35 @@
+set_option maxHeartbeats 1500000
+theorem pack [DecidableEq V] {k q : Nat} (rep : Represents edge dnf)
+    (sym : ∀ v w, edge v w → edge w v) (simple : ∀ v, ¬ edge v v)
+    (s l : Fin k → V) (c : Fin q → V)
+    (inj : ∀ i j, s i = s j → i = j)
+    (leaf : ∀ i v, edge (l i) v ↔ v = s i)
+    (apart : ∀ i j, s i ≠ l j) (outside : ∀ i j, s i ≠ c j)
+    (clique : ∀ i j, i ≠ j → edge (c i) (c j)) :
+    k + q ≤ n := by
+  let Z := fun (a : Fin (k+q)) (v : V) => PREDICATE
+  let C := fun a v => ¬ Z a v
+  have free : ∀ a v w, Z a v → Z a w → edge v w → False := by
+    intro a v w hv hw e
+    unfold Z at hv hw
+    FREE
+  have cov : ∀ a, Covers edge (C a) := by
+    intro a v w e
+    by_cases h : Z a v
+    · exact Or.inr (fun t => free a v w h t e)
+    exact Or.inl h
+  apply countHits (fun a j => Matches (dnf j) (C a))
+  · exact fun a => (rep _).mpr (cov a)
+  intro a b j ha hb
+  have pos : Covers edge (dnf j).positive :=
+    (rep _).mp ⟨j, fun _ h => h, fun v neg h => ha.2 v neg (ha.1 v h)⟩
+  have no : ∀ v w, Z a v → Z b w → edge v w → False := by
+    intro v w x y e
+    exact (pos v w e).elim (fun t => ha.1 v t x) (fun t => hb.1 w t y)
+  apply Fin.ext
+  by_cases ne : a.val = b.val
+  · exact ne
+  exfalso
+  SEPARATE
+#print axioms pack
+end ProjectPNP.GraphDNF

@@ -1,0 +1,8645 @@
+{
+ "seed": 48773,
+ "networkx": "3.7",
+ "training": 411,
+ "validation": 933,
+ "excluded": {
+  "training_counterexample": 4397,
+  "no_lower_gain": 383,
+  "no_upper_gain": 277,
+  "same_values": 40,
+  "degenerate": 2
+ },
+ "remaining": 21,
+ "attempts": [
+  {
+   "iteration": 1,
+   "id": "c5ab91deaf456d28210248556537f905d7539effc7b0a6c8225d09d73d8d38d3",
+   "claim": "gap <= +(pairs,single)",
+   "tight": 176,
+   "literature": {
+    "topics": [
+     "independent",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W2093381928"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 145,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "gap": 14,
+    "rhs": 9
+   }
+  },
+  {
+   "iteration": 2,
+   "id": "bd6586b711690053d8243bdd9f4fd3bc1695d07479376455c83d11466530ddbb",
+   "claim": "gap <= max(bad,blocks)",
+   "tight": 22,
+   "literature": {
+    "topics": [
+     "cycles",
+     "miss"
+    ],
+    "references": [
+     "https://openalex.org/W2910768365",
+     "https://openalex.org/W2340157858",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1552788442"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 3,
+   "id": "9481258e8d75fb52129a9cdd2ccf9833d4d4fbe025087effcfd169940c14ce57",
+   "claim": "gap <= min(clique,edges)",
+   "tight": 11,
+   "literature": {
+    "topics": [
+     "clique",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4393142241",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 4,
+   "id": "457c8eeb9362b0a8df197d6f82c4b5fd27a8bf2186d12287771e129aa27756cc",
+   "claim": "gap <= *(active,core)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7252022944",
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 5,
+   "id": "08fb07bb85382a5517d7d95afd513cdcc3731d388980d42efaa20aec173e6e75",
+   "claim": "gap <= +(choices,surplus)",
+   "tight": 162,
+   "literature": {
+    "topics": [
+     "independent",
+     "miss"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2093381928"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 145,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "gap": 14,
+    "rhs": 10
+   }
+  },
+  {
+   "iteration": 6,
+   "id": "23c28baf4bb3287d37ea0af3b22747a27d3398bd8496e427463e2783de8ed5c6",
+   "claim": "gap <= +(cycles,live)",
+   "tight": 31,
+   "literature": {
+    "topics": [
+     "cycles",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W2124240997",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 7,
+   "id": "f0b31144fb48ea20eeba3ea25dad2f66dcb44ae9bc7962608dd672601d3cd317",
+   "claim": "gap <= max(blocks,exposed)",
+   "tight": 19,
+   "literature": {
+    "topics": [
+     "cycles",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W2124240997",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 8,
+   "id": "3aafdf742838ae7d7939a902c6a9b9340401f8a9563c4a937bd2ca898dbb760f",
+   "claim": "gap <= *(disjoint,edges)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W2888049653"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 9,
+   "id": "74c6f04c47ffaef63bd240d4d26017e71846b1cfe789362fa423345713c211d7",
+   "claim": "gap <= +(degree,rich)",
+   "tight": 10,
+   "literature": {
+    "topics": [
+     "clique",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 10,
+   "id": "b98f32379b485e4b33e1c28d6b59639df8a77bee641e74681e1280e5cf6bc0cd",
+   "claim": "gap <= *(clique,components)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "components"
+    ],
+    "references": [
+     "https://openalex.org/W3085832973",
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 11,
+   "id": "89085ef9af39d0908056cf1c82bf36b40eba2de44754a29a8d1586616102b1b7",
+   "claim": "gap <= max(choices,single)",
+   "tight": 164,
+   "literature": {
+    "topics": [
+     "independent",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W2093381928"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 12,
+   "id": "1be247e467d05e1eed0aef3a81e332af43bad1f419271a443c6206e70d58bace",
+   "claim": "gap <= +(leaves,matching)",
+   "tight": 7,
+   "literature": {
+    "topics": [
+     "matching",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 68,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      12
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 13,
+   "id": "c66bbafa972c2bf96fd124fb77d4f0b64f99009d1906ae6430a73db4ffcf773b",
+   "claim": "gap <= max(blocks,supports)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "cycles",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2340157858",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1552788442"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 14,
+   "id": "60ffb86367c770e223821b530376f63d9e8ca882c71432bef1c93531fa81f274",
+   "claim": "gap <= *(edges,mult)",
+   "tight": 7,
+   "literature": {
+    "topics": [
+     "components",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 15,
+   "id": "dbb76136905d4501186b434a5c48e66659354561713f9a8d96444b2fa3bb14c0",
+   "claim": "gap <= -(core,twins)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "twin"
+    ],
+    "references": [
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W7244741268",
+     "https://openalex.org/W1963707128",
+     "https://openalex.org/W2002646974"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 16,
+   "id": "67eb85f5e52cb600ef008be61dad9338d9d4044405933dc744c08e4a77c37979",
+   "claim": "gap <= max(clique,cover)",
+   "tight": 5,
+   "literature": {
+    "topics": [
+     "clique",
+     "cover"
+    ],
+    "references": [
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W2124240997",
+     "https://openalex.org/W7252420411"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 17,
+   "id": "dbee14941458146522ebd84de2b0ea30741ce39c8102b57a59050a4256b4d9a0",
+   "claim": "gap <= +(components,residual)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "components",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W2093381928",
+     "https://openalex.org/W2136053075"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 18,
+   "id": "2cb07d1313c36e6c07b6af8d07726081dc5ae5835901438e62a0506684f5e6ad",
+   "claim": "gap <= +(bad,cycles)",
+   "tight": 32,
+   "literature": {
+    "topics": [
+     "cycles",
+     "miss"
+    ],
+    "references": [
+     "https://openalex.org/W2910768365",
+     "https://openalex.org/W2340157858",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1552788442"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 19,
+   "id": "af5f0a3f1574f7914b338044d5eeaafe484461c600433d006df38aafe5562540",
+   "claim": "gap <= *(active,clique)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "clique",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7242383513"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 20,
+   "id": "1566bff1cb1cb4b45d276ede218e76d18838f149087bb52e7773eb922d4ba1ac",
+   "claim": "gap <= max(blocks,leaves)",
+   "tight": 8,
+   "literature": {
+    "topics": [
+     "cycles",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W172898561",
+     "https://openalex.org/W2340157858",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 21,
+   "id": "d81661ec0dffa9dd85446c2a124d5a688d0d0a59516a618783f7fcb535a95d50",
+   "claim": "gap <= +(live,matching)",
+   "tight": 8,
+   "literature": {
+    "topics": [
+     "edges",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W2888049653"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 68,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      12
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 6
+   }
+  },
+  {
+   "iteration": 22,
+   "id": "a19c92b596e6d1521911927a70590a292f7f010e0faf3b09183c9399f7319382",
+   "claim": "gap <= min(core,edges)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "components",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 23,
+   "id": "018d5c7f8ec5bb8ad2cca69d62749650f43cb0fd25c277f558c96665bfbdbde9",
+   "claim": "gap <= +(cycles,supports)",
+   "tight": 17,
+   "literature": {
+    "topics": [
+     "cycles",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2340157858",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1552788442"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 24,
+   "id": "660e5e416f8c0e8b287b2901b18d09afe87dc61dc752b77d094045f671e3e8c9",
+   "claim": "gap <= max(clique,degree)",
+   "tight": 5,
+   "literature": {
+    "topics": [
+     "clique",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 25,
+   "id": "35d81c41983bbb44c9904f244af3789fafb3ac25f4953415668f1aa6b7feac85",
+   "claim": "gap <= +(bad,disjoint)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "matching",
+     "miss"
+    ],
+    "references": [
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 26,
+   "id": "9a3a4e319e6c1d0df107b3249aa006fc44c54aaab3f8cff58a6b13781c8e0573",
+   "claim": "gap <= max(blocks,choices)",
+   "tight": 8,
+   "literature": {
+    "topics": [
+     "cycles",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W7163362095",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W7242383513"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 27,
+   "id": "0eb994f50963ed3464960cae146b9584f7ec484d8324324a764c54c05a21c39b",
+   "claim": "gap <= +(edges,leafPairs)",
+   "tight": 7,
+   "literature": {
+    "topics": [
+     "edges",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W172898561",
+     "https://openalex.org/W7108231612",
+     "https://openalex.org/W7253822169",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 28,
+   "id": "55e252c801f1896e8e413ce7e04b1809507faee9402ebb215236b2c3ab3701bc",
+   "claim": "gap <= *(clique,mult)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "components"
+    ],
+    "references": [
+     "https://openalex.org/W3085832973",
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 29,
+   "id": "e232ec79c82ac712b0f59620fe664672d1801806a9c9a0f31af051da6787b498",
+   "claim": "gap <= +(disjoint,live)",
+   "tight": 3,
+   "literature": {
+    "topics": [
+     "edges",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W2888049653"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 68,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      12
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 7
+   }
+  },
+  {
+   "iteration": 30,
+   "id": "b26f18db1915c23b24d859e4ea33bd6943c9020cd9d21a40477978432551e79a",
+   "claim": "gap <= max(choices,edges)",
+   "tight": 3,
+   "literature": {
+    "topics": [
+     "edges",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W1966756977",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 46,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 6,
+    "rhs": 5
+   }
+  },
+  {
+   "iteration": 31,
+   "id": "1ea9cb5dbfb6b9ef97551f5baf77ad3621d42428ce15ad7ea78777d616c9e156",
+   "claim": "gap <= +(core,pairs)",
+   "tight": 1,
+   "literature": {
+    "topics": [
+     "components",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W2093381928",
+     "https://openalex.org/W2136053075"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 68,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      12
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 9,
+    "rhs": 8
+   }
+  },
+  {
+   "iteration": 32,
+   "id": "fc8149c1a66e88f825ae7eb12f9f07f0203244604529206271a36d1de0506fa4",
+   "claim": "gap <= +(cycles,leaves)",
+   "tight": 15,
+   "literature": {
+    "topics": [
+     "cycles",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W172898561",
+     "https://openalex.org/W2340157858",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 33,
+   "id": "52b87e38f3adab74d4f7acb0fa37b093d4cf40933f2b59045cdfbef4964a28ce",
+   "claim": "gap <= *(components,edges)",
+   "tight": 7,
+   "literature": {
+    "topics": [
+     "components",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 34,
+   "id": "c29adccad58bfc93a84e700abd309026ec8608b388b1df54faf2932ed1d11adc",
+   "claim": "gap <= +(bad,matching)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "matching",
+     "miss"
+    ],
+    "references": [
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 35,
+   "id": "9e6798dc21bffa01bb6048062bf2a096923d23e063c73f33295d6433396ce429",
+   "claim": "gap <= max(choices,clique)",
+   "tight": 5,
+   "literature": {
+    "topics": [
+     "clique",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 36,
+   "id": "70fa2e1f5a694f9912677d78fc62bbaab4dbf037e0baa994a355f62bb2a36d15",
+   "claim": "gap <= max(active,blocks)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "cycles",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2340157858",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1552788442"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 37,
+   "id": "16e8df44fc2c03f588e16822b654d4837346ccb90399f61e9541813f70121733",
+   "claim": "gap <= *(core,mult)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components"
+    ],
+    "references": [
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1552788442",
+     "https://openalex.org/W7252432802"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 38,
+   "id": "3d8d372c1ee0447efacedc04710db3a3e4779798983d03ffe3a388d8e840658a",
+   "claim": "gap <= +(choices,matching)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "independent",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 145,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "gap": 14,
+    "rhs": 10
+   }
+  },
+  {
+   "iteration": 39,
+   "id": "f28cc74aa4060b981830908098414221745f78419abed66efe5595cacf350300",
+   "claim": "gap <= max(clique,exposed)",
+   "tight": 5,
+   "literature": {
+    "topics": [
+     "clique",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4393142241",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 40,
+   "id": "83fbc721085ca6dd745376a36addbd91233be9e475a50b9975713fb35ebf5db3",
+   "claim": "gap <= +(defect,rich)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "clique",
+     "cover"
+    ],
+    "references": [
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W2124240997",
+     "https://openalex.org/W7252420411"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 41,
+   "id": "c5caaa47322f4854ee66dbedbb88c8a3585f709813749f8e3aa104d7acdcba56",
+   "claim": "gap <= +(edges,pairs)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "edges",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W1966756977",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 46,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 6,
+    "rhs": 5
+   }
+  },
+  {
+   "iteration": 42,
+   "id": "fed0de2b095764baa4ee8109f5e47c651bedd895b0fd3acf34cc1c7791d1079a",
+   "claim": "gap <= *(clique,disjoint)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "clique",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 43,
+   "id": "3bbd990d0f1bcaa8251ccf07c3756d2eb0a5b5c2415f9f3732eafafd6e71da7b",
+   "claim": "gap <= +(choices,cycles)",
+   "tight": 15,
+   "literature": {
+    "topics": [
+     "cycles",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W7163362095",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W7242383513"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 44,
+   "id": "ea8c49364f3553db08c96fd409c45684a32a0045d646ea8f1b0c810de95aea73",
+   "claim": "gap <= +(matching,supports)",
+   "tight": 7,
+   "literature": {
+    "topics": [
+     "matching",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7252022944",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W3046669889"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 46,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 6,
+    "rhs": 5
+   }
+  },
+  {
+   "iteration": 45,
+   "id": "b93877e3f0c46f3e2f458278ef678845872e6af7cb014741a3d3e32bf33e67a4",
+   "claim": "gap <= max(clique,spread)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 46,
+   "id": "d43725ad7dbf462b0aa742fff4b851ce38538cf48d17d2173bae7bdd3960ed9e",
+   "claim": "gap <= *(components,core)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components"
+    ],
+    "references": [
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1552788442",
+     "https://openalex.org/W7252432802"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 47,
+   "id": "75dddcaa479745fc3adef0051731dec284389f246633f1a3bbc797f56ba0324f",
+   "claim": "gap <= max(blocks,defect)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "cover",
+     "cycles"
+    ],
+    "references": [
+     "https://openalex.org/W1552788442",
+     "https://openalex.org/W7163362095",
+     "https://openalex.org/W2910768365",
+     "https://openalex.org/W7223112670"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 48,
+   "id": "5d3d5d79f558fee5f1243f8f39b5b28a8c9ae97fbbfb0538d49115b62ec81903",
+   "claim": "gap <= max(edges,mult)",
+   "tight": 7,
+   "literature": {
+    "topics": [
+     "components",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 49,
+   "id": "f3340162372d57d4cbf75670eb4125e9d46dd5d985cfeb74b3f6625d2cb75026",
+   "claim": "gap <= +(clique,pairs)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "clique",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 50,
+   "id": "eb33981e4e8a819746c860d6755de4ae8699397ac8a4b6a8e92b36e7fc1104a4",
+   "claim": "gap <= *(core,disjoint)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 51,
+   "id": "5fc237ff52a57d59f5fbc888ca600ec432d9fae0153eff58b324dd6e631566a5",
+   "claim": "gap <= max(edges,spread)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "degree",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W2954841372",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W7235013337"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 52,
+   "id": "c829d902cc6223507972eb00918e24e620da78b98358f2fc7a5b05a45dc947d6",
+   "claim": "gap <= +(choices,disjoint)",
+   "tight": 1,
+   "literature": {
+    "topics": [
+     "independent",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 477,
+    "edges": [
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      12
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "gap": 13,
+    "rhs": 11
+   }
+  },
+  {
+   "iteration": 53,
+   "id": "cfd8bb6862bdceca927f43b61e4f8ef420cda17de6359e65498fb8b5da4f6122",
+   "claim": "gap <= max(clique,leafPairs)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7242383513"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 54,
+   "id": "1e817e78b9434195fe872eb75cb9eef87c8429aaa5877bedd4e9cc2838ffc2a9",
+   "claim": "gap <= max(blocks,degree)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "cycles",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1531362872",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2954841372"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 55,
+   "id": "b73fb15ab5d407ee34583f99280d2102b62ea9e4368345c3328007333e66b89b",
+   "claim": "gap <= +(components,cover)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "components",
+     "cover"
+    ],
+    "references": [
+     "https://openalex.org/W1552788442",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 56,
+   "id": "33755e80318acac304d04a0032a778eae7d8b92e3774a11240f49e38fb6ef72a",
+   "claim": "gap <= *(core,matching)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 57,
+   "id": "8b2645d2a8b31ac6cf4e871ef86e06575796f237907fd90a29ea1dea05675475",
+   "claim": "gap <= max(clique,disjoint)",
+   "tight": 5,
+   "literature": {
+    "topics": [
+     "clique",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 58,
+   "id": "35b6742459d7abce8f84f18ea99969466fc5d7020a42d4399c0832ed72a4f26d",
+   "claim": "gap <= max(components,edges)",
+   "tight": 7,
+   "literature": {
+    "topics": [
+     "components",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 59,
+   "id": "f8b4d99693e1e46e9900d41717651dec68e91ceed5749cc7f306fea9375bde7b",
+   "claim": "gap <= +(mult,residual)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "components",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W2093381928",
+     "https://openalex.org/W2136053075"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 60,
+   "id": "f23172f37cec30fe9aae05043ca745e43b0cf436561be8329e1b00e1b3189b9d",
+   "claim": "gap <= *(edges,matching)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W2888049653"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 61,
+   "id": "760058313f0964d5c0ffbc86c6916709e643898deeadc6a51d5c5bab1074f897",
+   "claim": "gap <= max(clique,twins)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "twin"
+    ],
+    "references": [
+     "https://openalex.org/W3195989086",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7244741268"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 62,
+   "id": "2aee30bd618f729ac0ef9cfc631a91e191673457e76b0062b7890215f635001d",
+   "claim": "gap <= *(active,edges)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "edges",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7108231612",
+     "https://openalex.org/W7252022944",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 63,
+   "id": "30e2bba5bad0521e5b9a08208a143963c38cd5127b185a7d74f63f745a247b18",
+   "claim": "gap <= +(cover,mult)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "components",
+     "cover"
+    ],
+    "references": [
+     "https://openalex.org/W1552788442",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 64,
+   "id": "8cec0476fab316c74b676a66908654625eb7f3d5bdd75947f507d7ddb42e14a5",
+   "claim": "gap <= +(cycles,degree)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "cycles",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W1531362872",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2954841372"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 65,
+   "id": "03fd7b3c119cce0f9190a2d683fa079f387f9016dc7deb3703989c334c375520",
+   "claim": "gap <= max(clique,rich)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique"
+    ],
+    "references": [
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3195989086",
+     "https://openalex.org/W7250715910"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 66,
+   "id": "88f730b4ceff4b2dc3196afba164a5bc8c0220d3e5ae494b86add2e5d25aa127",
+   "claim": "gap <= +(active,defect)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "cover",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W7252022944",
+     "https://openalex.org/W2013101429",
+     "https://openalex.org/W2740769895"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 67,
+   "id": "9a17b54ac1e00973b2d29503b31ed29debe2aceb37af6ee01bb348b9fbccdfb3",
+   "claim": "gap <= max(clique,leaves)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7242383513"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 68,
+   "id": "8c20d74d9a8ff064000bcb4e9b767aaeb92840dcd7a602b958dd8f429d477a27",
+   "claim": "gap <= +(disjoint,residual)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "independent",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 69,
+   "id": "0b076e273156519b67c22cb46aa62ea9a95af6251679c962dfb2a418dd096ef3",
+   "claim": "gap <= max(core,exposed)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "edges"
+    ],
+    "references": [
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W297160816",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 70,
+   "id": "576b2c5fb5c08faff24c552505dbd0f7efb599addaed9c2eae6acf6f41e073b5",
+   "claim": "gap <= max(edges,leafPairs)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W172898561",
+     "https://openalex.org/W7108231612",
+     "https://openalex.org/W7253822169",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 71,
+   "id": "2ca3fcb3f2177e4fcd686ef9970459fd258f6f84db83e67dc46e70dacfe90522",
+   "claim": "gap <= *(clique,matching)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "clique",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W2888049653",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 72,
+   "id": "a01f9c601ec9e5084538460029ecbaad315f3cfe59f63623aaa163d92d2a45da",
+   "claim": "gap <= +(active,cover)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "cover",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W7252022944",
+     "https://openalex.org/W2013101429",
+     "https://openalex.org/W2740769895"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 73,
+   "id": "5a68e753e9b32200b03066e39b328bfd0502fd8a096360c9f6df09d5ff27a952",
+   "claim": "gap <= max(edges,twins)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "twin"
+    ],
+    "references": [
+     "https://openalex.org/W7244741268",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 74,
+   "id": "faa0e3d2bcbbf44deb821ee2debae3ce0b870ac8c7d2865416fd64afdb9a4fe9",
+   "claim": "gap <= max(clique,supports)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7242383513"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 75,
+   "id": "e38cce30b07dc56c4e3604aaabac374a8b921cc85edd8791266d69c3dda8080c",
+   "claim": "gap <= +(matching,residual)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "independent",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 76,
+   "id": "fb9b8a531776e5c3e89ca1a9f3558b812ad3a98d76426dea59cd9b1ebd5418cc",
+   "claim": "gap <= max(core,spread)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2508885656"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 77,
+   "id": "90f7cc68feae0e3fc4b897ccece0421bcb33ee10a0d6391cf2cb031c0f52f8ca",
+   "claim": "gap <= max(bad,clique)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "miss"
+    ],
+    "references": [
+     "https://openalex.org/W7249376981",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3195989086"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 78,
+   "id": "035a2e05dd145b9c4d348f31b18542999b79f44eb565ba9779b69adc3ad8f293",
+   "claim": "gap <= +(cover,disjoint)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "cover",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4366828367",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 79,
+   "id": "ef4d02cee973e5f23198e0a6c3d94f6a0b19ed0059075322637fa6ff8edd07a7",
+   "claim": "gap <= max(edges,pairs)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W1966756977",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 46,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 6,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 80,
+   "id": "ba101864b66d8eef5f069d709a5397ab1044571e728ad878df582c0cb94293ab",
+   "claim": "gap <= +(defect,mult)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "cover"
+    ],
+    "references": [
+     "https://openalex.org/W1552788442",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 81,
+   "id": "29cb316551c97348aa042d06cd0fa242afe5e6806426c73419c53529ed4264f0",
+   "claim": "gap <= max(edges,residual)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W1966756977",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 82,
+   "id": "acc79dfc3dd7c8888c3a10cd1fff43fa05778735e40493bf68a56165c5c180d6",
+   "claim": "gap <= +(clique,leafPairs)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7242383513"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 83,
+   "id": "fb3d8aa09844aee655fe988fd95edbafe150a6dd0332c69eec9ae09fc5413acb",
+   "claim": "gap <= +(cover,matching)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "cover",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4366828367",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 84,
+   "id": "ca66537d016bb312031bd6908a428b2e4f3995569c1e250dcaf721e1d641cfb7",
+   "claim": "gap <= +(active,degree)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "degree",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W7108231612",
+     "https://openalex.org/W2804464688",
+     "https://openalex.org/W7252022944"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 85,
+   "id": "9c5d35632db5e5d34891a5406a4a081e779af3cb9a6ac129eaff3406e9393f91",
+   "claim": "gap <= max(clique,pairs)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "independent"
+    ],
+    "references": [
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 44,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 86,
+   "id": "986d053741593d648551c43acbfe5f9dc8279a4246fe75ed0fd79a2c12d4a64c",
+   "claim": "gap <= max(bad,edges)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "miss"
+    ],
+    "references": [
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W7249376981",
+     "https://openalex.org/W7250738059",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 87,
+   "id": "857a3c7cb42d5d96e1cfc915ed71a4e6730e00cb8e09cfcba2d8f9eef7defd80",
+   "claim": "gap <= +(components,degree)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2508885656"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 88,
+   "id": "b99a3bc1b7043fe93ce8938d328f5cb1bd4c8fa250aa59b1b7f225fd843e0fb6",
+   "claim": "gap <= max(edges,leaves)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "edges",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W172898561",
+     "https://openalex.org/W7108231612",
+     "https://openalex.org/W7253822169",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 46,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 6,
+    "rhs": 4
+   }
+  },
+  {
+   "iteration": 89,
+   "id": "492132781caf61581e47e935c0df6ffb376e7124a9e9c7a949b608f46d633acc",
+   "claim": "gap <= +(clique,twins)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "twin"
+    ],
+    "references": [
+     "https://openalex.org/W3195989086",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W7244741268"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 90,
+   "id": "c51fc06b0d251df15fa2f79ebaf22458895fde9498416b38eb2270168b16305d",
+   "claim": "gap <= max(core,leafPairs)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W172898561",
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 91,
+   "id": "b6c26bac1d7aecf11837d5f2f4570eb183eaddccd036bae0f496e7c8ab4fa459",
+   "claim": "gap <= +(edges,twins)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "twin"
+    ],
+    "references": [
+     "https://openalex.org/W7244741268",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 92,
+   "id": "ae5229acd1c3a040a22878f8e81559a01d03142bf6eab6f0c82bdbe8287f7a08",
+   "claim": "gap <= +(active,residual)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "independent",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W2162438988",
+     "https://openalex.org/W2316343185",
+     "https://openalex.org/W2093381928"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 21,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "gap": 5,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 93,
+   "id": "e0d85cf8569ab0b340ece4af9d2605d17791a92169e71749b6bae10629172ca5",
+   "claim": "gap <= max(clique,cycles)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "cycles"
+    ],
+    "references": [
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3195989086",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 94,
+   "id": "d5401a86f08b0bda6c3f49d7ea3d9bdf62d9dfa8188bcb3e5773128af7ed96e8",
+   "claim": "gap <= max(edges,supports)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "edges",
+     "support"
+    ],
+    "references": [
+     "https://openalex.org/W7108231612",
+     "https://openalex.org/W7252022944",
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W2124240997"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 46,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 6,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 95,
+   "id": "3a432c2314f37e9929b04531a927375b9af4b8b9fe088160ae024abe6f308cc2",
+   "claim": "gap <= +(defect,disjoint)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "cover",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4366828367",
+     "https://openalex.org/W2908664940"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 96,
+   "id": "24caf2d461c3220d291a4dbcc31bbd1f55b465755da878d0430489b0c659817d",
+   "claim": "gap <= max(clique,components)",
+   "tight": 6,
+   "literature": {
+    "topics": [
+     "clique",
+     "components"
+    ],
+    "references": [
+     "https://openalex.org/W3085832973",
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W7252420411",
+     "https://openalex.org/W4313227252"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 97,
+   "id": "b16978d98b537dc88a6271044cb9bc8eeb9f28458e920365d2dfcfb8bc3d1ab2",
+   "claim": "gap <= max(disjoint,edges)",
+   "tight": 9,
+   "literature": {
+    "topics": [
+     "edges",
+     "matching"
+    ],
+    "references": [
+     "https://openalex.org/W2908664940",
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W3046669889",
+     "https://openalex.org/W2888049653"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 98,
+   "id": "dd0b735a6d016d589a50c965491302774e6ceca4056796f4147c20d977d70096",
+   "claim": "gap <= +(degree,mult)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "degree"
+    ],
+    "references": [
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968",
+     "https://openalex.org/W7252432802",
+     "https://openalex.org/W2508885656"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 3
+   }
+  },
+  {
+   "iteration": 99,
+   "id": "10f795a7b77dc7d9edde6e64f8b25657ca40da556bbea82935547a599d8590dd",
+   "claim": "gap <= max(clique,defect)",
+   "tight": 4,
+   "literature": {
+    "topics": [
+     "clique",
+     "cover"
+    ],
+    "references": [
+     "https://openalex.org/W4313227252",
+     "https://openalex.org/W4405155290",
+     "https://openalex.org/W2124240997",
+     "https://openalex.org/W7252420411"
+    ],
+    "review": "TOPIC_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 17,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "gap": 4,
+    "rhs": 2
+   }
+  },
+  {
+   "iteration": 100,
+   "id": "0f1ee8687e8f3f60e287e7e3d62790dcf962af078adc8d9b2bd1c830cfee3f9a",
+   "claim": "gap <= max(core,leaves)",
+   "tight": 2,
+   "literature": {
+    "topics": [
+     "components",
+     "tree"
+    ],
+    "references": [
+     "https://openalex.org/W7242383513",
+     "https://openalex.org/W172898561",
+     "https://openalex.org/W2002646974",
+     "https://openalex.org/W2951938968"
+    ],
+    "review": "PARTIAL_OVERLAP"
+   },
+   "status": "COUNTEREXAMPLE_FOUND",
+   "witness": {
+    "index": 46,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "gap": 6,
+    "rhs": 4
+   }
+  }
+ ]
+}

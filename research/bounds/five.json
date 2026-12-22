@@ -1,0 +1,24 @@
+{
+  "steps": {
+    "48": "tactic search",
+    "60": "tactic search",
+    "31": "tactic search",
+    "49": "tactic search",
+    "95": "tactic search"
+  },
+  "sha256": "7a4b7bf112491eae269d7dcfcbab8dc2555ebbfc9d678eb4c5397db0693b298e",
+  "audit": [
+    "'ProjectPNP.GraphDNF.matchingSupport' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.minimalCoverOccurs' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.sameTermSameCover' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.minimalCoversSuffice' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.supportLowerBound' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.connectedSupportLowerBound' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.dnfTermsGeSupportPlusOne' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.bound48' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.bound60' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.bound31' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.bound49' does not depend on any axioms",
+    "'ProjectPNP.GraphDNF.bound95' does not depend on any axioms"
+  ]
+}
