@@ -85,3 +85,4 @@ Run `python -m pytest tests/test_repairs.py` for parent repairs, witness counts 
 Use NetworkX 3.7 for adaptive replay. The audit overrides eight archived results when loading history.
 The reviewed Distance.lean pin covers both source theorems. Test the emitted proof and new witnesses with tests/test_triage.py.
 Run `python -m pytest tests/test_clique_study.py` to validate the restricted protocol certificates and both experiment stages.
+The method archive fixes the winner before validation. Run `python -m pytest tests/test_methods.py` for capacity, partition and replay checks.

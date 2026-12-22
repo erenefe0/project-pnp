@@ -90,3 +90,4 @@ Seed 481005. All 100 descendants refuted, including 42 in a follow-up stress fam
 Adaptive run 483001. 100 inequalities, 42 initial and 8 additional refutations. [Scope and audit](research/novelty/adaptive-tr.md).
 Adaptive triage refuted six additional claims and set aside 42 elementary consequences. Two finite counting lemmas compiled without axioms. See [scope](research/novelty/triage-tr.md).
 Seed 91373. All 100 proposed conditional strengthenings of the monotone CLIQUE protocol leaf bound were refuted. [Evidence](research/clique/report-tr.md).
+Method study 913740. 100 distinct programs, 66 training output vectors. Winner 24 improved 37 of 200 validation bounds. [Scope and results](research/clique/methods-tr.md).

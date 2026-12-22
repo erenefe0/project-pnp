@@ -82,9 +82,18 @@ def main():
         "--count", type=int, choices=range(1, 101), default=100, metavar="1..100"
     )
     clique.add_argument("--replay", action="store_true")
+    methods = cmd.add_parser("clique-methods")
+    methods.add_argument(
+        "--count", type=int, choices=range(1, 101), default=100, metavar="1..100"
+    )
+    methods.add_argument("--replay", action="store_true")
     a = p.parse_args()
     init()
-    if a.cmd == "clique-study":
+    if a.cmd == "clique-methods":
+        from .methods import execute
+
+        out = execute(a.count, a.replay)
+    elif a.cmd == "clique-study":
         from .clique_study import execute
 
         out = execute(a.count, a.replay)
